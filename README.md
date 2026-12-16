@@ -2,15 +2,9 @@
 
 Analysis of Gamage Recruiters' recruitment data to find ways to improve the recruitment process, candidate selection, interview conversion rates and overall recruitment performance.
 
-**Duration:** 7 working days
+**Duration:** 10 working days
 **Tools:** Microsoft Excel, SQL Server (SSMS), Python, Power BI
 
-## Team
-
-| Member | Main responsibilities |
-|---|---|
-| N. L. Indumini Bhagya | Data cleaning (Python), funnel SQL, time-to-hire EDA, dashboard pages 1 & 3, recommendations, report |
-| Member 2 | SQL Server tables, source/recruiter SQL, score & rejection EDA, dashboard page 2 & slicers, slides |
 
 ## Business questions
 
@@ -45,7 +39,7 @@ recruitment-analytics/
 
 ## How we work
 
-- Each member works on their own branch, e.g. `bhagya-sql`, `member2-eda`.
+- Each member works on their own branch.
 - Merge into `main` through a pull request; the other member reviews it.
 - Commit at the end of every day with a clear message, e.g. `Added funnel conversion queries`.
 - Write findings in `docs/insights-log.md` as soon as you find them.
