@@ -1,0 +1,901 @@
+Candidate_ID,City,District,Age_Band,Highest_Qualification,Years_Experience,Current_Employment,Notice_Period,Expected_Salary_LKR,Preferred_Work_Mode,Preferred_Shift,Primary_Skill,Secondary_Skill,Registration_Date,Flag_Exp_Exceeds_Age,Flag_Student_High_Exp,Experience_Band
+CAN-00001,Anuradhapura,North Central,35-39,Professional Qualification,14.1,Unemployed,1 week,130000,Any,Weekend,Communication,Negotiation,2025-05-05,0,0,10-15 yrs
+CAN-00002,Gampaha,Western,30-34,Bachelor's,7.1,Self-employed,1 month,95000,Any,Rotational,Payroll,Project Coordination,2025-08-17,0,0,5-10 yrs
+CAN-00003,Negombo,Western,25-29,A/L,17.4,Self-employed,Immediate,215000,On-site,Any,Communication,Figma,2026-08-28,1,0,15+ yrs
+CAN-00004,Kandy,Central,20-24,Master's,8.3,Unemployed,Immediate,50000,Remote,Rotational,Data Entry,Negotiation,2025-10-17,1,0,5-10 yrs
+CAN-00005,Kandy,Central,20-24,Diploma,15.1,Student,Immediate,45000,Remote,Any,AutoCAD,Quality Control,2025-06-01,1,1,15+ yrs
+CAN-00006,Gampaha,Western,40+,Master's,9.9,Student,Immediate,185000,On-site,Weekend,Inventory Control,Communication,2026-04-27,0,1,5-10 yrs
+CAN-00007,Kandy,Central,35-39,A/L,9.1,Self-employed,2 months,215000,Any,Any,Inventory Control,Data Entry,2025-06-12,0,0,5-10 yrs
+CAN-00008,Colombo,Western,40+,Professional Qualification,3.6,Student,2 weeks,35000,Hybrid,Weekend,Flutter,Power BI,2025-07-26,0,0,2-5 yrs
+CAN-00009,Anuradhapura,North Central,40+,Master's,17.8,Unemployed,1 week,125000,Hybrid,Day,Excel,Negotiation,2025-08-13,0,0,15+ yrs
+CAN-00010,Negombo,Western,25-29,A/L,11.8,Employed,3 months,235000,Hybrid,Day,Payroll,Data Entry,2026-09-06,0,0,10-15 yrs
+CAN-00011,Jaffna,Northern,35-39,A/L,16.8,Employed,1 week,145000,Any,Rotational,Quality Control,Project Coordination,2025-06-07,0,0,15+ yrs
+CAN-00012,Jaffna,Northern,30-34,Bachelor's,11.1,Unemployed,3 months,210000,Remote,Day,Payroll,Communication,2025-06-01,0,0,10-15 yrs
+CAN-00013,Colombo,Western,40+,Master's,12.2,Student,3 months,240000,On-site,Day,SQL,Quality Control,2025-05-17,0,1,10-15 yrs
+CAN-00014,Gampaha,Western,35-39,A/L,12.5,Student,2 months,180000,Hybrid,Weekend,Negotiation,Customer Service,2026-05-17,0,1,10-15 yrs
+CAN-00015,Kurunegala,North Western,25-29,Higher Diploma,15.1,Employed,1 month,165000,On-site,Weekend,AutoCAD,AutoCAD,2025-07-20,1,0,15+ yrs
+CAN-00016,Matara,Southern,30-34,Diploma,14.2,Student,1 week,80000,Remote,Night,CRM,Flutter,2026-11-02,0,1,10-15 yrs
+CAN-00017,Gampaha,Western,40+,Bachelor's,15.9,Employed,1 month,230000,On-site,Rotational,Negotiation,Python,2025-07-16,0,0,15+ yrs
+CAN-00018,Galle,Southern,20-24,O/L,10.7,Self-employed,2 weeks,180000,Any,Rotational,Accounts,Data Entry,2025-04-05,1,0,10-15 yrs
+CAN-00019,Anuradhapura,North Central,40+,Master's,2.1,Unemployed,2 months,75000,On-site,Weekend,Excel,Quality Control,2026-05-24,0,0,2-5 yrs
+CAN-00020,Jaffna,Northern,30-34,A/L,8.7,Employed,1 month,70000,Hybrid,Night,Customer Service,Networking,2026-11-02,0,0,5-10 yrs
+CAN-00021,Kandy,Central,25-29,A/L,8.5,Unemployed,1 month,250000,Remote,Day,Inventory Control,Negotiation,2025-12-05,0,0,5-10 yrs
+CAN-00022,Gampaha,Western,25-29,A/L,2.0,Student,3 months,250000,On-site,Rotational,Python,Networking,2026-05-13,0,0,0-2 yrs
+CAN-00023,Anuradhapura,North Central,25-29,Higher Diploma,4.2,Self-employed,2 months,190000,Remote,Any,Negotiation,Python,2025-10-01,0,0,2-5 yrs
+CAN-00024,Anuradhapura,North Central,20-24,O/L,2.9,Employed,1 week,240000,On-site,Night,Communication,Project Coordination,2025-01-02,0,0,2-5 yrs
+CAN-00025,Panadura,Western,40+,Professional Qualification,16.0,Self-employed,3 months,40000,Any,Rotational,SQL,Communication,2026-09-04,0,0,15+ yrs
+CAN-00026,Moratuwa,Western,20-24,A/L,16.1,Employed,3 months,130000,Hybrid,Night,Networking,Quality Control,2025-09-22,1,0,15+ yrs
+CAN-00027,Gampaha,Western,40+,Higher Diploma,13.1,Student,3 months,160000,On-site,Any,Payroll,Communication,2026-11-10,0,1,10-15 yrs
+CAN-00028,Kandy,Central,25-29,Higher Diploma,11.6,Employed,2 weeks,245000,Remote,Day,Accounts,Negotiation,2025-09-15,0,0,10-15 yrs
+CAN-00029,Anuradhapura,North Central,35-39,Professional Qualification,8.8,Unemployed,3 months,190000,Remote,Day,Negotiation,Project Coordination,2025-11-21,0,0,5-10 yrs
+CAN-00030,Kandy,Central,20-24,Bachelor's,13.6,Self-employed,2 weeks,135000,Any,Night,Data Entry,Quality Control,2026-10-12,1,0,10-15 yrs
+CAN-00031,Kalutara,Western,30-34,Professional Qualification,14.3,Employed,2 months,205000,Hybrid,Any,SQL,Accounts,2025-10-19,0,0,10-15 yrs
+CAN-00032,Panadura,Western,20-24,Master's,13.4,Unemployed,2 weeks,155000,Any,Rotational,Data Entry,SQL,2026-02-18,1,0,10-15 yrs
+CAN-00033,Colombo,Western,35-39,O/L,12.7,Unemployed,Immediate,45000,Remote,Day,Communication,Python,2025-03-03,0,0,10-15 yrs
+CAN-00034,Negombo,Western,40+,Bachelor's,11.8,Self-employed,1 month,220000,On-site,Weekend,AutoCAD,Payroll,2026-11-29,0,0,10-15 yrs
+CAN-00035,Kurunegala,North Western,35-39,Professional Qualification,1.8,Employed,1 month,45000,Any,Night,CRM,SQL,2026-09-20,0,0,0-2 yrs
+CAN-00036,Panadura,Western,35-39,Diploma,12.4,Self-employed,Immediate,35000,Hybrid,Day,Data Entry,SQL,2025-12-05,0,0,10-15 yrs
+CAN-00037,Gampaha,Western,35-39,A/L,15.1,Student,Immediate,230000,On-site,Day,Communication,Negotiation,2026-08-12,0,1,15+ yrs
+CAN-00038,Kandy,Central,30-34,Professional Qualification,10.3,Unemployed,Immediate,175000,On-site,Day,Quality Control,Excel,2025-03-06,0,0,10-15 yrs
+CAN-00039,Colombo,Western,25-29,Bachelor's,4.7,Unemployed,1 week,190000,Any,Day,Power BI,SQL,2025-11-14,0,0,2-5 yrs
+CAN-00040,Galle,Southern,30-34,Bachelor's,15.9,Student,3 months,85000,Hybrid,Day,Excel,Python,2025-10-31,0,1,15+ yrs
+CAN-00041,Gampaha,Western,25-29,Professional Qualification,9.8,Self-employed,3 months,160000,Any,Weekend,Customer Service,SQL,2025-11-07,0,0,5-10 yrs
+CAN-00042,Kurunegala,North Western,25-29,Diploma,14.6,Employed,1 week,175000,Remote,Night,Inventory Control,Power BI,2025-01-15,1,0,10-15 yrs
+CAN-00043,Anuradhapura,North Central,40+,Higher Diploma,16.0,Self-employed,1 month,160000,Remote,Rotational,Communication,Inventory Control,2025-02-28,0,0,15+ yrs
+CAN-00044,Colombo,Western,35-39,Bachelor's,13.1,Self-employed,Immediate,225000,Any,Weekend,Figma,Inventory Control,2025-09-10,0,0,10-15 yrs
+CAN-00045,Colombo,Western,30-34,Diploma,8.3,Employed,1 month,225000,Hybrid,Weekend,Power BI,Data Entry,2026-05-25,0,0,5-10 yrs
+CAN-00046,Gampaha,Western,40+,Master's,15.6,Self-employed,3 months,210000,Remote,Weekend,Excel,Figma,2026-03-02,0,0,15+ yrs
+CAN-00047,Matara,Southern,25-29,Master's,14.9,Employed,2 weeks,135000,Hybrid,Night,Accounts,Power BI,2026-10-04,1,0,10-15 yrs
+CAN-00048,Kalutara,Western,40+,Diploma,1.0,Employed,1 month,215000,Remote,Day,Data Entry,Payroll,2026-12-14,0,0,0-2 yrs
+CAN-00049,Kurunegala,North Western,20-24,A/L,14.2,Self-employed,Immediate,135000,Remote,Night,Data Entry,Payroll,2026-10-08,1,0,10-15 yrs
+CAN-00050,Kurunegala,North Western,20-24,A/L,15.3,Unemployed,1 month,100000,Any,Any,Quality Control,Python,2026-03-11,1,0,15+ yrs
+CAN-00051,Moratuwa,Western,20-24,Professional Qualification,16.9,Student,Immediate,40000,Remote,Night,Python,AutoCAD,2026-05-01,1,1,15+ yrs
+CAN-00052,Colombo,Western,40+,Higher Diploma,2.2,Student,2 months,245000,Hybrid,Any,Inventory Control,Payroll,2026-01-09,0,0,2-5 yrs
+CAN-00053,Galle,Southern,30-34,Diploma,16.3,Unemployed,2 weeks,225000,Any,Any,Inventory Control,CRM,2025-12-22,0,0,15+ yrs
+CAN-00054,Galle,Southern,35-39,Higher Diploma,12.5,Unemployed,2 months,95000,Remote,Any,SQL,Figma,2025-10-21,0,0,10-15 yrs
+CAN-00055,Panadura,Western,35-39,Master's,16.6,Self-employed,2 weeks,210000,Any,Any,Accounts,Networking,2025-08-29,0,0,15+ yrs
+CAN-00056,Kalutara,Western,35-39,Higher Diploma,7.8,Employed,2 months,115000,Remote,Any,AutoCAD,AutoCAD,2026-02-04,0,0,5-10 yrs
+CAN-00057,Anuradhapura,North Central,30-34,A/L,14.9,Self-employed,Immediate,130000,Remote,Weekend,Data Entry,Flutter,2025-04-15,0,0,10-15 yrs
+CAN-00058,Matara,Southern,35-39,Higher Diploma,6.2,Self-employed,Immediate,50000,Remote,Day,Customer Service,Python,2025-05-06,0,0,5-10 yrs
+CAN-00059,Kurunegala,North Western,25-29,Higher Diploma,1.2,Student,2 weeks,90000,Any,Any,Data Entry,Excel,2025-12-23,0,0,0-2 yrs
+CAN-00060,Matara,Southern,20-24,A/L,9.9,Self-employed,1 month,245000,Any,Night,Power BI,AutoCAD,2025-02-23,1,0,5-10 yrs
+CAN-00061,Kalutara,Western,20-24,Professional Qualification,0.8,Unemployed,Immediate,185000,Any,Weekend,Communication,Accounts,2025-06-05,0,0,0-2 yrs
+CAN-00062,Colombo,Western,25-29,Higher Diploma,4.3,Employed,3 months,60000,On-site,Day,AutoCAD,Inventory Control,2025-12-20,0,0,2-5 yrs
+CAN-00063,Jaffna,Northern,25-29,Professional Qualification,16.4,Student,2 weeks,115000,Hybrid,Night,AutoCAD,AutoCAD,2025-05-07,1,1,15+ yrs
+CAN-00064,Matara,Southern,40+,O/L,4.3,Unemployed,1 week,155000,Remote,Any,Data Entry,Inventory Control,2025-06-08,0,0,2-5 yrs
+CAN-00065,Matara,Southern,40+,Higher Diploma,2.9,Unemployed,1 month,110000,On-site,Rotational,Project Coordination,Power BI,2025-01-13,0,0,2-5 yrs
+CAN-00066,Colombo,Western,30-34,O/L,14.1,Unemployed,1 week,155000,Hybrid,Any,Quality Control,Power BI,2026-02-02,0,0,10-15 yrs
+CAN-00067,Matara,Southern,35-39,O/L,3.7,Unemployed,1 month,50000,Remote,Any,Python,CRM,2025-01-20,0,0,2-5 yrs
+CAN-00068,Colombo,Western,30-34,Master's,14.9,Employed,1 week,145000,Hybrid,Any,Data Entry,Customer Service,2025-02-28,0,0,10-15 yrs
+CAN-00069,Gampaha,Western,35-39,Higher Diploma,16.8,Unemployed,3 months,35000,Remote,Weekend,Quality Control,Negotiation,2025-02-21,0,0,15+ yrs
+CAN-00070,Anuradhapura,North Central,25-29,A/L,7.9,Student,2 months,180000,Hybrid,Weekend,Networking,Data Entry,2025-02-15,0,1,5-10 yrs
+CAN-00071,Anuradhapura,North Central,20-24,Higher Diploma,4.0,Student,1 month,235000,Remote,Night,SQL,Python,2025-01-18,0,0,2-5 yrs
+CAN-00072,Negombo,Western,20-24,O/L,9.1,Student,1 month,165000,Remote,Weekend,Excel,Inventory Control,2025-12-14,1,1,5-10 yrs
+CAN-00073,Moratuwa,Western,35-39,Higher Diploma,8.8,Self-employed,2 weeks,45000,Any,Any,Payroll,Project Coordination,2025-11-01,0,0,5-10 yrs
+CAN-00074,Jaffna,Northern,25-29,Diploma,15.2,Unemployed,2 weeks,230000,Remote,Night,Excel,Communication,2025-11-09,1,0,15+ yrs
+CAN-00075,Jaffna,Northern,25-29,A/L,17.8,Employed,1 month,250000,Any,Any,Figma,Python,2026-05-23,1,0,15+ yrs
+CAN-00076,Anuradhapura,North Central,30-34,Master's,2.0,Employed,1 month,90000,Remote,Day,Data Entry,Quality Control,2026-04-06,0,0,0-2 yrs
+CAN-00077,Kalutara,Western,30-34,Higher Diploma,15.4,Self-employed,3 months,60000,Any,Rotational,Project Coordination,SQL,2026-09-16,0,0,15+ yrs
+CAN-00078,Anuradhapura,North Central,25-29,O/L,13.4,Self-employed,Immediate,245000,Any,Rotational,Inventory Control,SQL,2026-11-30,1,0,10-15 yrs
+CAN-00079,Anuradhapura,North Central,30-34,A/L,3.8,Employed,1 month,225000,On-site,Rotational,Networking,Project Coordination,2026-04-21,0,0,2-5 yrs
+CAN-00080,Jaffna,Northern,40+,A/L,0.3,Self-employed,2 weeks,200000,Remote,Any,Inventory Control,Power BI,2025-10-21,0,0,0-2 yrs
+CAN-00081,Kalutara,Western,25-29,Diploma,1.7,Employed,2 months,55000,Remote,Rotational,SQL,Accounts,2025-10-14,0,0,0-2 yrs
+CAN-00082,Jaffna,Northern,30-34,Professional Qualification,10.2,Student,1 week,195000,Hybrid,Any,Flutter,Networking,2025-10-26,0,1,10-15 yrs
+CAN-00083,Negombo,Western,30-34,O/L,14.5,Employed,2 weeks,75000,Any,Night,Accounts,Quality Control,2025-06-06,0,0,10-15 yrs
+CAN-00084,Kalutara,Western,25-29,Diploma,1.9,Student,2 weeks,55000,On-site,Weekend,Payroll,CRM,2026-06-26,0,0,0-2 yrs
+CAN-00085,Colombo,Western,40+,Diploma,1.7,Employed,1 month,240000,Hybrid,Night,Flutter,Negotiation,2026-12-13,0,0,0-2 yrs
+CAN-00086,Jaffna,Northern,30-34,Bachelor's,1.0,Student,1 week,225000,On-site,Any,Data Entry,Networking,2025-04-25,0,0,0-2 yrs
+CAN-00087,Jaffna,Northern,20-24,Master's,4.5,Unemployed,2 months,210000,On-site,Day,AutoCAD,Project Coordination,2026-01-07,0,0,2-5 yrs
+CAN-00088,Moratuwa,Western,25-29,Professional Qualification,15.9,Employed,2 months,170000,Remote,Day,Accounts,Python,2026-03-02,1,0,15+ yrs
+CAN-00089,Galle,Southern,30-34,Higher Diploma,3.9,Self-employed,1 week,200000,On-site,Any,Communication,Figma,2026-08-02,0,0,2-5 yrs
+CAN-00090,Kurunegala,North Western,25-29,Bachelor's,9.4,Student,Immediate,60000,Remote,Rotational,Communication,Figma,2025-01-13,0,1,5-10 yrs
+CAN-00091,Kurunegala,North Western,20-24,Bachelor's,16.1,Unemployed,2 months,210000,Any,Night,Project Coordination,Data Entry,2026-09-02,1,0,15+ yrs
+CAN-00092,Moratuwa,Western,35-39,A/L,3.5,Self-employed,Immediate,40000,Hybrid,Rotational,Networking,Payroll,2025-09-21,0,0,2-5 yrs
+CAN-00093,Kurunegala,North Western,20-24,Professional Qualification,14.8,Student,1 week,180000,Remote,Any,Communication,Power BI,2025-06-20,1,1,10-15 yrs
+CAN-00094,Kurunegala,North Western,25-29,Master's,7.7,Self-employed,2 months,60000,Hybrid,Day,Python,CRM,2025-03-11,0,0,5-10 yrs
+CAN-00095,Moratuwa,Western,40+,Master's,5.0,Employed,3 months,160000,On-site,Any,Accounts,Python,2025-08-26,0,0,2-5 yrs
+CAN-00096,Moratuwa,Western,40+,O/L,1.5,Student,3 months,220000,Hybrid,Any,Inventory Control,Communication,2026-03-27,0,0,0-2 yrs
+CAN-00097,Moratuwa,Western,40+,Higher Diploma,5.3,Unemployed,2 months,155000,Remote,Rotational,Networking,Project Coordination,2026-02-19,0,0,5-10 yrs
+CAN-00098,Galle,Southern,40+,O/L,11.5,Unemployed,2 months,235000,On-site,Rotational,Accounts,Quality Control,2025-08-01,0,0,10-15 yrs
+CAN-00099,Kalutara,Western,35-39,Master's,12.5,Employed,2 months,230000,On-site,Day,Flutter,Accounts,2026-10-31,0,0,10-15 yrs
+CAN-00100,Jaffna,Northern,35-39,Master's,14.9,Self-employed,2 weeks,185000,Any,Weekend,Communication,Flutter,2025-08-18,0,0,10-15 yrs
+CAN-00101,Kurunegala,North Western,25-29,Diploma,14.3,Self-employed,3 months,100000,On-site,Any,Project Coordination,Customer Service,2025-01-23,1,0,10-15 yrs
+CAN-00102,Colombo,Western,20-24,O/L,2.8,Employed,1 week,65000,On-site,Rotational,Project Coordination,Customer Service,2025-05-24,0,0,2-5 yrs
+CAN-00103,Galle,Southern,40+,A/L,17.0,Unemployed,3 months,175000,Remote,Weekend,Customer Service,AutoCAD,2025-07-31,0,0,15+ yrs
+CAN-00104,Negombo,Western,40+,Professional Qualification,14.0,Self-employed,2 weeks,190000,Remote,Rotational,Quality Control,Power BI,2026-07-13,0,0,10-15 yrs
+CAN-00105,Jaffna,Northern,25-29,Higher Diploma,6.6,Self-employed,2 weeks,210000,Any,Weekend,Power BI,AutoCAD,2026-09-21,0,0,5-10 yrs
+CAN-00106,Galle,Southern,25-29,O/L,14.6,Self-employed,3 months,65000,Hybrid,Weekend,Python,Python,2025-09-20,1,0,10-15 yrs
+CAN-00107,Kandy,Central,30-34,Diploma,9.7,Student,Immediate,100000,Remote,Night,Excel,Customer Service,2026-07-08,0,1,5-10 yrs
+CAN-00108,Moratuwa,Western,30-34,Professional Qualification,2.4,Employed,2 weeks,120000,Remote,Night,Python,Negotiation,2025-09-07,0,0,2-5 yrs
+CAN-00109,Kandy,Central,40+,O/L,13.5,Unemployed,1 month,250000,Hybrid,Night,Python,Quality Control,2025-07-10,0,0,10-15 yrs
+CAN-00110,Kandy,Central,30-34,Diploma,8.9,Employed,2 weeks,220000,Hybrid,Night,Payroll,CRM,2025-05-17,0,0,5-10 yrs
+CAN-00111,Galle,Southern,40+,A/L,16.1,Student,1 week,40000,On-site,Any,Customer Service,Python,2025-01-12,0,1,15+ yrs
+CAN-00112,Gampaha,Western,35-39,Bachelor's,13.7,Self-employed,2 months,90000,On-site,Day,Power BI,Negotiation,2026-01-14,0,0,10-15 yrs
+CAN-00113,Colombo,Western,35-39,Professional Qualification,17.1,Employed,1 week,175000,Any,Weekend,Networking,Networking,2025-12-02,0,0,15+ yrs
+CAN-00114,Kurunegala,North Western,35-39,Professional Qualification,5.9,Student,1 month,150000,Any,Rotational,SQL,SQL,2026-01-16,0,1,5-10 yrs
+CAN-00115,Kalutara,Western,40+,Professional Qualification,17.2,Student,2 weeks,65000,Hybrid,Rotational,Power BI,Communication,2025-06-19,0,1,15+ yrs
+CAN-00116,Jaffna,Northern,25-29,O/L,16.2,Unemployed,1 week,220000,On-site,Any,Communication,Inventory Control,2025-09-03,1,0,15+ yrs
+CAN-00117,Kurunegala,North Western,35-39,A/L,13.2,Student,Immediate,250000,On-site,Day,Power BI,Data Entry,2025-09-30,0,1,10-15 yrs
+CAN-00118,Gampaha,Western,35-39,Diploma,7.7,Self-employed,Immediate,205000,Any,Night,Excel,Accounts,2025-06-13,0,0,5-10 yrs
+CAN-00119,Panadura,Western,40+,Diploma,4.0,Self-employed,2 weeks,125000,Remote,Any,CRM,Communication,2025-05-23,0,0,2-5 yrs
+CAN-00120,Colombo,Western,35-39,O/L,12.8,Employed,Immediate,245000,On-site,Any,Python,Excel,2025-10-03,0,0,10-15 yrs
+CAN-00121,Kandy,Central,35-39,O/L,5.2,Employed,Immediate,180000,Remote,Any,Data Entry,Excel,2026-10-01,0,0,5-10 yrs
+CAN-00122,Colombo,Western,30-34,A/L,15.3,Unemployed,3 months,220000,On-site,Any,Power BI,Flutter,2026-05-03,0,0,15+ yrs
+CAN-00123,Gampaha,Western,25-29,A/L,13.1,Unemployed,1 week,245000,On-site,Weekend,Excel,Power BI,2025-03-17,1,0,10-15 yrs
+CAN-00124,Anuradhapura,North Central,20-24,Master's,14.0,Unemployed,2 months,35000,On-site,Any,Inventory Control,Python,2025-04-03,1,0,10-15 yrs
+CAN-00125,Jaffna,Northern,30-34,Diploma,5.3,Unemployed,Immediate,220000,Any,Any,Customer Service,Flutter,2026-02-09,0,0,5-10 yrs
+CAN-00126,Colombo,Western,25-29,A/L,10.7,Employed,2 months,250000,Any,Rotational,Flutter,SQL,2025-08-28,0,0,10-15 yrs
+CAN-00127,Kurunegala,North Western,30-34,Bachelor's,0.2,Self-employed,3 months,115000,Hybrid,Rotational,Python,Python,2025-10-12,0,0,0-2 yrs
+CAN-00128,Matara,Southern,35-39,Bachelor's,3.0,Self-employed,1 week,40000,On-site,Day,SQL,Quality Control,2026-06-11,0,0,2-5 yrs
+CAN-00129,Moratuwa,Western,40+,Master's,7.3,Student,2 months,250000,On-site,Night,Communication,Communication,2025-05-29,0,1,5-10 yrs
+CAN-00130,Panadura,Western,30-34,Professional Qualification,2.4,Student,2 weeks,130000,On-site,Rotational,Networking,Project Coordination,2026-10-07,0,0,2-5 yrs
+CAN-00131,Jaffna,Northern,35-39,A/L,7.7,Unemployed,Immediate,85000,Remote,Day,Power BI,Project Coordination,2025-06-08,0,0,5-10 yrs
+CAN-00132,Gampaha,Western,40+,Higher Diploma,8.6,Student,Immediate,40000,Remote,Night,Power BI,Power BI,2026-05-04,0,1,5-10 yrs
+CAN-00133,Galle,Southern,40+,Master's,4.5,Student,1 week,145000,Remote,Night,SQL,Python,2025-09-13,0,0,2-5 yrs
+CAN-00134,Kalutara,Western,20-24,Diploma,10.9,Self-employed,3 months,130000,Remote,Any,Power BI,Communication,2025-10-22,1,0,10-15 yrs
+CAN-00135,Colombo,Western,35-39,Higher Diploma,0.8,Employed,2 months,65000,Any,Weekend,SQL,Project Coordination,2025-08-16,0,0,0-2 yrs
+CAN-00136,Gampaha,Western,20-24,O/L,6.3,Student,3 months,35000,Hybrid,Any,Accounts,SQL,2025-01-17,0,1,5-10 yrs
+CAN-00137,Kalutara,Western,35-39,A/L,1.8,Employed,2 months,240000,Hybrid,Day,Quality Control,Excel,2026-09-28,0,0,0-2 yrs
+CAN-00138,Colombo,Western,40+,Professional Qualification,1.4,Self-employed,2 weeks,185000,Remote,Rotational,CRM,Payroll,2025-07-18,0,0,0-2 yrs
+CAN-00139,Kandy,Central,30-34,Professional Qualification,16.9,Employed,Immediate,65000,Hybrid,Night,Power BI,Customer Service,2025-11-06,0,0,15+ yrs
+CAN-00140,Kandy,Central,40+,Master's,14.4,Student,2 weeks,195000,Hybrid,Night,Accounts,Data Entry,2026-09-15,0,1,10-15 yrs
+CAN-00141,Negombo,Western,30-34,O/L,14.1,Student,2 weeks,165000,Hybrid,Night,CRM,Python,2026-04-28,0,1,10-15 yrs
+CAN-00142,Gampaha,Western,35-39,O/L,8.2,Employed,3 months,245000,Any,Rotational,Networking,Accounts,2026-07-08,0,0,5-10 yrs
+CAN-00143,Colombo,Western,25-29,A/L,10.1,Unemployed,2 weeks,120000,Remote,Rotational,Quality Control,Networking,2026-06-28,0,0,10-15 yrs
+CAN-00144,Colombo,Western,20-24,Bachelor's,15.0,Student,2 months,240000,Any,Rotational,CRM,Figma,2026-10-11,1,1,10-15 yrs
+CAN-00145,Matara,Southern,20-24,O/L,1.0,Employed,2 months,190000,Hybrid,Rotational,Payroll,Project Coordination,2025-01-15,0,0,0-2 yrs
+CAN-00146,Jaffna,Northern,30-34,Higher Diploma,6.8,Unemployed,1 week,190000,Hybrid,Rotational,AutoCAD,Excel,2025-09-02,0,0,5-10 yrs
+CAN-00147,Panadura,Western,40+,Bachelor's,17.4,Unemployed,3 months,100000,Hybrid,Night,Flutter,Project Coordination,2025-08-08,0,0,15+ yrs
+CAN-00148,Moratuwa,Western,35-39,Professional Qualification,12.5,Unemployed,3 months,250000,Remote,Night,Networking,Negotiation,2026-01-29,0,0,10-15 yrs
+CAN-00149,Moratuwa,Western,20-24,Professional Qualification,16.7,Self-employed,Immediate,175000,On-site,Rotational,Accounts,AutoCAD,2025-03-30,1,0,15+ yrs
+CAN-00150,Kurunegala,North Western,35-39,A/L,7.3,Employed,1 month,160000,Remote,Weekend,AutoCAD,Flutter,2026-08-20,0,0,5-10 yrs
+CAN-00151,Galle,Southern,25-29,O/L,11.7,Unemployed,2 weeks,65000,Any,Rotational,Power BI,SQL,2026-05-03,0,0,10-15 yrs
+CAN-00152,Matara,Southern,35-39,A/L,2.1,Self-employed,1 month,235000,Remote,Weekend,SQL,Accounts,2025-03-07,0,0,2-5 yrs
+CAN-00153,Kandy,Central,25-29,O/L,3.0,Self-employed,3 months,215000,Hybrid,Day,AutoCAD,Figma,2025-04-27,0,0,2-5 yrs
+CAN-00154,Kalutara,Western,40+,Diploma,14.0,Employed,Immediate,250000,Any,Weekend,Project Coordination,Project Coordination,2025-06-15,0,0,10-15 yrs
+CAN-00155,Negombo,Western,40+,Higher Diploma,15.7,Unemployed,Immediate,115000,Remote,Weekend,SQL,Flutter,2025-07-07,0,0,15+ yrs
+CAN-00156,Kalutara,Western,35-39,Bachelor's,16.0,Student,2 weeks,160000,Any,Any,CRM,Flutter,2025-05-16,0,1,15+ yrs
+CAN-00157,Colombo,Western,25-29,Higher Diploma,1.2,Employed,2 weeks,240000,On-site,Day,Payroll,SQL,2025-07-16,0,0,0-2 yrs
+CAN-00158,Anuradhapura,North Central,30-34,O/L,9.8,Employed,2 months,170000,Any,Rotational,Project Coordination,Python,2025-01-29,0,0,5-10 yrs
+CAN-00159,Kandy,Central,20-24,Professional Qualification,13.9,Self-employed,1 week,55000,On-site,Night,Quality Control,SQL,2026-05-16,1,0,10-15 yrs
+CAN-00160,Colombo,Western,40+,Diploma,10.5,Self-employed,2 months,65000,On-site,Rotational,Negotiation,Quality Control,2026-07-03,0,0,10-15 yrs
+CAN-00161,Jaffna,Northern,20-24,Diploma,13.7,Self-employed,1 week,95000,On-site,Rotational,AutoCAD,Payroll,2025-06-22,1,0,10-15 yrs
+CAN-00162,Kandy,Central,30-34,Higher Diploma,16.4,Unemployed,3 months,95000,Remote,Weekend,Inventory Control,Figma,2026-04-06,0,0,15+ yrs
+CAN-00163,Gampaha,Western,35-39,Diploma,9.4,Student,2 months,240000,On-site,Any,Project Coordination,Project Coordination,2026-11-11,0,1,5-10 yrs
+CAN-00164,Moratuwa,Western,30-34,O/L,14.4,Employed,2 months,195000,Remote,Night,SQL,Communication,2026-09-26,0,0,10-15 yrs
+CAN-00165,Kandy,Central,40+,Master's,16.7,Student,Immediate,105000,On-site,Night,Payroll,Project Coordination,2026-01-27,0,1,15+ yrs
+CAN-00166,Gampaha,Western,40+,Diploma,1.2,Employed,1 month,215000,Any,Any,Flutter,Project Coordination,2025-01-22,0,0,0-2 yrs
+CAN-00167,Negombo,Western,40+,A/L,10.2,Student,1 month,135000,On-site,Night,Communication,Python,2025-06-15,0,1,10-15 yrs
+CAN-00168,Colombo,Western,20-24,Diploma,1.7,Unemployed,1 week,100000,Hybrid,Any,Networking,Figma,2025-08-15,0,0,0-2 yrs
+CAN-00169,Galle,Southern,20-24,A/L,0.5,Student,2 weeks,180000,Remote,Any,Quality Control,Payroll,2026-10-08,0,0,0-2 yrs
+CAN-00170,Moratuwa,Western,25-29,Higher Diploma,8.1,Student,2 months,75000,On-site,Weekend,Figma,Python,2026-11-21,0,1,5-10 yrs
+CAN-00171,Anuradhapura,North Central,30-34,O/L,4.2,Unemployed,2 months,180000,Any,Night,Data Entry,Payroll,2026-03-09,0,0,2-5 yrs
+CAN-00172,Matara,Southern,25-29,Diploma,11.5,Employed,3 months,40000,Remote,Night,SQL,AutoCAD,2025-09-25,0,0,10-15 yrs
+CAN-00173,Colombo,Western,40+,O/L,17.2,Self-employed,3 months,200000,On-site,Any,Inventory Control,Payroll,2026-10-26,0,0,15+ yrs
+CAN-00174,Kandy,Central,20-24,Bachelor's,12.2,Self-employed,Immediate,150000,Remote,Day,Python,AutoCAD,2025-09-14,1,0,10-15 yrs
+CAN-00175,Negombo,Western,35-39,Master's,14.1,Employed,Immediate,75000,Remote,Rotational,Payroll,CRM,2025-09-28,0,0,10-15 yrs
+CAN-00176,Gampaha,Western,20-24,Diploma,0.1,Employed,1 week,195000,Remote,Rotational,Figma,Python,2026-03-01,0,0,0-2 yrs
+CAN-00177,Jaffna,Northern,30-34,Higher Diploma,14.3,Self-employed,1 week,240000,Remote,Rotational,Networking,Project Coordination,2026-10-21,0,0,10-15 yrs
+CAN-00178,Negombo,Western,25-29,Professional Qualification,17.5,Student,Immediate,220000,Hybrid,Weekend,AutoCAD,Flutter,2025-07-26,1,1,15+ yrs
+CAN-00179,Galle,Southern,25-29,Bachelor's,14.8,Unemployed,2 weeks,70000,On-site,Day,Accounts,Accounts,2026-02-17,1,0,10-15 yrs
+CAN-00180,Colombo,Western,40+,Bachelor's,9.8,Employed,1 month,40000,Remote,Any,Networking,Communication,2025-11-26,0,0,5-10 yrs
+CAN-00181,Negombo,Western,30-34,Master's,14.5,Unemployed,1 week,250000,On-site,Weekend,Accounts,Data Entry,2026-03-16,0,0,10-15 yrs
+CAN-00182,Kandy,Central,25-29,Bachelor's,0.5,Unemployed,2 weeks,190000,Any,Day,Figma,Networking,2025-05-16,0,0,0-2 yrs
+CAN-00183,Moratuwa,Western,35-39,Professional Qualification,17.2,Employed,1 month,225000,Remote,Rotational,Networking,Negotiation,2026-03-09,0,0,15+ yrs
+CAN-00184,Kurunegala,North Western,35-39,Higher Diploma,0.5,Self-employed,1 month,115000,Any,Night,Accounts,AutoCAD,2026-03-26,0,0,0-2 yrs
+CAN-00185,Moratuwa,Western,35-39,Professional Qualification,3.4,Student,1 week,110000,Hybrid,Rotational,Networking,Quality Control,2026-01-20,0,0,2-5 yrs
+CAN-00186,Galle,Southern,20-24,Bachelor's,9.4,Self-employed,1 week,120000,Hybrid,Any,Power BI,AutoCAD,2026-04-14,1,0,5-10 yrs
+CAN-00187,Anuradhapura,North Central,35-39,Diploma,5.9,Employed,1 month,120000,Any,Weekend,Negotiation,Negotiation,2025-02-19,0,0,5-10 yrs
+CAN-00188,Kurunegala,North Western,35-39,A/L,6.7,Student,Immediate,160000,Any,Day,Networking,Quality Control,2025-05-31,0,1,5-10 yrs
+CAN-00189,Anuradhapura,North Central,25-29,Master's,14.4,Unemployed,2 months,195000,Hybrid,Night,Power BI,Inventory Control,2025-03-09,1,0,10-15 yrs
+CAN-00190,Kurunegala,North Western,20-24,Bachelor's,7.8,Self-employed,2 months,220000,Remote,Any,Excel,Python,2025-11-27,0,0,5-10 yrs
+CAN-00191,Gampaha,Western,35-39,Master's,16.9,Self-employed,Immediate,190000,Remote,Weekend,Communication,Data Entry,2026-08-27,0,0,15+ yrs
+CAN-00192,Anuradhapura,North Central,40+,Bachelor's,16.3,Unemployed,Immediate,130000,On-site,Weekend,Inventory Control,Power BI,2026-11-26,0,0,15+ yrs
+CAN-00193,Colombo,Western,30-34,Higher Diploma,3.0,Student,3 months,45000,On-site,Rotational,Accounts,Excel,2025-04-11,0,0,2-5 yrs
+CAN-00194,Kurunegala,North Western,30-34,O/L,8.7,Student,3 months,235000,On-site,Any,Figma,Communication,2025-08-25,0,1,5-10 yrs
+CAN-00195,Panadura,Western,20-24,Professional Qualification,12.9,Employed,2 months,230000,On-site,Any,Project Coordination,CRM,2025-04-30,1,0,10-15 yrs
+CAN-00196,Colombo,Western,30-34,A/L,6.7,Student,2 months,190000,Remote,Rotational,Customer Service,Data Entry,2025-09-16,0,1,5-10 yrs
+CAN-00197,Kalutara,Western,30-34,Diploma,7.3,Self-employed,2 months,225000,On-site,Rotational,SQL,Python,2026-04-17,0,0,5-10 yrs
+CAN-00198,Kurunegala,North Western,40+,Master's,4.6,Unemployed,1 week,140000,Remote,Weekend,CRM,Inventory Control,2025-02-25,0,0,2-5 yrs
+CAN-00199,Panadura,Western,25-29,Professional Qualification,6.7,Self-employed,2 weeks,250000,On-site,Weekend,Python,Excel,2025-07-22,0,0,5-10 yrs
+CAN-00200,Kalutara,Western,20-24,Bachelor's,7.7,Self-employed,2 weeks,225000,Hybrid,Any,SQL,Data Entry,2026-06-27,0,0,5-10 yrs
+CAN-00201,Moratuwa,Western,20-24,Master's,6.4,Self-employed,Immediate,245000,Hybrid,Rotational,AutoCAD,CRM,2026-04-29,0,0,5-10 yrs
+CAN-00202,Kalutara,Western,30-34,O/L,16.9,Student,1 month,50000,On-site,Rotational,Figma,Negotiation,2026-04-20,0,1,15+ yrs
+CAN-00203,Matara,Southern,25-29,A/L,3.3,Student,2 weeks,100000,Hybrid,Weekend,Networking,Figma,2026-10-04,0,0,2-5 yrs
+CAN-00204,Moratuwa,Western,25-29,O/L,16.9,Employed,1 week,40000,Any,Any,Negotiation,Quality Control,2026-10-14,1,0,15+ yrs
+CAN-00205,Colombo,Western,30-34,O/L,15.6,Student,2 months,205000,Any,Rotational,Customer Service,Python,2025-12-01,0,1,15+ yrs
+CAN-00206,Gampaha,Western,35-39,Master's,9.7,Self-employed,Immediate,100000,On-site,Weekend,CRM,Inventory Control,2025-03-15,0,0,5-10 yrs
+CAN-00207,Kandy,Central,25-29,Diploma,16.7,Student,1 month,205000,Hybrid,Day,Payroll,Communication,2025-02-17,1,1,15+ yrs
+CAN-00208,Colombo,Western,35-39,Higher Diploma,1.7,Unemployed,2 weeks,40000,Any,Rotational,Data Entry,CRM,2025-07-21,0,0,0-2 yrs
+CAN-00209,Jaffna,Northern,40+,Bachelor's,2.0,Self-employed,1 month,230000,Any,Night,Inventory Control,Accounts,2026-12-02,0,0,0-2 yrs
+CAN-00210,Jaffna,Northern,40+,Diploma,7.9,Employed,1 month,45000,On-site,Weekend,Accounts,Flutter,2025-11-30,0,0,5-10 yrs
+CAN-00211,Kurunegala,North Western,35-39,A/L,10.1,Student,1 week,155000,Hybrid,Weekend,Payroll,Accounts,2026-12-02,0,1,10-15 yrs
+CAN-00212,Colombo,Western,20-24,O/L,2.6,Self-employed,1 week,185000,Any,Night,Negotiation,Quality Control,2026-09-06,0,0,2-5 yrs
+CAN-00213,Galle,Southern,40+,Professional Qualification,8.7,Student,1 month,85000,On-site,Rotational,Accounts,Power BI,2025-10-30,0,1,5-10 yrs
+CAN-00214,Negombo,Western,40+,Bachelor's,6.2,Unemployed,1 month,85000,Remote,Night,Excel,SQL,2026-06-04,0,0,5-10 yrs
+CAN-00215,Panadura,Western,30-34,Bachelor's,10.2,Self-employed,Immediate,195000,On-site,Weekend,Negotiation,Data Entry,2025-09-19,0,0,10-15 yrs
+CAN-00216,Galle,Southern,40+,Diploma,3.8,Student,2 weeks,125000,Hybrid,Any,CRM,Excel,2026-03-26,0,0,2-5 yrs
+CAN-00217,Kurunegala,North Western,40+,Diploma,16.9,Unemployed,1 month,225000,Any,Day,Quality Control,Accounts,2026-01-23,0,0,15+ yrs
+CAN-00218,Kalutara,Western,35-39,Professional Qualification,13.8,Unemployed,1 month,170000,Any,Weekend,Figma,Inventory Control,2025-03-03,0,0,10-15 yrs
+CAN-00219,Jaffna,Northern,30-34,Diploma,1.0,Employed,1 month,95000,Hybrid,Day,SQL,Project Coordination,2026-04-13,0,0,0-2 yrs
+CAN-00220,Colombo,Western,30-34,Master's,4.9,Student,1 week,85000,Any,Night,Power BI,Flutter,2025-02-13,0,0,2-5 yrs
+CAN-00221,Kandy,Central,25-29,Higher Diploma,7.3,Student,2 weeks,35000,On-site,Any,Accounts,Quality Control,2025-03-30,0,1,5-10 yrs
+CAN-00222,Moratuwa,Western,25-29,Master's,9.5,Employed,1 week,40000,Any,Day,Figma,Communication,2026-01-17,0,0,5-10 yrs
+CAN-00223,Kandy,Central,40+,Master's,14.7,Employed,Immediate,130000,Any,Rotational,Accounts,Flutter,2026-04-02,0,0,10-15 yrs
+CAN-00224,Colombo,Western,30-34,Higher Diploma,0.6,Self-employed,1 week,240000,Remote,Day,Payroll,Project Coordination,2025-09-30,0,0,0-2 yrs
+CAN-00225,Matara,Southern,35-39,Professional Qualification,2.2,Unemployed,3 months,110000,Remote,Weekend,Flutter,CRM,2026-04-11,0,0,2-5 yrs
+CAN-00226,Colombo,Western,40+,Higher Diploma,14.2,Student,1 month,110000,Remote,Night,Negotiation,Quality Control,2025-11-15,0,1,10-15 yrs
+CAN-00227,Kalutara,Western,35-39,A/L,0.4,Self-employed,1 month,55000,On-site,Day,Accounts,Data Entry,2025-06-02,0,0,0-2 yrs
+CAN-00228,Kalutara,Western,40+,Professional Qualification,7.5,Employed,3 months,220000,On-site,Weekend,Flutter,Customer Service,2026-02-28,0,0,5-10 yrs
+CAN-00229,Matara,Southern,35-39,Master's,8.2,Unemployed,Immediate,110000,Hybrid,Weekend,Python,Negotiation,2026-07-30,0,0,5-10 yrs
+CAN-00230,Anuradhapura,North Central,35-39,A/L,11.3,Self-employed,3 months,235000,On-site,Any,Flutter,CRM,2025-09-30,0,0,10-15 yrs
+CAN-00231,Panadura,Western,40+,Bachelor's,3.4,Unemployed,2 months,175000,Hybrid,Any,Quality Control,Negotiation,2025-05-24,0,0,2-5 yrs
+CAN-00232,Kandy,Central,30-34,Diploma,2.4,Self-employed,Immediate,235000,On-site,Rotational,Power BI,AutoCAD,2025-04-09,0,0,2-5 yrs
+CAN-00233,Jaffna,Northern,35-39,A/L,9.5,Self-employed,Immediate,90000,Remote,Rotational,Accounts,Project Coordination,2025-10-14,0,0,5-10 yrs
+CAN-00234,Panadura,Western,25-29,A/L,11.6,Student,3 months,120000,Hybrid,Weekend,Project Coordination,Power BI,2025-04-02,0,1,10-15 yrs
+CAN-00235,Jaffna,Northern,40+,Higher Diploma,9.2,Self-employed,1 month,70000,On-site,Rotational,Accounts,Project Coordination,2025-02-20,0,0,5-10 yrs
+CAN-00236,Moratuwa,Western,35-39,Bachelor's,15.8,Student,2 months,205000,Any,Rotational,Networking,SQL,2025-05-20,0,1,15+ yrs
+CAN-00237,Colombo,Western,30-34,Bachelor's,7.4,Employed,2 months,190000,Remote,Night,Quality Control,Communication,2026-04-24,0,0,5-10 yrs
+CAN-00238,Jaffna,Northern,30-34,Diploma,17.0,Employed,2 months,170000,Hybrid,Night,Flutter,Negotiation,2025-11-16,0,0,15+ yrs
+CAN-00239,Panadura,Western,20-24,Master's,2.2,Unemployed,1 week,190000,Remote,Night,Figma,Project Coordination,2025-08-30,0,0,2-5 yrs
+CAN-00240,Kandy,Central,25-29,Bachelor's,13.8,Employed,3 months,55000,On-site,Weekend,Accounts,Power BI,2025-12-16,1,0,10-15 yrs
+CAN-00241,Kandy,Central,30-34,O/L,12.3,Employed,3 months,155000,Any,Rotational,Inventory Control,Negotiation,2026-03-30,0,0,10-15 yrs
+CAN-00242,Kalutara,Western,35-39,A/L,6.9,Self-employed,2 months,40000,Hybrid,Night,AutoCAD,Networking,2025-12-21,0,0,5-10 yrs
+CAN-00243,Moratuwa,Western,30-34,A/L,12.4,Employed,3 months,100000,Remote,Night,Figma,Power BI,2025-07-15,0,0,10-15 yrs
+CAN-00244,Panadura,Western,35-39,Master's,14.8,Self-employed,1 week,200000,On-site,Day,AutoCAD,Accounts,2026-05-26,0,0,10-15 yrs
+CAN-00245,Kurunegala,North Western,25-29,Diploma,4.8,Employed,1 week,120000,Remote,Weekend,Negotiation,Power BI,2025-09-19,0,0,2-5 yrs
+CAN-00246,Negombo,Western,20-24,Bachelor's,9.3,Self-employed,1 month,185000,Any,Day,CRM,AutoCAD,2026-04-06,1,0,5-10 yrs
+CAN-00247,Kurunegala,North Western,35-39,Master's,6.4,Unemployed,1 week,210000,On-site,Rotational,AutoCAD,Networking,2025-01-17,0,0,5-10 yrs
+CAN-00248,Panadura,Western,40+,Bachelor's,12.9,Unemployed,2 months,175000,On-site,Day,Accounts,Excel,2025-11-29,0,0,10-15 yrs
+CAN-00249,Anuradhapura,North Central,35-39,Diploma,4.2,Student,1 week,175000,On-site,Night,Power BI,Excel,2025-08-11,0,0,2-5 yrs
+CAN-00250,Moratuwa,Western,20-24,O/L,6.4,Employed,1 month,140000,On-site,Rotational,SQL,Payroll,2026-08-29,0,0,5-10 yrs
+CAN-00251,Gampaha,Western,30-34,A/L,4.9,Unemployed,2 weeks,95000,On-site,Weekend,Data Entry,CRM,2026-10-30,0,0,2-5 yrs
+CAN-00252,Panadura,Western,30-34,Bachelor's,9.5,Self-employed,Immediate,205000,On-site,Rotational,CRM,Negotiation,2025-07-10,0,0,5-10 yrs
+CAN-00253,Anuradhapura,North Central,20-24,Master's,9.9,Self-employed,2 months,190000,Hybrid,Weekend,Quality Control,AutoCAD,2025-08-15,1,0,5-10 yrs
+CAN-00254,Matara,Southern,20-24,Master's,7.3,Employed,Immediate,60000,Any,Rotational,Excel,Communication,2026-11-22,0,0,5-10 yrs
+CAN-00255,Kalutara,Western,40+,O/L,7.6,Student,1 month,250000,Any,Weekend,Data Entry,Customer Service,2026-03-22,0,1,5-10 yrs
+CAN-00256,Moratuwa,Western,30-34,Diploma,1.5,Student,3 months,115000,Any,Weekend,Communication,Power BI,2026-07-25,0,0,0-2 yrs
+CAN-00257,Colombo,Western,20-24,Bachelor's,1.5,Self-employed,2 weeks,55000,Any,Night,Customer Service,Flutter,2025-01-23,0,0,0-2 yrs
+CAN-00258,Moratuwa,Western,25-29,Master's,15.0,Student,1 week,85000,On-site,Day,Customer Service,Payroll,2025-08-23,1,1,10-15 yrs
+CAN-00259,Gampaha,Western,20-24,Bachelor's,8.6,Student,Immediate,210000,Remote,Rotational,Excel,Negotiation,2025-05-25,1,1,5-10 yrs
+CAN-00260,Galle,Southern,30-34,Higher Diploma,14.2,Employed,1 month,85000,Remote,Any,CRM,Customer Service,2025-09-27,0,0,10-15 yrs
+CAN-00261,Kurunegala,North Western,25-29,Master's,2.5,Self-employed,2 weeks,45000,Hybrid,Any,AutoCAD,Negotiation,2025-01-20,0,0,2-5 yrs
+CAN-00262,Kandy,Central,30-34,A/L,13.3,Self-employed,2 weeks,175000,Hybrid,Any,Payroll,Customer Service,2025-01-17,0,0,10-15 yrs
+CAN-00263,Moratuwa,Western,25-29,Master's,10.8,Self-employed,Immediate,45000,Hybrid,Night,SQL,Inventory Control,2025-08-05,0,0,10-15 yrs
+CAN-00264,Kandy,Central,25-29,Higher Diploma,4.6,Student,1 week,35000,On-site,Any,Inventory Control,Data Entry,2025-12-02,0,0,2-5 yrs
+CAN-00265,Galle,Southern,25-29,Higher Diploma,16.0,Student,Immediate,155000,Hybrid,Any,SQL,Communication,2025-09-20,1,1,15+ yrs
+CAN-00266,Kandy,Central,35-39,Professional Qualification,13.9,Self-employed,2 months,100000,Hybrid,Weekend,Customer Service,Communication,2026-06-14,0,0,10-15 yrs
+CAN-00267,Moratuwa,Western,40+,O/L,2.2,Student,3 months,250000,Hybrid,Day,Accounts,Inventory Control,2025-10-03,0,0,2-5 yrs
+CAN-00268,Kurunegala,North Western,35-39,A/L,15.9,Student,1 month,140000,Hybrid,Weekend,Data Entry,SQL,2026-03-12,0,1,15+ yrs
+CAN-00269,Moratuwa,Western,30-34,Professional Qualification,14.5,Self-employed,Immediate,125000,Remote,Rotational,Project Coordination,AutoCAD,2025-11-10,0,0,10-15 yrs
+CAN-00270,Galle,Southern,35-39,Bachelor's,11.9,Student,2 weeks,35000,Remote,Night,Payroll,Inventory Control,2026-04-06,0,1,10-15 yrs
+CAN-00271,Jaffna,Northern,25-29,A/L,13.8,Self-employed,1 week,45000,On-site,Night,Data Entry,CRM,2025-08-05,1,0,10-15 yrs
+CAN-00272,Negombo,Western,35-39,O/L,3.9,Student,3 months,65000,Remote,Any,Power BI,Accounts,2025-01-13,0,0,2-5 yrs
+CAN-00273,Jaffna,Northern,20-24,A/L,0.6,Student,2 months,170000,Any,Night,Negotiation,Flutter,2025-07-15,0,0,0-2 yrs
+CAN-00274,Galle,Southern,30-34,Bachelor's,11.4,Self-employed,2 months,235000,Hybrid,Any,CRM,Accounts,2026-01-06,0,0,10-15 yrs
+CAN-00275,Kurunegala,North Western,35-39,Bachelor's,4.9,Self-employed,Immediate,160000,Remote,Rotational,Customer Service,Inventory Control,2025-08-04,0,0,2-5 yrs
+CAN-00276,Kandy,Central,30-34,O/L,17.4,Employed,1 month,195000,Remote,Rotational,Accounts,Python,2025-12-18,0,0,15+ yrs
+CAN-00277,Gampaha,Western,30-34,A/L,3.9,Self-employed,2 weeks,75000,Any,Day,Data Entry,Quality Control,2025-10-05,0,0,2-5 yrs
+CAN-00278,Panadura,Western,40+,Professional Qualification,15.2,Self-employed,1 month,125000,On-site,Rotational,AutoCAD,Python,2025-11-28,0,0,15+ yrs
+CAN-00279,Gampaha,Western,40+,Bachelor's,15.4,Employed,1 month,245000,Hybrid,Any,Accounts,Customer Service,2025-09-20,0,0,15+ yrs
+CAN-00280,Kurunegala,North Western,25-29,O/L,6.4,Student,1 week,160000,Remote,Day,Data Entry,Excel,2026-01-20,0,1,5-10 yrs
+CAN-00281,Moratuwa,Western,30-34,Professional Qualification,0.2,Employed,2 months,115000,Remote,Night,Customer Service,Accounts,2026-07-27,0,0,0-2 yrs
+CAN-00282,Kurunegala,North Western,25-29,Higher Diploma,5.5,Student,3 months,60000,Remote,Rotational,AutoCAD,Project Coordination,2025-08-23,0,1,5-10 yrs
+CAN-00283,Jaffna,Northern,30-34,Professional Qualification,3.1,Student,2 months,35000,Hybrid,Any,Inventory Control,Figma,2025-12-12,0,0,2-5 yrs
+CAN-00284,Matara,Southern,25-29,Bachelor's,6.7,Unemployed,1 week,185000,On-site,Any,Python,Inventory Control,2025-05-29,0,0,5-10 yrs
+CAN-00285,Kurunegala,North Western,35-39,Professional Qualification,4.0,Unemployed,2 months,130000,On-site,Weekend,Payroll,Flutter,2026-04-16,0,0,2-5 yrs
+CAN-00286,Panadura,Western,25-29,Professional Qualification,15.8,Unemployed,2 months,205000,Any,Rotational,Power BI,Customer Service,2026-05-16,1,0,15+ yrs
+CAN-00287,Anuradhapura,North Central,35-39,Higher Diploma,6.9,Self-employed,1 week,115000,Hybrid,Any,Python,Power BI,2025-04-29,0,0,5-10 yrs
+CAN-00288,Negombo,Western,40+,Bachelor's,13.9,Student,1 month,190000,Remote,Any,Negotiation,Negotiation,2025-12-21,0,1,10-15 yrs
+CAN-00289,Kurunegala,North Western,40+,A/L,2.5,Self-employed,1 week,210000,On-site,Any,Python,Power BI,2026-08-22,0,0,2-5 yrs
+CAN-00290,Galle,Southern,20-24,Diploma,16.3,Unemployed,1 month,225000,Any,Any,Power BI,SQL,2025-02-20,1,0,15+ yrs
+CAN-00291,Kalutara,Western,40+,O/L,8.6,Unemployed,3 months,195000,Hybrid,Day,Payroll,Customer Service,2026-02-10,0,0,5-10 yrs
+CAN-00292,Kurunegala,North Western,40+,Professional Qualification,8.4,Unemployed,3 months,160000,On-site,Day,Accounts,AutoCAD,2025-07-28,0,0,5-10 yrs
+CAN-00293,Kalutara,Western,20-24,Professional Qualification,11.6,Self-employed,Immediate,120000,Any,Night,Python,Quality Control,2026-12-11,1,0,10-15 yrs
+CAN-00294,Kurunegala,North Western,25-29,Bachelor's,15.5,Unemployed,2 months,225000,Remote,Night,SQL,Payroll,2026-04-23,1,0,15+ yrs
+CAN-00295,Matara,Southern,20-24,Professional Qualification,16.1,Unemployed,3 months,95000,On-site,Rotational,CRM,AutoCAD,2026-06-08,1,0,15+ yrs
+CAN-00296,Galle,Southern,30-34,Diploma,6.5,Unemployed,Immediate,235000,Any,Weekend,Negotiation,Python,2025-12-02,0,0,5-10 yrs
+CAN-00297,Anuradhapura,North Central,20-24,Higher Diploma,16.8,Student,1 month,190000,Hybrid,Day,AutoCAD,Accounts,2026-08-04,1,1,15+ yrs
+CAN-00298,Panadura,Western,35-39,Master's,9.9,Self-employed,2 months,135000,Remote,Weekend,Excel,Data Entry,2025-12-11,0,0,5-10 yrs
+CAN-00299,Negombo,Western,35-39,Bachelor's,8.4,Student,3 months,130000,Any,Day,Flutter,Customer Service,2025-09-01,0,1,5-10 yrs
+CAN-00300,Matara,Southern,40+,A/L,7.1,Student,2 weeks,40000,On-site,Night,Negotiation,Figma,2025-06-14,0,1,5-10 yrs
+CAN-00301,Panadura,Western,40+,A/L,9.7,Unemployed,2 months,135000,On-site,Weekend,AutoCAD,Accounts,2026-01-13,0,0,5-10 yrs
+CAN-00302,Kurunegala,North Western,35-39,Professional Qualification,17.5,Self-employed,Immediate,65000,On-site,Day,Python,Payroll,2026-04-01,0,0,15+ yrs
+CAN-00303,Matara,Southern,20-24,Bachelor's,7.4,Self-employed,2 weeks,175000,Any,Weekend,Negotiation,Customer Service,2025-02-01,0,0,5-10 yrs
+CAN-00304,Moratuwa,Western,40+,Bachelor's,5.2,Self-employed,1 week,125000,Any,Weekend,SQL,Excel,2026-04-07,0,0,5-10 yrs
+CAN-00305,Kurunegala,North Western,35-39,Master's,9.9,Unemployed,3 months,170000,Remote,Night,Flutter,CRM,2025-12-02,0,0,5-10 yrs
+CAN-00306,Kandy,Central,35-39,Professional Qualification,1.7,Student,1 week,115000,Hybrid,Any,Accounts,Communication,2025-12-10,0,0,0-2 yrs
+CAN-00307,Negombo,Western,20-24,Bachelor's,7.1,Employed,1 week,155000,Remote,Weekend,Accounts,Negotiation,2025-08-22,0,0,5-10 yrs
+CAN-00308,Matara,Southern,20-24,Diploma,4.7,Student,1 week,205000,Any,Night,CRM,Accounts,2026-05-17,0,0,2-5 yrs
+CAN-00309,Kandy,Central,30-34,Bachelor's,14.7,Student,Immediate,60000,On-site,Night,Excel,Quality Control,2026-02-12,0,1,10-15 yrs
+CAN-00310,Panadura,Western,20-24,Master's,6.1,Self-employed,2 months,115000,On-site,Day,Inventory Control,Negotiation,2026-09-12,0,0,5-10 yrs
+CAN-00311,Kurunegala,North Western,30-34,Higher Diploma,2.0,Self-employed,2 months,120000,Any,Night,AutoCAD,Communication,2026-03-29,0,0,0-2 yrs
+CAN-00312,Anuradhapura,North Central,20-24,Professional Qualification,8.7,Unemployed,3 months,95000,On-site,Any,AutoCAD,Data Entry,2026-06-02,1,0,5-10 yrs
+CAN-00313,Matara,Southern,20-24,Higher Diploma,15.1,Employed,2 weeks,240000,Remote,Day,Project Coordination,Python,2025-03-11,1,0,15+ yrs
+CAN-00314,Anuradhapura,North Central,35-39,Higher Diploma,2.2,Unemployed,3 months,235000,Hybrid,Day,Accounts,Negotiation,2026-10-19,0,0,2-5 yrs
+CAN-00315,Gampaha,Western,30-34,A/L,17.2,Student,2 months,45000,On-site,Day,Accounts,Data Entry,2026-06-07,0,1,15+ yrs
+CAN-00316,Matara,Southern,20-24,Diploma,16.3,Employed,2 months,90000,Any,Weekend,Quality Control,Networking,2025-08-31,1,0,15+ yrs
+CAN-00317,Anuradhapura,North Central,30-34,Professional Qualification,13.4,Self-employed,Immediate,215000,Any,Day,Accounts,Payroll,2025-12-29,0,0,10-15 yrs
+CAN-00318,Negombo,Western,35-39,Higher Diploma,0.4,Student,1 week,130000,Any,Weekend,Project Coordination,CRM,2025-06-28,0,0,0-2 yrs
+CAN-00319,Negombo,Western,35-39,Master's,14.7,Employed,1 week,140000,Any,Rotational,CRM,Data Entry,2026-02-20,0,0,10-15 yrs
+CAN-00320,Gampaha,Western,25-29,Bachelor's,6.9,Student,2 months,215000,Hybrid,Rotational,Power BI,Data Entry,2026-08-02,0,1,5-10 yrs
+CAN-00321,Moratuwa,Western,20-24,A/L,8.1,Student,1 month,205000,Hybrid,Rotational,AutoCAD,Communication,2026-01-05,1,1,5-10 yrs
+CAN-00322,Matara,Southern,40+,Master's,1.7,Student,1 week,110000,On-site,Rotational,Data Entry,Figma,2025-10-26,0,0,0-2 yrs
+CAN-00323,Anuradhapura,North Central,35-39,Professional Qualification,7.9,Employed,3 months,70000,Remote,Weekend,Power BI,Power BI,2025-09-19,0,0,5-10 yrs
+CAN-00324,Jaffna,Northern,40+,Bachelor's,5.4,Self-employed,Immediate,200000,Any,Any,Quality Control,SQL,2026-06-29,0,0,5-10 yrs
+CAN-00325,Kurunegala,North Western,20-24,A/L,14.4,Employed,1 month,185000,On-site,Rotational,Power BI,Quality Control,2025-08-21,1,0,10-15 yrs
+CAN-00326,Panadura,Western,20-24,Bachelor's,8.0,Student,Immediate,125000,Hybrid,Rotational,Accounts,Excel,2026-04-22,0,1,5-10 yrs
+CAN-00327,Jaffna,Northern,25-29,Diploma,3.4,Employed,1 week,165000,On-site,Any,Customer Service,Project Coordination,2025-08-03,0,0,2-5 yrs
+CAN-00328,Anuradhapura,North Central,20-24,Bachelor's,11.5,Unemployed,Immediate,140000,Remote,Weekend,Communication,Project Coordination,2026-05-12,1,0,10-15 yrs
+CAN-00329,Kalutara,Western,35-39,O/L,0.2,Unemployed,1 week,70000,Any,Day,Networking,Python,2025-10-10,0,0,0-2 yrs
+CAN-00330,Panadura,Western,30-34,Diploma,10.2,Employed,1 month,35000,Remote,Weekend,Project Coordination,Power BI,2025-07-14,0,0,10-15 yrs
+CAN-00331,Jaffna,Northern,20-24,O/L,10.4,Employed,Immediate,90000,Remote,Rotational,SQL,Customer Service,2026-10-06,1,0,10-15 yrs
+CAN-00332,Panadura,Western,35-39,O/L,9.6,Employed,1 week,130000,Hybrid,Any,Networking,SQL,2025-01-24,0,0,5-10 yrs
+CAN-00333,Anuradhapura,North Central,30-34,Higher Diploma,17.3,Self-employed,1 week,155000,Remote,Any,Inventory Control,Python,2025-12-01,0,0,15+ yrs
+CAN-00334,Jaffna,Northern,40+,Bachelor's,0.5,Unemployed,2 weeks,40000,Any,Rotational,Figma,Excel,2026-10-07,0,0,0-2 yrs
+CAN-00335,Moratuwa,Western,30-34,Diploma,1.2,Self-employed,1 week,105000,Hybrid,Day,Data Entry,Inventory Control,2026-01-02,0,0,0-2 yrs
+CAN-00336,Kurunegala,North Western,40+,Bachelor's,0.3,Employed,2 months,195000,Remote,Day,Negotiation,Inventory Control,2025-01-24,0,0,0-2 yrs
+CAN-00337,Kandy,Central,35-39,Professional Qualification,14.1,Unemployed,2 weeks,50000,Any,Rotational,AutoCAD,Inventory Control,2026-03-15,0,0,10-15 yrs
+CAN-00338,Colombo,Western,40+,Bachelor's,13.3,Self-employed,2 weeks,250000,Any,Rotational,Accounts,Accounts,2026-05-24,0,0,10-15 yrs
+CAN-00339,Moratuwa,Western,40+,Master's,15.8,Self-employed,1 month,110000,On-site,Weekend,Flutter,Accounts,2026-05-18,0,0,15+ yrs
+CAN-00340,Gampaha,Western,40+,Higher Diploma,15.5,Self-employed,1 week,75000,Any,Rotational,Figma,Excel,2026-09-08,0,0,15+ yrs
+CAN-00341,Moratuwa,Western,40+,Higher Diploma,7.9,Employed,1 month,185000,Remote,Rotational,Payroll,Inventory Control,2026-05-15,0,0,5-10 yrs
+CAN-00342,Kurunegala,North Western,25-29,Professional Qualification,10.1,Unemployed,1 week,105000,Any,Rotational,SQL,Python,2025-02-06,0,0,10-15 yrs
+CAN-00343,Gampaha,Western,25-29,O/L,9.1,Unemployed,1 month,110000,Any,Day,Data Entry,Excel,2025-02-12,0,0,5-10 yrs
+CAN-00344,Gampaha,Western,35-39,Professional Qualification,15.3,Unemployed,2 weeks,70000,Hybrid,Weekend,Quality Control,Excel,2025-02-09,0,0,15+ yrs
+CAN-00345,Jaffna,Northern,20-24,Master's,7.7,Self-employed,Immediate,130000,Remote,Day,Figma,SQL,2025-02-12,0,0,5-10 yrs
+CAN-00346,Gampaha,Western,20-24,Professional Qualification,14.3,Unemployed,2 months,225000,Hybrid,Rotational,Figma,Networking,2025-02-24,1,0,10-15 yrs
+CAN-00347,Colombo,Western,25-29,A/L,11.5,Student,3 months,205000,Remote,Night,Project Coordination,Power BI,2026-11-12,0,1,10-15 yrs
+CAN-00348,Galle,Southern,25-29,Master's,11.6,Student,3 months,185000,Hybrid,Weekend,Flutter,Excel,2025-10-11,0,1,10-15 yrs
+CAN-00349,Negombo,Western,35-39,Bachelor's,11.3,Student,2 weeks,95000,On-site,Rotational,Communication,Data Entry,2025-05-30,0,1,10-15 yrs
+CAN-00350,Colombo,Western,20-24,O/L,0.1,Employed,2 months,150000,Any,Any,AutoCAD,Communication,2025-06-18,0,0,0-2 yrs
+CAN-00351,Jaffna,Northern,35-39,O/L,8.3,Unemployed,Immediate,35000,Remote,Weekend,Communication,AutoCAD,2025-03-21,0,0,5-10 yrs
+CAN-00352,Galle,Southern,30-34,Diploma,14.8,Employed,1 month,75000,On-site,Day,Project Coordination,Data Entry,2026-05-07,0,0,10-15 yrs
+CAN-00353,Anuradhapura,North Central,40+,Higher Diploma,10.9,Self-employed,2 months,225000,Remote,Any,Figma,Accounts,2025-11-10,0,0,10-15 yrs
+CAN-00354,Kalutara,Western,35-39,Bachelor's,17.2,Self-employed,1 week,90000,Any,Night,Project Coordination,Customer Service,2025-09-26,0,0,15+ yrs
+CAN-00355,Matara,Southern,35-39,Diploma,6.4,Employed,2 months,135000,Remote,Rotational,Negotiation,Excel,2026-11-22,0,0,5-10 yrs
+CAN-00356,Galle,Southern,25-29,Master's,3.5,Self-employed,Immediate,40000,Remote,Rotational,Data Entry,Negotiation,2026-02-21,0,0,2-5 yrs
+CAN-00357,Matara,Southern,25-29,Bachelor's,17.7,Employed,3 months,220000,On-site,Rotational,CRM,Flutter,2026-03-12,1,0,15+ yrs
+CAN-00358,Moratuwa,Western,20-24,Master's,7.4,Employed,1 week,70000,Any,Rotational,Power BI,Communication,2026-05-08,0,0,5-10 yrs
+CAN-00359,Jaffna,Northern,25-29,Bachelor's,11.9,Employed,2 weeks,120000,Any,Any,Negotiation,Customer Service,2026-05-28,0,0,10-15 yrs
+CAN-00360,Kandy,Central,30-34,Professional Qualification,2.6,Unemployed,2 weeks,95000,Hybrid,Weekend,Negotiation,Python,2025-07-25,0,0,2-5 yrs
+CAN-00361,Kalutara,Western,30-34,Higher Diploma,1.4,Employed,3 months,250000,Any,Day,AutoCAD,Accounts,2025-12-10,0,0,0-2 yrs
+CAN-00362,Colombo,Western,20-24,Bachelor's,17.5,Student,1 month,185000,Hybrid,Night,SQL,Quality Control,2025-05-31,1,1,15+ yrs
+CAN-00363,Panadura,Western,20-24,Higher Diploma,3.9,Employed,2 months,35000,Remote,Night,Communication,Payroll,2026-10-21,0,0,2-5 yrs
+CAN-00364,Kandy,Central,30-34,A/L,13.6,Unemployed,Immediate,170000,On-site,Any,Figma,CRM,2025-03-31,0,0,10-15 yrs
+CAN-00365,Moratuwa,Western,40+,Higher Diploma,1.1,Unemployed,3 months,225000,Remote,Night,SQL,Quality Control,2025-12-26,0,0,0-2 yrs
+CAN-00366,Negombo,Western,30-34,Diploma,7.1,Self-employed,1 week,215000,On-site,Day,Payroll,Accounts,2025-08-30,0,0,5-10 yrs
+CAN-00367,Kandy,Central,40+,Master's,1.9,Unemployed,1 week,80000,Any,Day,Flutter,Communication,2026-09-09,0,0,0-2 yrs
+CAN-00368,Kandy,Central,25-29,Professional Qualification,17.1,Employed,2 months,220000,On-site,Night,Negotiation,Negotiation,2026-01-06,1,0,15+ yrs
+CAN-00369,Matara,Southern,25-29,Master's,12.0,Employed,3 months,135000,Remote,Rotational,Power BI,Accounts,2026-01-11,0,0,10-15 yrs
+CAN-00370,Anuradhapura,North Central,35-39,Professional Qualification,3.4,Self-employed,1 month,135000,Any,Rotational,Excel,Communication,2026-01-08,0,0,2-5 yrs
+CAN-00371,Galle,Southern,35-39,O/L,12.0,Self-employed,2 weeks,240000,Hybrid,Any,Networking,Project Coordination,2025-10-20,0,0,10-15 yrs
+CAN-00372,Gampaha,Western,30-34,Bachelor's,1.8,Self-employed,Immediate,90000,On-site,Day,Power BI,Flutter,2026-05-07,0,0,0-2 yrs
+CAN-00373,Kalutara,Western,25-29,Master's,9.2,Unemployed,2 weeks,95000,Hybrid,Weekend,AutoCAD,Excel,2026-08-21,0,0,5-10 yrs
+CAN-00374,Galle,Southern,25-29,Professional Qualification,7.5,Unemployed,3 months,115000,Any,Rotational,CRM,CRM,2026-02-19,0,0,5-10 yrs
+CAN-00375,Moratuwa,Western,20-24,Master's,3.9,Employed,1 week,120000,On-site,Rotational,Communication,SQL,2026-04-23,0,0,2-5 yrs
+CAN-00376,Matara,Southern,40+,Master's,1.3,Student,3 months,250000,Any,Rotational,Inventory Control,SQL,2025-12-29,0,0,0-2 yrs
+CAN-00377,Gampaha,Western,40+,Higher Diploma,6.6,Student,2 weeks,215000,Remote,Weekend,SQL,Communication,2025-11-21,0,1,5-10 yrs
+CAN-00378,Kandy,Central,25-29,Master's,12.5,Employed,1 week,240000,Remote,Night,Communication,Customer Service,2026-08-28,0,0,10-15 yrs
+CAN-00379,Panadura,Western,20-24,Master's,1.2,Student,2 months,170000,On-site,Day,Payroll,Accounts,2026-04-28,0,0,0-2 yrs
+CAN-00380,Kurunegala,North Western,40+,Master's,14.3,Student,3 months,235000,Any,Night,Figma,Flutter,2026-08-07,0,1,10-15 yrs
+CAN-00381,Jaffna,Northern,30-34,Higher Diploma,14.7,Employed,2 weeks,230000,Hybrid,Day,Accounts,Excel,2026-05-20,0,0,10-15 yrs
+CAN-00382,Negombo,Western,25-29,Bachelor's,2.0,Self-employed,1 week,135000,On-site,Rotational,Excel,Project Coordination,2025-03-31,0,0,0-2 yrs
+CAN-00383,Anuradhapura,North Central,25-29,O/L,10.9,Student,3 months,105000,On-site,Day,Flutter,Networking,2026-04-22,0,1,10-15 yrs
+CAN-00384,Matara,Southern,25-29,Professional Qualification,7.6,Student,2 weeks,130000,On-site,Day,Payroll,Python,2026-05-23,0,1,5-10 yrs
+CAN-00385,Gampaha,Western,35-39,Diploma,6.9,Self-employed,1 month,70000,Any,Rotational,CRM,CRM,2026-03-09,0,0,5-10 yrs
+CAN-00386,Gampaha,Western,30-34,Higher Diploma,15.0,Unemployed,2 months,215000,Remote,Weekend,Inventory Control,Customer Service,2025-07-22,0,0,10-15 yrs
+CAN-00387,Anuradhapura,North Central,30-34,Professional Qualification,17.7,Student,3 months,125000,Any,Weekend,Communication,Accounts,2025-02-15,0,1,15+ yrs
+CAN-00388,Matara,Southern,30-34,Master's,11.1,Unemployed,2 weeks,90000,On-site,Day,AutoCAD,Figma,2026-07-05,0,0,10-15 yrs
+CAN-00389,Moratuwa,Western,35-39,Bachelor's,4.4,Employed,1 week,100000,Any,Any,Power BI,Power BI,2026-08-20,0,0,2-5 yrs
+CAN-00390,Jaffna,Northern,25-29,Bachelor's,13.0,Unemployed,2 weeks,210000,Remote,Any,Flutter,CRM,2026-08-19,0,0,10-15 yrs
+CAN-00391,Kalutara,Western,30-34,O/L,9.3,Student,1 month,55000,Hybrid,Any,Networking,Accounts,2026-06-04,0,1,5-10 yrs
+CAN-00392,Kurunegala,North Western,40+,Diploma,14.7,Employed,1 month,105000,On-site,Weekend,Figma,Accounts,2026-05-22,0,0,10-15 yrs
+CAN-00393,Colombo,Western,40+,Professional Qualification,4.0,Employed,1 month,240000,Any,Any,Communication,Python,2026-07-08,0,0,2-5 yrs
+CAN-00394,Kalutara,Western,25-29,Higher Diploma,2.0,Student,Immediate,80000,Hybrid,Any,Quality Control,Inventory Control,2025-04-30,0,0,0-2 yrs
+CAN-00395,Panadura,Western,20-24,Professional Qualification,16.6,Student,3 months,235000,Remote,Weekend,Networking,AutoCAD,2025-09-11,1,1,15+ yrs
+CAN-00396,Panadura,Western,35-39,O/L,5.7,Self-employed,1 month,140000,On-site,Day,Networking,Power BI,2025-07-22,0,0,5-10 yrs
+CAN-00397,Moratuwa,Western,25-29,A/L,14.7,Student,2 months,150000,On-site,Any,AutoCAD,Communication,2026-02-16,1,1,10-15 yrs
+CAN-00398,Kandy,Central,20-24,Professional Qualification,17.5,Student,2 months,225000,On-site,Night,CRM,Accounts,2025-10-11,1,1,15+ yrs
+CAN-00399,Kandy,Central,20-24,Master's,8.1,Employed,1 month,50000,Any,Any,Project Coordination,Power BI,2026-05-12,1,0,5-10 yrs
+CAN-00400,Jaffna,Northern,20-24,Professional Qualification,0.8,Employed,2 months,250000,Hybrid,Night,Flutter,Quality Control,2026-07-19,0,0,0-2 yrs
+CAN-00401,Jaffna,Northern,35-39,Master's,16.5,Unemployed,2 months,140000,On-site,Day,Networking,Excel,2025-12-19,0,0,15+ yrs
+CAN-00402,Matara,Southern,40+,Master's,9.9,Unemployed,1 month,170000,On-site,Weekend,Flutter,Payroll,2026-04-22,0,0,5-10 yrs
+CAN-00403,Panadura,Western,40+,Bachelor's,11.2,Unemployed,2 months,175000,On-site,Weekend,Power BI,CRM,2026-10-29,0,0,10-15 yrs
+CAN-00404,Jaffna,Northern,35-39,Master's,3.9,Employed,2 months,110000,Any,Night,Figma,Negotiation,2026-06-01,0,0,2-5 yrs
+CAN-00405,Negombo,Western,40+,Bachelor's,1.3,Self-employed,Immediate,195000,Any,Rotational,AutoCAD,Communication,2025-04-29,0,0,0-2 yrs
+CAN-00406,Gampaha,Western,40+,Higher Diploma,8.5,Student,Immediate,155000,On-site,Day,Project Coordination,Payroll,2026-06-25,0,1,5-10 yrs
+CAN-00407,Negombo,Western,40+,O/L,11.8,Employed,1 week,170000,Any,Night,Payroll,Figma,2025-07-09,0,0,10-15 yrs
+CAN-00408,Anuradhapura,North Central,30-34,Diploma,16.3,Self-employed,2 weeks,190000,Remote,Day,Flutter,SQL,2025-07-06,0,0,15+ yrs
+CAN-00409,Colombo,Western,40+,Diploma,9.1,Employed,3 months,190000,On-site,Rotational,Python,Power BI,2025-08-12,0,0,5-10 yrs
+CAN-00410,Anuradhapura,North Central,20-24,Professional Qualification,0.9,Self-employed,1 week,130000,Hybrid,Day,AutoCAD,Data Entry,2026-06-26,0,0,0-2 yrs
+CAN-00411,Colombo,Western,40+,Higher Diploma,11.7,Self-employed,1 week,190000,Remote,Rotational,Customer Service,Excel,2026-11-27,0,0,10-15 yrs
+CAN-00412,Colombo,Western,35-39,Higher Diploma,13.4,Self-employed,1 month,65000,Hybrid,Night,Payroll,Payroll,2025-06-08,0,0,10-15 yrs
+CAN-00413,Panadura,Western,20-24,Diploma,17.9,Unemployed,1 week,80000,Hybrid,Weekend,Project Coordination,Networking,2025-01-20,1,0,15+ yrs
+CAN-00414,Gampaha,Western,35-39,Professional Qualification,0.6,Self-employed,1 week,90000,Remote,Weekend,Excel,Communication,2026-03-29,0,0,0-2 yrs
+CAN-00415,Moratuwa,Western,20-24,Diploma,4.7,Self-employed,3 months,240000,Hybrid,Any,CRM,Negotiation,2026-12-01,0,0,2-5 yrs
+CAN-00416,Gampaha,Western,40+,Bachelor's,1.7,Self-employed,Immediate,205000,Hybrid,Any,Networking,Excel,2026-10-09,0,0,0-2 yrs
+CAN-00417,Kurunegala,North Western,20-24,O/L,6.2,Unemployed,1 month,215000,Hybrid,Weekend,Excel,Communication,2025-10-29,0,0,5-10 yrs
+CAN-00418,Kandy,Central,40+,Master's,13.6,Employed,Immediate,200000,Remote,Any,Power BI,Accounts,2025-10-29,0,0,10-15 yrs
+CAN-00419,Kalutara,Western,40+,Professional Qualification,16.2,Employed,Immediate,200000,On-site,Any,Data Entry,Negotiation,2025-11-10,0,0,15+ yrs
+CAN-00420,Kalutara,Western,35-39,A/L,10.9,Unemployed,2 weeks,105000,Remote,Night,Power BI,Payroll,2025-09-24,0,0,10-15 yrs
+CAN-00421,Kandy,Central,40+,Diploma,14.7,Unemployed,1 month,160000,Hybrid,Night,Customer Service,Power BI,2025-12-14,0,0,10-15 yrs
+CAN-00422,Matara,Southern,40+,Master's,11.0,Student,1 week,195000,Hybrid,Day,Project Coordination,Quality Control,2026-09-15,0,1,10-15 yrs
+CAN-00423,Moratuwa,Western,40+,Higher Diploma,5.2,Employed,2 weeks,220000,Remote,Rotational,Project Coordination,SQL,2026-09-05,0,0,5-10 yrs
+CAN-00424,Matara,Southern,25-29,Bachelor's,2.1,Student,2 months,190000,Hybrid,Any,Project Coordination,Flutter,2026-03-11,0,0,2-5 yrs
+CAN-00425,Colombo,Western,25-29,Higher Diploma,5.7,Unemployed,1 month,50000,Remote,Night,Power BI,Communication,2025-11-02,0,0,5-10 yrs
+CAN-00426,Negombo,Western,20-24,Professional Qualification,11.0,Student,1 month,170000,Hybrid,Any,Excel,Payroll,2026-07-14,1,1,10-15 yrs
+CAN-00427,Kalutara,Western,30-34,Higher Diploma,3.5,Student,2 months,155000,Hybrid,Day,Quality Control,Power BI,2025-07-21,0,0,2-5 yrs
+CAN-00428,Kalutara,Western,25-29,A/L,2.4,Employed,1 month,130000,Remote,Weekend,Accounts,Quality Control,2025-12-29,0,0,2-5 yrs
+CAN-00429,Kandy,Central,20-24,Professional Qualification,10.5,Self-employed,Immediate,50000,On-site,Rotational,Project Coordination,Negotiation,2026-04-29,1,0,10-15 yrs
+CAN-00430,Moratuwa,Western,35-39,Higher Diploma,1.6,Unemployed,Immediate,200000,On-site,Any,Customer Service,Power BI,2025-09-24,0,0,0-2 yrs
+CAN-00431,Negombo,Western,25-29,A/L,11.3,Self-employed,2 months,225000,On-site,Weekend,Data Entry,Payroll,2026-05-06,0,0,10-15 yrs
+CAN-00432,Panadura,Western,40+,Diploma,16.1,Self-employed,2 months,125000,Any,Night,Customer Service,Communication,2026-09-27,0,0,15+ yrs
+CAN-00433,Anuradhapura,North Central,20-24,Professional Qualification,12.3,Employed,1 week,160000,Remote,Rotational,Project Coordination,Flutter,2025-10-28,1,0,10-15 yrs
+CAN-00434,Kalutara,Western,35-39,Diploma,11.9,Student,1 week,145000,On-site,Night,Flutter,Negotiation,2025-07-20,0,1,10-15 yrs
+CAN-00435,Jaffna,Northern,30-34,Higher Diploma,12.2,Self-employed,2 weeks,135000,Hybrid,Any,Project Coordination,Project Coordination,2025-08-01,0,0,10-15 yrs
+CAN-00436,Moratuwa,Western,30-34,Higher Diploma,12.0,Student,1 week,55000,Hybrid,Any,Figma,Negotiation,2026-10-22,0,1,10-15 yrs
+CAN-00437,Kalutara,Western,40+,Professional Qualification,6.3,Student,Immediate,110000,On-site,Any,Data Entry,Customer Service,2025-07-30,0,1,5-10 yrs
+CAN-00438,Colombo,Western,25-29,Diploma,7.8,Employed,Immediate,40000,Any,Night,Flutter,SQL,2025-02-20,0,0,5-10 yrs
+CAN-00439,Colombo,Western,25-29,Professional Qualification,12.1,Employed,2 months,55000,Any,Any,CRM,Power BI,2026-02-01,0,0,10-15 yrs
+CAN-00440,Kurunegala,North Western,30-34,A/L,5.4,Employed,1 month,185000,Remote,Weekend,CRM,Figma,2025-07-26,0,0,5-10 yrs
+CAN-00441,Kandy,Central,35-39,Bachelor's,15.6,Unemployed,3 months,85000,On-site,Any,Inventory Control,SQL,2026-02-08,0,0,15+ yrs
+CAN-00442,Kurunegala,North Western,20-24,Master's,10.2,Self-employed,2 months,250000,Remote,Night,Flutter,Data Entry,2025-01-06,1,0,10-15 yrs
+CAN-00443,Colombo,Western,40+,A/L,8.4,Unemployed,2 weeks,155000,Hybrid,Rotational,Negotiation,Quality Control,2026-12-15,0,0,5-10 yrs
+CAN-00444,Matara,Southern,40+,Master's,0.2,Student,Immediate,125000,Hybrid,Night,Payroll,Negotiation,2025-03-23,0,0,0-2 yrs
+CAN-00445,Panadura,Western,40+,Diploma,15.1,Employed,2 weeks,205000,On-site,Night,Data Entry,Payroll,2026-04-13,0,0,15+ yrs
+CAN-00446,Kurunegala,North Western,20-24,Professional Qualification,15.5,Unemployed,1 month,95000,Hybrid,Weekend,Python,AutoCAD,2026-10-27,1,0,15+ yrs
+CAN-00447,Gampaha,Western,25-29,A/L,12.3,Student,Immediate,50000,Any,Any,Inventory Control,Figma,2026-04-11,0,1,10-15 yrs
+CAN-00448,Gampaha,Western,20-24,Master's,2.2,Employed,2 months,105000,On-site,Day,Figma,Figma,2026-08-07,0,0,2-5 yrs
+CAN-00449,Matara,Southern,40+,Bachelor's,8.0,Unemployed,1 month,70000,Any,Day,Inventory Control,Communication,2026-02-06,0,0,5-10 yrs
+CAN-00450,Gampaha,Western,20-24,O/L,17.3,Unemployed,Immediate,200000,Any,Any,Figma,Project Coordination,2026-02-20,1,0,15+ yrs
+CAN-00451,Gampaha,Western,20-24,Higher Diploma,16.1,Employed,Immediate,140000,Hybrid,Weekend,Figma,AutoCAD,2026-08-08,1,0,15+ yrs
+CAN-00452,Anuradhapura,North Central,30-34,O/L,5.9,Unemployed,1 week,180000,Hybrid,Weekend,Networking,Project Coordination,2025-06-02,0,0,5-10 yrs
+CAN-00453,Anuradhapura,North Central,20-24,Bachelor's,13.0,Employed,1 month,105000,On-site,Night,CRM,Negotiation,2026-07-26,1,0,10-15 yrs
+CAN-00454,Jaffna,Northern,30-34,Bachelor's,0.5,Unemployed,3 months,95000,Remote,Weekend,Data Entry,CRM,2025-10-17,0,0,0-2 yrs
+CAN-00455,Jaffna,Northern,35-39,Master's,17.1,Unemployed,1 month,75000,On-site,Night,Power BI,Negotiation,2026-01-22,0,0,15+ yrs
+CAN-00456,Galle,Southern,40+,A/L,1.3,Self-employed,2 months,150000,On-site,Weekend,Python,Accounts,2026-01-03,0,0,0-2 yrs
+CAN-00457,Moratuwa,Western,20-24,Bachelor's,5.6,Student,2 months,175000,Remote,Night,AutoCAD,Flutter,2026-09-10,0,1,5-10 yrs
+CAN-00458,Kalutara,Western,35-39,Diploma,7.1,Unemployed,1 week,210000,Remote,Night,Networking,Payroll,2026-02-26,0,0,5-10 yrs
+CAN-00459,Moratuwa,Western,35-39,Higher Diploma,2.8,Employed,1 month,65000,Remote,Night,Project Coordination,Python,2025-10-03,0,0,2-5 yrs
+CAN-00460,Colombo,Western,40+,Diploma,17.5,Self-employed,Immediate,125000,On-site,Any,Project Coordination,Project Coordination,2025-07-08,0,0,15+ yrs
+CAN-00461,Anuradhapura,North Central,40+,Professional Qualification,5.2,Student,1 week,50000,Remote,Night,Communication,Data Entry,2025-09-16,0,1,5-10 yrs
+CAN-00462,Kandy,Central,20-24,A/L,4.1,Unemployed,Immediate,80000,Any,Day,Customer Service,Python,2026-06-29,0,0,2-5 yrs
+CAN-00463,Negombo,Western,30-34,Master's,13.6,Employed,3 months,250000,Hybrid,Any,Communication,Project Coordination,2025-01-21,0,0,10-15 yrs
+CAN-00464,Matara,Southern,25-29,Higher Diploma,17.9,Student,2 months,175000,Any,Weekend,Power BI,AutoCAD,2026-03-30,1,1,15+ yrs
+CAN-00465,Jaffna,Northern,35-39,O/L,4.5,Employed,1 month,160000,Hybrid,Weekend,Quality Control,Excel,2026-08-07,0,0,2-5 yrs
+CAN-00466,Jaffna,Northern,30-34,Professional Qualification,5.5,Unemployed,2 months,185000,Any,Weekend,Data Entry,Negotiation,2026-09-19,0,0,5-10 yrs
+CAN-00467,Moratuwa,Western,25-29,Diploma,8.7,Employed,Immediate,50000,Remote,Any,Customer Service,CRM,2026-08-08,0,0,5-10 yrs
+CAN-00468,Negombo,Western,40+,Bachelor's,6.6,Employed,Immediate,140000,Remote,Day,CRM,Project Coordination,2025-02-03,0,0,5-10 yrs
+CAN-00469,Kalutara,Western,40+,A/L,7.0,Employed,3 months,220000,Any,Rotational,Data Entry,Negotiation,2026-09-16,0,0,5-10 yrs
+CAN-00470,Matara,Southern,25-29,Professional Qualification,0.7,Employed,2 weeks,35000,On-site,Any,Figma,Power BI,2026-01-10,0,0,0-2 yrs
+CAN-00471,Moratuwa,Western,25-29,A/L,17.5,Self-employed,1 week,105000,Any,Rotational,Power BI,AutoCAD,2026-02-04,1,0,15+ yrs
+CAN-00472,Matara,Southern,40+,Bachelor's,5.0,Student,2 weeks,250000,Remote,Weekend,Quality Control,Inventory Control,2025-04-20,0,0,2-5 yrs
+CAN-00473,Jaffna,Northern,35-39,Professional Qualification,5.3,Employed,2 months,205000,Remote,Weekend,Excel,Inventory Control,2025-04-05,0,0,5-10 yrs
+CAN-00474,Gampaha,Western,25-29,Higher Diploma,12.2,Student,1 week,120000,Remote,Night,Python,Payroll,2026-09-12,0,1,10-15 yrs
+CAN-00475,Anuradhapura,North Central,30-34,O/L,0.8,Student,2 weeks,200000,Hybrid,Rotational,Figma,Project Coordination,2025-09-30,0,0,0-2 yrs
+CAN-00476,Kurunegala,North Western,30-34,Bachelor's,9.6,Student,Immediate,90000,On-site,Any,Customer Service,Excel,2025-08-16,0,1,5-10 yrs
+CAN-00477,Jaffna,Northern,35-39,Master's,8.1,Student,Immediate,115000,On-site,Weekend,Excel,Networking,2025-02-06,0,1,5-10 yrs
+CAN-00478,Kandy,Central,25-29,Master's,3.0,Self-employed,1 week,190000,Hybrid,Day,Inventory Control,Networking,2026-03-21,0,0,2-5 yrs
+CAN-00479,Moratuwa,Western,35-39,A/L,16.2,Employed,3 months,195000,Hybrid,Weekend,Flutter,Figma,2025-04-25,0,0,15+ yrs
+CAN-00480,Kandy,Central,35-39,A/L,14.9,Employed,1 week,245000,Hybrid,Rotational,Payroll,Excel,2026-12-11,0,0,10-15 yrs
+CAN-00481,Colombo,Western,30-34,O/L,17.5,Unemployed,2 weeks,235000,Remote,Day,Power BI,Negotiation,2025-05-12,0,0,15+ yrs
+CAN-00482,Kalutara,Western,30-34,Professional Qualification,5.4,Employed,1 month,160000,Hybrid,Weekend,Accounts,AutoCAD,2026-02-18,0,0,5-10 yrs
+CAN-00483,Moratuwa,Western,25-29,O/L,8.1,Unemployed,3 months,90000,Hybrid,Rotational,Customer Service,SQL,2025-11-28,0,0,5-10 yrs
+CAN-00484,Moratuwa,Western,35-39,Higher Diploma,15.4,Student,3 months,210000,Any,Any,Payroll,Negotiation,2026-03-06,0,1,15+ yrs
+CAN-00485,Kalutara,Western,25-29,Bachelor's,7.0,Student,2 weeks,170000,On-site,Day,Networking,Accounts,2026-12-05,0,1,5-10 yrs
+CAN-00486,Anuradhapura,North Central,25-29,Higher Diploma,10.9,Student,Immediate,105000,Hybrid,Day,SQL,Figma,2026-03-19,0,1,10-15 yrs
+CAN-00487,Kurunegala,North Western,25-29,Higher Diploma,2.8,Self-employed,1 month,145000,Hybrid,Any,Data Entry,Inventory Control,2025-09-06,0,0,2-5 yrs
+CAN-00488,Colombo,Western,20-24,Diploma,5.4,Student,2 months,70000,Any,Night,Figma,Payroll,2026-07-12,0,1,5-10 yrs
+CAN-00489,Galle,Southern,35-39,Professional Qualification,17.1,Self-employed,3 months,150000,Any,Any,Networking,Figma,2026-04-29,0,0,15+ yrs
+CAN-00490,Galle,Southern,40+,Bachelor's,2.2,Unemployed,1 week,120000,Hybrid,Weekend,Flutter,Inventory Control,2026-06-28,0,0,2-5 yrs
+CAN-00491,Kandy,Central,30-34,Higher Diploma,5.2,Self-employed,2 months,55000,Remote,Weekend,AutoCAD,Accounts,2026-07-16,0,0,5-10 yrs
+CAN-00492,Jaffna,Northern,35-39,Professional Qualification,13.8,Unemployed,3 months,240000,Hybrid,Rotational,Data Entry,Communication,2025-06-05,0,0,10-15 yrs
+CAN-00493,Gampaha,Western,35-39,Bachelor's,12.7,Self-employed,3 months,75000,On-site,Day,Data Entry,AutoCAD,2026-11-16,0,0,10-15 yrs
+CAN-00494,Moratuwa,Western,30-34,Higher Diploma,17.1,Unemployed,1 month,115000,Any,Night,Negotiation,AutoCAD,2025-01-25,0,0,15+ yrs
+CAN-00495,Jaffna,Northern,40+,Master's,10.9,Student,1 month,170000,Remote,Day,Customer Service,Python,2025-02-11,0,1,10-15 yrs
+CAN-00496,Colombo,Western,25-29,Bachelor's,5.4,Unemployed,Immediate,120000,On-site,Rotational,AutoCAD,AutoCAD,2026-09-19,0,0,5-10 yrs
+CAN-00497,Galle,Southern,30-34,Diploma,5.4,Student,3 months,225000,On-site,Rotational,Inventory Control,Negotiation,2026-04-04,0,1,5-10 yrs
+CAN-00498,Kurunegala,North Western,20-24,Master's,17.6,Unemployed,2 weeks,245000,Any,Any,AutoCAD,AutoCAD,2026-04-07,1,0,15+ yrs
+CAN-00499,Jaffna,Northern,30-34,A/L,10.5,Employed,Immediate,55000,Hybrid,Day,Figma,Payroll,2026-03-31,0,0,10-15 yrs
+CAN-00500,Moratuwa,Western,40+,O/L,16.5,Student,2 weeks,220000,Any,Weekend,Quality Control,Flutter,2026-11-19,0,1,15+ yrs
+CAN-00501,Matara,Southern,20-24,A/L,2.0,Self-employed,2 months,125000,Remote,Weekend,Inventory Control,Accounts,2026-12-01,0,0,0-2 yrs
+CAN-00502,Jaffna,Northern,30-34,Master's,8.6,Unemployed,1 month,145000,On-site,Any,Python,Quality Control,2025-06-07,0,0,5-10 yrs
+CAN-00503,Moratuwa,Western,35-39,Professional Qualification,0.2,Self-employed,1 week,110000,Any,Night,Communication,Negotiation,2025-04-05,0,0,0-2 yrs
+CAN-00504,Panadura,Western,40+,O/L,8.8,Unemployed,2 weeks,85000,On-site,Rotational,Flutter,Networking,2025-07-22,0,0,5-10 yrs
+CAN-00505,Gampaha,Western,20-24,Professional Qualification,2.7,Self-employed,1 week,130000,Remote,Rotational,Power BI,Figma,2025-09-14,0,0,2-5 yrs
+CAN-00506,Gampaha,Western,30-34,Diploma,14.2,Employed,2 months,40000,Any,Rotational,Negotiation,SQL,2025-01-28,0,0,10-15 yrs
+CAN-00507,Jaffna,Northern,30-34,Diploma,2.7,Unemployed,Immediate,175000,Any,Night,Networking,Python,2025-08-08,0,0,2-5 yrs
+CAN-00508,Negombo,Western,40+,Master's,2.0,Unemployed,2 weeks,175000,Remote,Night,Python,Power BI,2025-03-13,0,0,0-2 yrs
+CAN-00509,Moratuwa,Western,40+,Bachelor's,3.7,Unemployed,3 months,135000,On-site,Rotational,Excel,Flutter,2026-11-19,0,0,2-5 yrs
+CAN-00510,Panadura,Western,20-24,Bachelor's,3.1,Student,3 months,190000,Hybrid,Day,Networking,Quality Control,2026-11-07,0,0,2-5 yrs
+CAN-00511,Matara,Southern,20-24,Diploma,9.9,Student,1 month,125000,Hybrid,Weekend,Negotiation,Python,2025-04-15,1,1,5-10 yrs
+CAN-00512,Kurunegala,North Western,40+,Bachelor's,9.5,Employed,2 months,200000,Hybrid,Weekend,SQL,Flutter,2026-06-16,0,0,5-10 yrs
+CAN-00513,Matara,Southern,30-34,Diploma,3.8,Self-employed,1 month,180000,Any,Rotational,Figma,Quality Control,2025-12-29,0,0,2-5 yrs
+CAN-00514,Matara,Southern,20-24,Master's,10.5,Unemployed,2 months,70000,On-site,Weekend,Communication,Networking,2026-05-08,1,0,10-15 yrs
+CAN-00515,Kurunegala,North Western,35-39,O/L,10.7,Student,2 weeks,120000,Hybrid,Any,Networking,Figma,2026-04-23,0,1,10-15 yrs
+CAN-00516,Kalutara,Western,35-39,O/L,13.7,Employed,Immediate,120000,Any,Night,Figma,Python,2025-04-26,0,0,10-15 yrs
+CAN-00517,Galle,Southern,20-24,Master's,8.9,Self-employed,3 months,100000,Any,Weekend,Flutter,Negotiation,2026-12-05,1,0,5-10 yrs
+CAN-00518,Galle,Southern,25-29,Master's,17.6,Unemployed,Immediate,95000,Remote,Any,Figma,Project Coordination,2026-10-14,1,0,15+ yrs
+CAN-00519,Kandy,Central,25-29,A/L,15.2,Self-employed,2 months,135000,Any,Night,Inventory Control,AutoCAD,2025-02-18,1,0,15+ yrs
+CAN-00520,Matara,Southern,25-29,Diploma,12.9,Employed,3 months,45000,Hybrid,Night,CRM,Power BI,2025-03-13,0,0,10-15 yrs
+CAN-00521,Kurunegala,North Western,20-24,Diploma,7.2,Self-employed,3 months,230000,On-site,Any,Networking,Accounts,2026-06-05,0,0,5-10 yrs
+CAN-00522,Negombo,Western,40+,Professional Qualification,9.3,Unemployed,1 week,35000,Hybrid,Any,SQL,Customer Service,2025-01-06,0,0,5-10 yrs
+CAN-00523,Gampaha,Western,30-34,O/L,5.6,Self-employed,Immediate,190000,Hybrid,Weekend,Communication,Quality Control,2026-05-05,0,0,5-10 yrs
+CAN-00524,Colombo,Western,35-39,Diploma,9.4,Self-employed,1 month,40000,On-site,Weekend,Power BI,SQL,2026-07-29,0,0,5-10 yrs
+CAN-00525,Anuradhapura,North Central,40+,Master's,5.0,Employed,Immediate,55000,On-site,Any,Project Coordination,Power BI,2025-02-11,0,0,2-5 yrs
+CAN-00526,Kurunegala,North Western,30-34,Higher Diploma,7.5,Self-employed,1 week,225000,Any,Night,Power BI,Networking,2025-11-21,0,0,5-10 yrs
+CAN-00527,Negombo,Western,25-29,Master's,3.8,Unemployed,2 months,150000,Remote,Weekend,Python,Power BI,2026-01-22,0,0,2-5 yrs
+CAN-00528,Gampaha,Western,20-24,Diploma,1.1,Employed,1 month,40000,Remote,Any,Payroll,Excel,2026-02-03,0,0,0-2 yrs
+CAN-00529,Kurunegala,North Western,25-29,A/L,6.4,Unemployed,2 weeks,40000,On-site,Day,Communication,Flutter,2025-07-27,0,0,5-10 yrs
+CAN-00530,Kandy,Central,25-29,Diploma,15.2,Self-employed,2 weeks,235000,On-site,Weekend,Communication,Data Entry,2025-02-02,1,0,15+ yrs
+CAN-00531,Galle,Southern,25-29,O/L,7.7,Student,Immediate,170000,On-site,Any,Power BI,AutoCAD,2026-11-18,0,1,5-10 yrs
+CAN-00532,Gampaha,Western,35-39,A/L,14.3,Self-employed,3 months,175000,Any,Any,Networking,Python,2026-02-20,0,0,10-15 yrs
+CAN-00533,Galle,Southern,25-29,O/L,10.0,Student,2 months,35000,On-site,Rotational,Communication,Inventory Control,2026-11-07,0,1,5-10 yrs
+CAN-00534,Colombo,Western,20-24,Professional Qualification,0.8,Employed,1 week,250000,Remote,Any,AutoCAD,Customer Service,2026-11-22,0,0,0-2 yrs
+CAN-00535,Colombo,Western,30-34,A/L,3.2,Unemployed,1 week,200000,On-site,Day,Excel,Figma,2026-12-05,0,0,2-5 yrs
+CAN-00536,Negombo,Western,35-39,Higher Diploma,11.0,Unemployed,2 weeks,165000,Hybrid,Day,CRM,Quality Control,2025-02-21,0,0,10-15 yrs
+CAN-00537,Panadura,Western,20-24,O/L,1.5,Employed,2 months,85000,Any,Day,SQL,Payroll,2025-11-30,0,0,0-2 yrs
+CAN-00538,Kandy,Central,30-34,Diploma,15.2,Self-employed,2 months,195000,On-site,Rotational,Power BI,Excel,2026-07-10,0,0,15+ yrs
+CAN-00539,Matara,Southern,20-24,O/L,0.2,Employed,2 months,160000,Any,Any,Customer Service,Communication,2026-05-23,0,0,0-2 yrs
+CAN-00540,Panadura,Western,20-24,O/L,16.4,Unemployed,2 months,95000,On-site,Rotational,Quality Control,Accounts,2025-11-04,1,0,15+ yrs
+CAN-00541,Moratuwa,Western,40+,Higher Diploma,7.5,Unemployed,1 month,210000,Any,Weekend,Excel,Excel,2026-04-23,0,0,5-10 yrs
+CAN-00542,Kalutara,Western,25-29,A/L,2.8,Student,Immediate,125000,On-site,Day,Communication,Communication,2026-06-21,0,0,2-5 yrs
+CAN-00543,Colombo,Western,25-29,A/L,16.3,Student,3 months,85000,Any,Night,Data Entry,SQL,2025-12-22,1,1,15+ yrs
+CAN-00544,Gampaha,Western,35-39,Higher Diploma,2.6,Student,1 month,80000,On-site,Weekend,Networking,Communication,2025-05-31,0,0,2-5 yrs
+CAN-00545,Panadura,Western,20-24,Master's,14.6,Self-employed,Immediate,185000,Any,Weekend,Networking,Payroll,2025-02-26,1,0,10-15 yrs
+CAN-00546,Anuradhapura,North Central,25-29,Professional Qualification,8.2,Employed,Immediate,95000,On-site,Any,AutoCAD,Data Entry,2025-10-06,0,0,5-10 yrs
+CAN-00547,Kalutara,Western,25-29,Master's,5.0,Student,2 months,65000,Hybrid,Any,Figma,Payroll,2025-03-22,0,0,2-5 yrs
+CAN-00548,Matara,Southern,20-24,Diploma,17.9,Employed,1 month,40000,On-site,Any,Accounts,Communication,2025-07-20,1,0,15+ yrs
+CAN-00549,Gampaha,Western,40+,O/L,15.9,Employed,2 weeks,210000,Remote,Night,Inventory Control,Excel,2025-08-18,0,0,15+ yrs
+CAN-00550,Colombo,Western,40+,Diploma,13.4,Self-employed,3 months,95000,On-site,Any,Accounts,AutoCAD,2026-07-14,0,0,10-15 yrs
+CAN-00551,Gampaha,Western,20-24,Professional Qualification,8.7,Unemployed,2 months,175000,Remote,Day,Python,Data Entry,2026-04-19,1,0,5-10 yrs
+CAN-00552,Galle,Southern,35-39,A/L,7.7,Employed,2 months,145000,Hybrid,Night,Project Coordination,Excel,2025-08-16,0,0,5-10 yrs
+CAN-00553,Galle,Southern,35-39,Higher Diploma,0.3,Student,2 months,205000,Hybrid,Night,CRM,Quality Control,2025-11-18,0,0,0-2 yrs
+CAN-00554,Negombo,Western,35-39,Professional Qualification,2.2,Employed,3 months,220000,Remote,Night,Customer Service,Negotiation,2025-10-07,0,0,2-5 yrs
+CAN-00555,Gampaha,Western,20-24,Bachelor's,15.7,Employed,1 month,230000,Any,Weekend,CRM,Quality Control,2025-09-01,1,0,15+ yrs
+CAN-00556,Kurunegala,North Western,30-34,Diploma,15.1,Unemployed,2 months,85000,Hybrid,Night,Flutter,Excel,2025-06-14,0,0,15+ yrs
+CAN-00557,Galle,Southern,25-29,Professional Qualification,11.3,Student,2 months,160000,Any,Any,Networking,Accounts,2026-05-16,0,1,10-15 yrs
+CAN-00558,Colombo,Western,30-34,Master's,17.8,Student,1 week,70000,Remote,Night,AutoCAD,Communication,2025-03-28,0,1,15+ yrs
+CAN-00559,Kalutara,Western,30-34,A/L,14.4,Self-employed,2 months,110000,Any,Day,AutoCAD,Python,2026-12-15,0,0,10-15 yrs
+CAN-00560,Matara,Southern,30-34,Master's,5.1,Unemployed,2 weeks,210000,Remote,Rotational,Negotiation,Project Coordination,2025-08-14,0,0,5-10 yrs
+CAN-00561,Negombo,Western,20-24,Professional Qualification,13.5,Self-employed,3 months,170000,Hybrid,Any,Python,Quality Control,2026-08-11,1,0,10-15 yrs
+CAN-00562,Kandy,Central,35-39,O/L,8.8,Employed,1 week,110000,On-site,Weekend,Power BI,Project Coordination,2026-04-14,0,0,5-10 yrs
+CAN-00563,Gampaha,Western,30-34,Diploma,11.7,Unemployed,2 months,140000,Any,Any,Payroll,Communication,2025-06-09,0,0,10-15 yrs
+CAN-00564,Negombo,Western,40+,Higher Diploma,15.7,Employed,1 week,35000,Hybrid,Rotational,Negotiation,CRM,2025-11-16,0,0,15+ yrs
+CAN-00565,Panadura,Western,35-39,A/L,5.2,Employed,Immediate,110000,On-site,Day,Quality Control,Negotiation,2025-09-03,0,0,5-10 yrs
+CAN-00566,Matara,Southern,20-24,Professional Qualification,6.8,Self-employed,1 month,170000,On-site,Any,Networking,Project Coordination,2026-11-16,0,0,5-10 yrs
+CAN-00567,Panadura,Western,40+,O/L,14.7,Student,Immediate,75000,Remote,Weekend,Python,Inventory Control,2026-04-25,0,1,10-15 yrs
+CAN-00568,Negombo,Western,40+,O/L,9.2,Self-employed,1 month,175000,Remote,Day,Communication,Figma,2026-10-09,0,0,5-10 yrs
+CAN-00569,Panadura,Western,30-34,Higher Diploma,11.1,Employed,Immediate,140000,On-site,Weekend,Accounts,AutoCAD,2025-07-21,0,0,10-15 yrs
+CAN-00570,Kalutara,Western,30-34,A/L,0.1,Employed,2 months,100000,Remote,Any,Negotiation,Quality Control,2026-03-28,0,0,0-2 yrs
+CAN-00571,Kalutara,Western,40+,Master's,6.7,Employed,2 months,245000,Remote,Any,Data Entry,Figma,2026-12-04,0,0,5-10 yrs
+CAN-00572,Kalutara,Western,30-34,Professional Qualification,1.8,Student,Immediate,245000,Hybrid,Day,Negotiation,Power BI,2026-01-04,0,0,0-2 yrs
+CAN-00573,Kurunegala,North Western,30-34,O/L,4.7,Employed,1 month,80000,Any,Night,Networking,Customer Service,2026-07-17,0,0,2-5 yrs
+CAN-00574,Anuradhapura,North Central,40+,Master's,12.0,Student,1 month,55000,Remote,Any,Customer Service,AutoCAD,2025-01-03,0,1,10-15 yrs
+CAN-00575,Kandy,Central,20-24,Higher Diploma,4.6,Student,3 months,165000,On-site,Weekend,Figma,Flutter,2026-10-28,0,0,2-5 yrs
+CAN-00576,Anuradhapura,North Central,30-34,Master's,4.2,Employed,2 months,200000,Remote,Day,Payroll,Flutter,2025-10-01,0,0,2-5 yrs
+CAN-00577,Negombo,Western,30-34,Bachelor's,11.7,Unemployed,3 months,120000,Remote,Weekend,Python,Payroll,2025-08-24,0,0,10-15 yrs
+CAN-00578,Galle,Southern,40+,Bachelor's,0.1,Student,2 months,100000,Hybrid,Night,AutoCAD,Networking,2026-12-15,0,0,0-2 yrs
+CAN-00579,Negombo,Western,40+,Bachelor's,0.5,Student,2 months,125000,Any,Weekend,Data Entry,Data Entry,2026-03-01,0,0,0-2 yrs
+CAN-00580,Kalutara,Western,25-29,Higher Diploma,0.1,Unemployed,2 weeks,170000,Hybrid,Day,Data Entry,Accounts,2026-02-11,0,0,0-2 yrs
+CAN-00581,Negombo,Western,35-39,Higher Diploma,1.3,Unemployed,1 month,165000,Remote,Weekend,Figma,Excel,2026-03-17,0,0,0-2 yrs
+CAN-00582,Kalutara,Western,25-29,A/L,3.2,Student,Immediate,130000,On-site,Rotational,Figma,Payroll,2025-11-20,0,0,2-5 yrs
+CAN-00583,Galle,Southern,35-39,Diploma,17.2,Employed,2 months,75000,Remote,Night,Power BI,Power BI,2025-12-30,0,0,15+ yrs
+CAN-00584,Anuradhapura,North Central,20-24,Bachelor's,7.1,Employed,1 month,85000,On-site,Any,SQL,Data Entry,2025-09-20,0,0,5-10 yrs
+CAN-00585,Jaffna,Northern,30-34,Bachelor's,11.8,Unemployed,1 month,110000,Remote,Rotational,AutoCAD,Python,2026-04-10,0,0,10-15 yrs
+CAN-00586,Kandy,Central,30-34,Master's,17.8,Employed,Immediate,190000,On-site,Weekend,Networking,Accounts,2026-08-29,0,0,15+ yrs
+CAN-00587,Negombo,Western,35-39,Master's,12.7,Student,1 week,210000,Hybrid,Night,Networking,Power BI,2026-07-24,0,1,10-15 yrs
+CAN-00588,Colombo,Western,40+,Diploma,12.0,Unemployed,1 week,250000,Remote,Rotational,Python,SQL,2026-12-10,0,0,10-15 yrs
+CAN-00589,Moratuwa,Western,25-29,O/L,11.1,Unemployed,2 months,200000,Remote,Rotational,Quality Control,Quality Control,2026-02-08,0,0,10-15 yrs
+CAN-00590,Kurunegala,North Western,40+,Bachelor's,9.1,Student,Immediate,160000,Hybrid,Day,Power BI,Excel,2026-05-03,0,1,5-10 yrs
+CAN-00591,Gampaha,Western,20-24,Master's,9.3,Self-employed,3 months,175000,Any,Day,SQL,Inventory Control,2026-11-30,1,0,5-10 yrs
+CAN-00592,Matara,Southern,25-29,Diploma,14.3,Student,2 weeks,145000,Remote,Night,Project Coordination,Customer Service,2026-09-11,1,1,10-15 yrs
+CAN-00593,Negombo,Western,40+,Bachelor's,16.5,Unemployed,2 weeks,225000,Any,Night,Project Coordination,Flutter,2025-05-17,0,0,15+ yrs
+CAN-00594,Panadura,Western,20-24,A/L,10.9,Student,2 weeks,70000,Any,Any,Project Coordination,Python,2025-05-02,1,1,10-15 yrs
+CAN-00595,Moratuwa,Western,25-29,Master's,6.2,Unemployed,Immediate,190000,On-site,Night,Project Coordination,Data Entry,2026-03-04,0,0,5-10 yrs
+CAN-00596,Kurunegala,North Western,20-24,Bachelor's,3.2,Self-employed,1 month,165000,On-site,Day,Quality Control,Inventory Control,2026-04-21,0,0,2-5 yrs
+CAN-00597,Negombo,Western,30-34,Higher Diploma,3.7,Student,3 months,55000,Remote,Any,Power BI,CRM,2025-12-18,0,0,2-5 yrs
+CAN-00598,Anuradhapura,North Central,30-34,Higher Diploma,17.0,Unemployed,2 months,170000,Remote,Day,CRM,Accounts,2026-05-23,0,0,15+ yrs
+CAN-00599,Kandy,Central,35-39,Diploma,4.6,Student,3 months,110000,Any,Weekend,SQL,SQL,2025-05-23,0,0,2-5 yrs
+CAN-00600,Negombo,Western,35-39,Master's,14.1,Student,1 week,175000,Hybrid,Rotational,Project Coordination,Flutter,2026-11-10,0,1,10-15 yrs
+CAN-00601,Gampaha,Western,40+,Higher Diploma,10.0,Self-employed,3 months,130000,On-site,Rotational,SQL,Project Coordination,2026-07-06,0,0,5-10 yrs
+CAN-00602,Negombo,Western,30-34,Master's,2.0,Student,2 months,35000,Any,Rotational,Networking,Flutter,2025-08-12,0,0,0-2 yrs
+CAN-00603,Galle,Southern,35-39,Higher Diploma,11.6,Unemployed,1 month,180000,On-site,Rotational,Data Entry,SQL,2026-08-27,0,0,10-15 yrs
+CAN-00604,Jaffna,Northern,40+,A/L,2.6,Unemployed,3 months,65000,On-site,Night,CRM,Inventory Control,2025-12-27,0,0,2-5 yrs
+CAN-00605,Panadura,Western,20-24,O/L,2.4,Unemployed,3 months,55000,Any,Rotational,Negotiation,Negotiation,2025-11-14,0,0,2-5 yrs
+CAN-00606,Gampaha,Western,40+,Higher Diploma,14.1,Self-employed,2 months,150000,On-site,Any,Networking,Project Coordination,2025-03-01,0,0,10-15 yrs
+CAN-00607,Gampaha,Western,40+,Bachelor's,6.4,Student,2 months,60000,Hybrid,Day,Python,Flutter,2026-07-01,0,1,5-10 yrs
+CAN-00608,Gampaha,Western,20-24,A/L,7.3,Self-employed,1 month,205000,On-site,Day,Figma,Communication,2026-12-09,0,0,5-10 yrs
+CAN-00609,Galle,Southern,40+,Higher Diploma,4.6,Self-employed,2 weeks,210000,Hybrid,Day,Inventory Control,AutoCAD,2025-01-03,0,0,2-5 yrs
+CAN-00610,Galle,Southern,25-29,Professional Qualification,0.9,Student,2 weeks,140000,On-site,Night,Flutter,Data Entry,2026-10-05,0,0,0-2 yrs
+CAN-00611,Jaffna,Northern,40+,Diploma,5.2,Unemployed,2 months,240000,Any,Weekend,Communication,Figma,2025-04-13,0,0,5-10 yrs
+CAN-00612,Kalutara,Western,30-34,O/L,17.3,Employed,3 months,165000,Any,Any,AutoCAD,Quality Control,2026-10-13,0,0,15+ yrs
+CAN-00613,Kandy,Central,35-39,Diploma,8.5,Self-employed,2 months,145000,On-site,Night,Accounts,Project Coordination,2025-07-16,0,0,5-10 yrs
+CAN-00614,Gampaha,Western,20-24,Bachelor's,8.5,Student,3 months,105000,Hybrid,Day,Negotiation,Accounts,2026-06-11,1,1,5-10 yrs
+CAN-00615,Galle,Southern,20-24,Professional Qualification,11.8,Employed,1 week,195000,Hybrid,Weekend,Flutter,Accounts,2026-02-12,1,0,10-15 yrs
+CAN-00616,Anuradhapura,North Central,25-29,Master's,11.6,Student,1 week,95000,Remote,Day,Inventory Control,Power BI,2025-01-10,0,1,10-15 yrs
+CAN-00617,Kandy,Central,30-34,O/L,16.6,Student,Immediate,215000,Remote,Rotational,Python,Communication,2026-06-01,0,1,15+ yrs
+CAN-00618,Moratuwa,Western,40+,Higher Diploma,5.4,Self-employed,3 months,170000,Remote,Any,Payroll,CRM,2026-01-10,0,0,5-10 yrs
+CAN-00619,Kandy,Central,20-24,Professional Qualification,15.2,Employed,3 months,65000,Any,Any,CRM,Negotiation,2025-04-01,1,0,15+ yrs
+CAN-00620,Galle,Southern,20-24,Master's,10.0,Student,2 months,70000,On-site,Rotational,Excel,Power BI,2026-11-23,1,1,5-10 yrs
+CAN-00621,Galle,Southern,35-39,Master's,7.6,Unemployed,Immediate,225000,Hybrid,Night,Quality Control,Excel,2026-09-27,0,0,5-10 yrs
+CAN-00622,Kurunegala,North Western,20-24,A/L,7.6,Employed,3 months,125000,On-site,Day,Data Entry,Payroll,2025-08-04,0,0,5-10 yrs
+CAN-00623,Negombo,Western,30-34,Bachelor's,15.7,Employed,1 week,120000,Hybrid,Weekend,Negotiation,Accounts,2026-10-20,0,0,15+ yrs
+CAN-00624,Jaffna,Northern,20-24,O/L,4.2,Student,1 week,240000,Any,Rotational,Payroll,Accounts,2026-04-13,0,0,2-5 yrs
+CAN-00625,Colombo,Western,30-34,Bachelor's,9.8,Unemployed,1 month,130000,Hybrid,Weekend,SQL,Customer Service,2026-06-14,0,0,5-10 yrs
+CAN-00626,Kandy,Central,30-34,Higher Diploma,9.3,Employed,Immediate,90000,Remote,Any,Accounts,Inventory Control,2025-04-06,0,0,5-10 yrs
+CAN-00627,Anuradhapura,North Central,35-39,Higher Diploma,1.3,Employed,1 week,45000,Remote,Day,AutoCAD,Customer Service,2025-02-01,0,0,0-2 yrs
+CAN-00628,Anuradhapura,North Central,25-29,Bachelor's,14.7,Employed,1 week,185000,On-site,Rotational,Networking,Inventory Control,2025-05-13,1,0,10-15 yrs
+CAN-00629,Negombo,Western,35-39,O/L,16.3,Student,2 weeks,65000,Hybrid,Night,Communication,Python,2026-06-08,0,1,15+ yrs
+CAN-00630,Panadura,Western,30-34,O/L,11.4,Student,2 weeks,75000,Hybrid,Rotational,Inventory Control,Accounts,2025-12-10,0,1,10-15 yrs
+CAN-00631,Kandy,Central,30-34,Higher Diploma,12.7,Unemployed,Immediate,190000,Any,Night,Power BI,Project Coordination,2025-11-14,0,0,10-15 yrs
+CAN-00632,Panadura,Western,20-24,Master's,3.8,Unemployed,3 months,35000,Remote,Rotational,Networking,Networking,2025-09-19,0,0,2-5 yrs
+CAN-00633,Kurunegala,North Western,35-39,Master's,4.8,Student,2 months,90000,On-site,Rotational,Negotiation,CRM,2026-01-19,0,0,2-5 yrs
+CAN-00634,Panadura,Western,20-24,O/L,5.0,Student,1 week,35000,Hybrid,Day,Data Entry,Networking,2026-06-26,0,0,2-5 yrs
+CAN-00635,Galle,Southern,35-39,Diploma,7.6,Student,Immediate,170000,Remote,Any,Project Coordination,Figma,2026-02-24,0,1,5-10 yrs
+CAN-00636,Kandy,Central,25-29,O/L,5.8,Self-employed,2 months,105000,Any,Weekend,Payroll,Customer Service,2025-02-03,0,0,5-10 yrs
+CAN-00637,Moratuwa,Western,20-24,A/L,10.2,Student,2 weeks,55000,Remote,Weekend,Payroll,Payroll,2026-01-10,1,1,10-15 yrs
+CAN-00638,Colombo,Western,25-29,Master's,5.8,Self-employed,1 month,225000,On-site,Weekend,Excel,CRM,2026-04-12,0,0,5-10 yrs
+CAN-00639,Moratuwa,Western,40+,Master's,12.5,Self-employed,2 months,240000,Remote,Day,Python,Python,2025-09-11,0,0,10-15 yrs
+CAN-00640,Gampaha,Western,30-34,Bachelor's,2.7,Unemployed,1 month,165000,Any,Rotational,AutoCAD,Excel,2025-01-27,0,0,2-5 yrs
+CAN-00641,Moratuwa,Western,25-29,A/L,11.7,Employed,3 months,235000,Any,Weekend,Inventory Control,Quality Control,2026-07-13,0,0,10-15 yrs
+CAN-00642,Kalutara,Western,20-24,Higher Diploma,12.6,Self-employed,1 week,245000,Hybrid,Night,Inventory Control,Negotiation,2026-07-17,1,0,10-15 yrs
+CAN-00643,Kalutara,Western,20-24,Higher Diploma,4.5,Unemployed,2 months,70000,Hybrid,Rotational,CRM,SQL,2026-09-07,0,0,2-5 yrs
+CAN-00644,Jaffna,Northern,25-29,Master's,10.5,Self-employed,2 weeks,175000,Remote,Night,Communication,Inventory Control,2026-10-05,0,0,10-15 yrs
+CAN-00645,Colombo,Western,30-34,Professional Qualification,5.3,Student,1 week,40000,Remote,Any,Negotiation,Inventory Control,2026-03-19,0,1,5-10 yrs
+CAN-00646,Negombo,Western,40+,Professional Qualification,5.8,Employed,3 months,115000,On-site,Day,Project Coordination,Python,2026-11-12,0,0,5-10 yrs
+CAN-00647,Kandy,Central,25-29,Diploma,14.3,Employed,2 weeks,185000,Any,Any,Figma,Project Coordination,2026-08-29,1,0,10-15 yrs
+CAN-00648,Gampaha,Western,30-34,Professional Qualification,0.4,Unemployed,2 weeks,180000,Any,Any,Inventory Control,Negotiation,2025-02-09,0,0,0-2 yrs
+CAN-00649,Jaffna,Northern,40+,A/L,17.2,Student,2 weeks,160000,Remote,Rotational,Excel,Power BI,2025-08-22,0,1,15+ yrs
+CAN-00650,Matara,Southern,35-39,Diploma,14.8,Self-employed,2 months,105000,Hybrid,Day,Inventory Control,Networking,2026-01-19,0,0,10-15 yrs
+CAN-00651,Negombo,Western,35-39,A/L,16.0,Self-employed,1 month,225000,On-site,Rotational,Data Entry,Negotiation,2026-08-15,0,0,15+ yrs
+CAN-00652,Kalutara,Western,35-39,Bachelor's,13.2,Employed,2 months,60000,Hybrid,Weekend,Customer Service,Project Coordination,2025-02-23,0,0,10-15 yrs
+CAN-00653,Jaffna,Northern,20-24,Bachelor's,15.1,Self-employed,1 week,65000,Remote,Night,Figma,Customer Service,2025-09-05,1,0,15+ yrs
+CAN-00654,Anuradhapura,North Central,25-29,O/L,10.6,Unemployed,2 months,165000,Hybrid,Day,Networking,Project Coordination,2026-05-16,0,0,10-15 yrs
+CAN-00655,Kandy,Central,40+,Professional Qualification,16.9,Student,3 months,85000,On-site,Any,Communication,Accounts,2025-11-14,0,1,15+ yrs
+CAN-00656,Kurunegala,North Western,35-39,Diploma,9.3,Student,1 week,190000,On-site,Day,Negotiation,Project Coordination,2026-10-25,0,1,5-10 yrs
+CAN-00657,Kurunegala,North Western,25-29,O/L,3.4,Unemployed,3 months,65000,On-site,Rotational,Quality Control,Customer Service,2026-04-16,0,0,2-5 yrs
+CAN-00658,Matara,Southern,35-39,Professional Qualification,11.4,Student,3 months,115000,On-site,Weekend,Excel,Customer Service,2026-01-22,0,1,10-15 yrs
+CAN-00659,Galle,Southern,25-29,Diploma,10.9,Self-employed,Immediate,135000,Any,Night,Networking,Data Entry,2026-07-15,0,0,10-15 yrs
+CAN-00660,Gampaha,Western,35-39,A/L,6.5,Unemployed,2 weeks,70000,Remote,Day,AutoCAD,Project Coordination,2025-11-20,0,0,5-10 yrs
+CAN-00661,Panadura,Western,20-24,A/L,2.5,Self-employed,1 week,200000,Hybrid,Rotational,Project Coordination,Python,2026-08-09,0,0,2-5 yrs
+CAN-00662,Colombo,Western,25-29,Diploma,9.5,Unemployed,1 month,150000,Remote,Any,Quality Control,Power BI,2025-02-09,0,0,5-10 yrs
+CAN-00663,Moratuwa,Western,35-39,Master's,1.3,Self-employed,Immediate,220000,Any,Day,Payroll,Flutter,2025-12-27,0,0,0-2 yrs
+CAN-00664,Moratuwa,Western,25-29,Professional Qualification,17.2,Unemployed,2 months,170000,Remote,Day,Flutter,Power BI,2025-03-02,1,0,15+ yrs
+CAN-00665,Galle,Southern,30-34,Professional Qualification,1.8,Self-employed,2 weeks,175000,Any,Weekend,Python,Quality Control,2026-10-25,0,0,0-2 yrs
+CAN-00666,Jaffna,Northern,25-29,Master's,2.5,Employed,1 month,85000,Remote,Any,Payroll,Project Coordination,2025-11-25,0,0,2-5 yrs
+CAN-00667,Kurunegala,North Western,30-34,Master's,2.9,Unemployed,2 weeks,80000,Hybrid,Any,SQL,Excel,2026-06-14,0,0,2-5 yrs
+CAN-00668,Panadura,Western,30-34,Higher Diploma,16.2,Employed,2 weeks,65000,Remote,Weekend,Customer Service,Quality Control,2025-07-28,0,0,15+ yrs
+CAN-00669,Kurunegala,North Western,30-34,Higher Diploma,17.9,Unemployed,1 month,120000,Hybrid,Weekend,Accounts,Quality Control,2026-02-01,0,0,15+ yrs
+CAN-00670,Galle,Southern,30-34,Bachelor's,17.2,Unemployed,2 weeks,70000,Hybrid,Day,Excel,Power BI,2025-11-20,0,0,15+ yrs
+CAN-00671,Anuradhapura,North Central,30-34,Higher Diploma,13.6,Student,3 months,140000,On-site,Rotational,Accounts,Networking,2026-01-07,0,1,10-15 yrs
+CAN-00672,Colombo,Western,20-24,Diploma,16.5,Self-employed,3 months,120000,Remote,Any,Flutter,Project Coordination,2025-01-06,1,0,15+ yrs
+CAN-00673,Negombo,Western,35-39,Higher Diploma,11.5,Self-employed,2 months,215000,Any,Day,Customer Service,Payroll,2025-04-05,0,0,10-15 yrs
+CAN-00674,Kurunegala,North Western,20-24,O/L,2.1,Student,Immediate,60000,Remote,Weekend,Data Entry,Data Entry,2026-06-29,0,0,2-5 yrs
+CAN-00675,Moratuwa,Western,30-34,Professional Qualification,2.1,Unemployed,1 week,220000,Remote,Rotational,Inventory Control,Payroll,2025-02-28,0,0,2-5 yrs
+CAN-00676,Kalutara,Western,20-24,Diploma,16.5,Self-employed,1 month,160000,Remote,Day,Flutter,Accounts,2025-11-22,1,0,15+ yrs
+CAN-00677,Anuradhapura,North Central,30-34,Higher Diploma,0.9,Student,3 months,230000,On-site,Night,Python,Negotiation,2026-12-01,0,0,0-2 yrs
+CAN-00678,Moratuwa,Western,20-24,Bachelor's,0.1,Student,Immediate,100000,On-site,Rotational,Flutter,Customer Service,2026-07-23,0,0,0-2 yrs
+CAN-00679,Negombo,Western,35-39,Professional Qualification,1.4,Self-employed,1 week,220000,Remote,Any,Payroll,CRM,2026-05-13,0,0,0-2 yrs
+CAN-00680,Colombo,Western,25-29,O/L,11.8,Unemployed,Immediate,195000,Hybrid,Any,Customer Service,CRM,2026-02-03,0,0,10-15 yrs
+CAN-00681,Moratuwa,Western,35-39,Diploma,15.8,Student,1 month,125000,Hybrid,Day,Quality Control,Project Coordination,2026-11-27,0,1,15+ yrs
+CAN-00682,Colombo,Western,25-29,A/L,9.5,Employed,Immediate,230000,Remote,Day,AutoCAD,Project Coordination,2026-02-02,0,0,5-10 yrs
+CAN-00683,Gampaha,Western,35-39,Higher Diploma,6.6,Employed,2 months,45000,Any,Any,SQL,Excel,2026-06-01,0,0,5-10 yrs
+CAN-00684,Moratuwa,Western,30-34,Professional Qualification,13.9,Unemployed,1 month,140000,Remote,Any,Power BI,Figma,2026-03-27,0,0,10-15 yrs
+CAN-00685,Colombo,Western,30-34,Diploma,2.9,Employed,2 months,250000,Hybrid,Rotational,Negotiation,Communication,2026-02-13,0,0,2-5 yrs
+CAN-00686,Colombo,Western,30-34,Diploma,15.2,Student,2 weeks,160000,On-site,Day,Flutter,Communication,2026-11-02,0,1,15+ yrs
+CAN-00687,Jaffna,Northern,35-39,Bachelor's,5.6,Student,2 months,60000,Any,Weekend,Project Coordination,Project Coordination,2025-10-08,0,1,5-10 yrs
+CAN-00688,Moratuwa,Western,20-24,Diploma,8.6,Unemployed,1 week,115000,Any,Any,Python,Figma,2026-04-16,1,0,5-10 yrs
+CAN-00689,Galle,Southern,25-29,O/L,5.8,Student,1 week,160000,On-site,Day,Power BI,AutoCAD,2025-06-24,0,1,5-10 yrs
+CAN-00690,Colombo,Western,40+,A/L,14.1,Self-employed,Immediate,105000,Remote,Night,AutoCAD,SQL,2025-10-02,0,0,10-15 yrs
+CAN-00691,Kandy,Central,20-24,O/L,4.9,Employed,1 week,130000,On-site,Weekend,Communication,Flutter,2026-04-19,0,0,2-5 yrs
+CAN-00692,Jaffna,Northern,40+,Higher Diploma,13.5,Employed,3 months,150000,Any,Night,Inventory Control,Power BI,2025-12-19,0,0,10-15 yrs
+CAN-00693,Moratuwa,Western,30-34,Bachelor's,17.6,Self-employed,Immediate,45000,Any,Rotational,Python,AutoCAD,2025-07-13,0,0,15+ yrs
+CAN-00694,Gampaha,Western,25-29,Bachelor's,17.5,Student,1 month,50000,Hybrid,Weekend,Customer Service,Accounts,2025-06-07,1,1,15+ yrs
+CAN-00695,Gampaha,Western,25-29,Bachelor's,10.7,Student,1 month,65000,On-site,Weekend,Networking,Power BI,2025-01-15,0,1,10-15 yrs
+CAN-00696,Matara,Southern,30-34,A/L,2.5,Self-employed,2 months,225000,Remote,Rotational,Inventory Control,Flutter,2025-04-27,0,0,2-5 yrs
+CAN-00697,Gampaha,Western,20-24,Bachelor's,3.7,Unemployed,2 weeks,195000,Hybrid,Weekend,Negotiation,Excel,2026-04-28,0,0,2-5 yrs
+CAN-00698,Negombo,Western,35-39,O/L,11.8,Student,2 weeks,195000,Hybrid,Rotational,Python,Flutter,2026-08-15,0,1,10-15 yrs
+CAN-00699,Negombo,Western,25-29,Professional Qualification,7.9,Self-employed,1 month,200000,Remote,Weekend,Networking,Payroll,2026-10-22,0,0,5-10 yrs
+CAN-00700,Galle,Southern,35-39,A/L,16.4,Employed,1 week,210000,Remote,Any,Inventory Control,Negotiation,2025-02-07,0,0,15+ yrs
+CAN-00701,Moratuwa,Western,35-39,A/L,11.5,Student,3 months,80000,Remote,Night,Figma,Communication,2025-03-12,0,1,10-15 yrs
+CAN-00702,Anuradhapura,North Central,35-39,Professional Qualification,11.6,Unemployed,3 months,50000,Any,Any,Data Entry,Excel,2026-08-13,0,0,10-15 yrs
+CAN-00703,Panadura,Western,20-24,Master's,15.7,Student,1 week,240000,Any,Weekend,SQL,Quality Control,2026-02-07,1,1,15+ yrs
+CAN-00704,Kandy,Central,30-34,Diploma,8.7,Self-employed,2 months,225000,Remote,Weekend,Networking,Communication,2026-11-02,0,0,5-10 yrs
+CAN-00705,Kandy,Central,40+,Professional Qualification,3.8,Unemployed,2 weeks,150000,Remote,Rotational,Figma,Flutter,2026-06-15,0,0,2-5 yrs
+CAN-00706,Negombo,Western,25-29,Professional Qualification,11.7,Unemployed,3 months,195000,Remote,Rotational,Communication,Customer Service,2026-07-30,0,0,10-15 yrs
+CAN-00707,Kalutara,Western,20-24,Professional Qualification,2.4,Unemployed,2 weeks,70000,Any,Any,Negotiation,Communication,2026-06-23,0,0,2-5 yrs
+CAN-00708,Matara,Southern,30-34,Diploma,0.6,Student,3 months,125000,Hybrid,Day,Quality Control,Python,2025-04-01,0,0,0-2 yrs
+CAN-00709,Colombo,Western,20-24,Bachelor's,12.1,Student,Immediate,175000,Hybrid,Any,AutoCAD,Flutter,2025-08-26,1,1,10-15 yrs
+CAN-00710,Gampaha,Western,40+,O/L,2.5,Student,Immediate,200000,Hybrid,Weekend,Customer Service,CRM,2025-07-06,0,0,2-5 yrs
+CAN-00711,Gampaha,Western,30-34,Diploma,13.2,Unemployed,Immediate,235000,Remote,Weekend,SQL,Payroll,2025-07-08,0,0,10-15 yrs
+CAN-00712,Anuradhapura,North Central,25-29,Master's,0.2,Unemployed,3 months,235000,Any,Night,Accounts,Project Coordination,2025-01-28,0,0,0-2 yrs
+CAN-00713,Anuradhapura,North Central,20-24,Higher Diploma,15.4,Self-employed,2 weeks,80000,Any,Night,Python,Data Entry,2026-05-11,1,0,15+ yrs
+CAN-00714,Galle,Southern,30-34,O/L,13.2,Self-employed,1 week,135000,On-site,Day,Quality Control,SQL,2025-01-27,0,0,10-15 yrs
+CAN-00715,Anuradhapura,North Central,25-29,Professional Qualification,9.5,Self-employed,2 weeks,160000,Any,Day,Flutter,Project Coordination,2026-02-11,0,0,5-10 yrs
+CAN-00716,Moratuwa,Western,40+,Bachelor's,14.2,Student,1 month,150000,Any,Any,Figma,SQL,2025-04-10,0,1,10-15 yrs
+CAN-00717,Galle,Southern,20-24,Professional Qualification,10.8,Self-employed,Immediate,90000,On-site,Any,Power BI,Inventory Control,2026-07-03,1,0,10-15 yrs
+CAN-00718,Panadura,Western,25-29,Master's,4.6,Student,2 weeks,145000,On-site,Night,Flutter,SQL,2026-08-04,0,0,2-5 yrs
+CAN-00719,Colombo,Western,35-39,Diploma,12.5,Student,1 month,200000,Remote,Night,CRM,Flutter,2025-05-25,0,1,10-15 yrs
+CAN-00720,Kalutara,Western,30-34,A/L,17.2,Self-employed,3 months,155000,Hybrid,Night,Flutter,SQL,2026-04-30,0,0,15+ yrs
+CAN-00721,Colombo,Western,20-24,A/L,11.2,Unemployed,Immediate,100000,Any,Night,Payroll,AutoCAD,2025-07-18,1,0,10-15 yrs
+CAN-00722,Colombo,Western,20-24,Diploma,14.1,Unemployed,3 months,210000,Remote,Day,Power BI,Communication,2026-05-27,1,0,10-15 yrs
+CAN-00723,Kurunegala,North Western,25-29,Professional Qualification,3.4,Employed,2 weeks,125000,Any,Weekend,CRM,Customer Service,2026-07-02,0,0,2-5 yrs
+CAN-00724,Panadura,Western,25-29,Diploma,17.8,Unemployed,1 week,220000,Hybrid,Any,Accounts,CRM,2025-02-16,1,0,15+ yrs
+CAN-00725,Panadura,Western,30-34,Professional Qualification,6.9,Employed,3 months,60000,Hybrid,Any,Communication,Project Coordination,2025-11-24,0,0,5-10 yrs
+CAN-00726,Jaffna,Northern,30-34,A/L,5.4,Employed,2 weeks,130000,Any,Rotational,Customer Service,Python,2026-11-30,0,0,5-10 yrs
+CAN-00727,Negombo,Western,35-39,O/L,17.3,Employed,2 weeks,115000,On-site,Rotational,Quality Control,Negotiation,2025-06-11,0,0,15+ yrs
+CAN-00728,Anuradhapura,North Central,35-39,Higher Diploma,13.9,Employed,3 months,170000,On-site,Any,Python,CRM,2026-07-29,0,0,10-15 yrs
+CAN-00729,Negombo,Western,40+,Master's,12.1,Self-employed,Immediate,200000,Hybrid,Night,Inventory Control,Figma,2026-05-05,0,0,10-15 yrs
+CAN-00730,Moratuwa,Western,40+,A/L,17.7,Self-employed,2 months,40000,Remote,Any,AutoCAD,Payroll,2026-01-30,0,0,15+ yrs
+CAN-00731,Panadura,Western,20-24,Master's,17.0,Employed,1 month,215000,Hybrid,Night,Project Coordination,Python,2026-12-02,1,0,15+ yrs
+CAN-00732,Galle,Southern,30-34,Master's,9.0,Self-employed,3 months,195000,On-site,Weekend,CRM,Quality Control,2025-01-16,0,0,5-10 yrs
+CAN-00733,Negombo,Western,35-39,Diploma,14.1,Unemployed,Immediate,45000,Remote,Weekend,Inventory Control,Excel,2025-09-29,0,0,10-15 yrs
+CAN-00734,Panadura,Western,20-24,Master's,6.0,Student,Immediate,250000,Remote,Day,AutoCAD,Customer Service,2025-07-10,0,1,5-10 yrs
+CAN-00735,Kalutara,Western,20-24,Bachelor's,11.9,Unemployed,3 months,80000,On-site,Day,AutoCAD,Communication,2025-05-21,1,0,10-15 yrs
+CAN-00736,Jaffna,Northern,25-29,O/L,0.2,Student,1 week,75000,Any,Weekend,Payroll,Python,2025-02-09,0,0,0-2 yrs
+CAN-00737,Moratuwa,Western,35-39,Diploma,1.1,Employed,1 month,140000,Hybrid,Day,Networking,Project Coordination,2026-06-12,0,0,0-2 yrs
+CAN-00738,Gampaha,Western,30-34,Master's,14.9,Unemployed,2 weeks,50000,Remote,Day,Python,Power BI,2026-08-11,0,0,10-15 yrs
+CAN-00739,Kandy,Central,30-34,Professional Qualification,1.2,Student,3 months,165000,Any,Rotational,SQL,Excel,2025-03-12,0,0,0-2 yrs
+CAN-00740,Matara,Southern,25-29,Bachelor's,12.9,Self-employed,2 weeks,160000,Hybrid,Night,Customer Service,Inventory Control,2025-03-06,0,0,10-15 yrs
+CAN-00741,Gampaha,Western,40+,A/L,4.3,Employed,1 week,130000,Any,Rotational,Payroll,Quality Control,2026-08-18,0,0,2-5 yrs
+CAN-00742,Gampaha,Western,25-29,Professional Qualification,4.5,Unemployed,2 weeks,150000,Any,Day,Project Coordination,Communication,2025-09-06,0,0,2-5 yrs
+CAN-00743,Anuradhapura,North Central,35-39,Professional Qualification,16.4,Employed,Immediate,190000,On-site,Rotational,CRM,Data Entry,2025-07-09,0,0,15+ yrs
+CAN-00744,Moratuwa,Western,25-29,Bachelor's,0.8,Self-employed,1 week,175000,On-site,Any,SQL,Networking,2025-05-09,0,0,0-2 yrs
+CAN-00745,Jaffna,Northern,25-29,Higher Diploma,3.0,Employed,2 weeks,40000,Hybrid,Rotational,Flutter,Accounts,2026-10-27,0,0,2-5 yrs
+CAN-00746,Negombo,Western,25-29,Diploma,14.5,Employed,Immediate,235000,Remote,Rotational,Inventory Control,Payroll,2025-01-07,1,0,10-15 yrs
+CAN-00747,Kurunegala,North Western,35-39,A/L,5.6,Self-employed,3 months,235000,Remote,Weekend,Python,Project Coordination,2026-05-31,0,0,5-10 yrs
+CAN-00748,Negombo,Western,30-34,A/L,5.7,Unemployed,1 month,210000,On-site,Any,Customer Service,Figma,2025-02-04,0,0,5-10 yrs
+CAN-00749,Kurunegala,North Western,40+,Professional Qualification,5.3,Self-employed,2 months,110000,Remote,Weekend,Payroll,Excel,2025-10-02,0,0,5-10 yrs
+CAN-00750,Moratuwa,Western,20-24,O/L,8.8,Employed,2 weeks,60000,Any,Day,Inventory Control,Excel,2026-07-09,1,0,5-10 yrs
+CAN-00751,Anuradhapura,North Central,40+,A/L,1.3,Employed,1 month,215000,Remote,Day,Customer Service,Excel,2026-07-31,0,0,0-2 yrs
+CAN-00752,Matara,Southern,40+,Higher Diploma,10.5,Student,2 weeks,55000,Any,Weekend,Project Coordination,Data Entry,2025-01-24,0,1,10-15 yrs
+CAN-00753,Gampaha,Western,30-34,Higher Diploma,7.9,Student,3 months,235000,On-site,Weekend,AutoCAD,Communication,2025-07-08,0,1,5-10 yrs
+CAN-00754,Kurunegala,North Western,20-24,Professional Qualification,10.7,Employed,1 week,40000,Any,Night,Flutter,Data Entry,2026-12-02,1,0,10-15 yrs
+CAN-00755,Moratuwa,Western,35-39,A/L,10.8,Self-employed,1 week,165000,On-site,Day,AutoCAD,Communication,2026-09-06,0,0,10-15 yrs
+CAN-00756,Kandy,Central,25-29,Professional Qualification,15.3,Self-employed,2 weeks,130000,Remote,Rotational,SQL,Figma,2026-07-05,1,0,15+ yrs
+CAN-00757,Colombo,Western,20-24,Bachelor's,16.6,Employed,Immediate,135000,Hybrid,Any,Inventory Control,Python,2025-11-09,1,0,15+ yrs
+CAN-00758,Gampaha,Western,20-24,Higher Diploma,5.2,Student,Immediate,115000,Remote,Day,Accounts,Communication,2025-10-20,0,1,5-10 yrs
+CAN-00759,Colombo,Western,35-39,Master's,7.8,Self-employed,2 months,185000,Any,Weekend,CRM,Data Entry,2026-10-28,0,0,5-10 yrs
+CAN-00760,Kandy,Central,40+,Master's,14.7,Self-employed,2 months,120000,Hybrid,Any,Excel,Figma,2025-01-11,0,0,10-15 yrs
+CAN-00761,Colombo,Western,40+,Professional Qualification,5.1,Employed,1 month,100000,On-site,Weekend,CRM,Data Entry,2025-05-31,0,0,5-10 yrs
+CAN-00762,Galle,Southern,20-24,Master's,17.5,Employed,1 week,80000,On-site,Night,AutoCAD,Data Entry,2026-10-25,1,0,15+ yrs
+CAN-00763,Matara,Southern,35-39,Professional Qualification,14.7,Self-employed,1 month,60000,Remote,Rotational,Quality Control,Communication,2026-07-06,0,0,10-15 yrs
+CAN-00764,Colombo,Western,35-39,Higher Diploma,2.4,Employed,3 months,175000,Hybrid,Rotational,Quality Control,Flutter,2026-02-04,0,0,2-5 yrs
+CAN-00765,Negombo,Western,25-29,A/L,16.6,Unemployed,3 months,120000,Hybrid,Any,Quality Control,Accounts,2026-03-15,1,0,15+ yrs
+CAN-00766,Jaffna,Northern,40+,Master's,1.6,Self-employed,2 weeks,195000,Remote,Day,Inventory Control,Customer Service,2025-11-30,0,0,0-2 yrs
+CAN-00767,Kalutara,Western,30-34,Professional Qualification,13.9,Student,3 months,125000,Remote,Rotational,Python,Flutter,2026-05-10,0,1,10-15 yrs
+CAN-00768,Galle,Southern,40+,Master's,0.0,Unemployed,Immediate,60000,On-site,Any,Customer Service,Communication,2025-07-04,0,0,0-2 yrs
+CAN-00769,Kandy,Central,30-34,Diploma,10.0,Unemployed,2 weeks,50000,On-site,Day,Python,Payroll,2025-07-20,0,0,5-10 yrs
+CAN-00770,Moratuwa,Western,40+,Professional Qualification,8.4,Employed,2 months,50000,Any,Weekend,Power BI,AutoCAD,2025-02-22,0,0,5-10 yrs
+CAN-00771,Moratuwa,Western,40+,O/L,7.9,Employed,Immediate,40000,On-site,Rotational,Customer Service,Accounts,2026-06-15,0,0,5-10 yrs
+CAN-00772,Jaffna,Northern,30-34,Bachelor's,3.2,Self-employed,1 month,110000,Any,Night,SQL,Data Entry,2025-09-01,0,0,2-5 yrs
+CAN-00773,Anuradhapura,North Central,40+,Higher Diploma,1.7,Employed,2 weeks,245000,Any,Any,Payroll,Customer Service,2026-01-16,0,0,0-2 yrs
+CAN-00774,Anuradhapura,North Central,30-34,Higher Diploma,9.2,Employed,Immediate,95000,Any,Night,Figma,Payroll,2025-08-23,0,0,5-10 yrs
+CAN-00775,Colombo,Western,30-34,O/L,4.8,Unemployed,2 weeks,235000,Any,Any,Quality Control,Inventory Control,2025-03-08,0,0,2-5 yrs
+CAN-00776,Matara,Southern,30-34,Higher Diploma,6.8,Unemployed,2 months,180000,Remote,Weekend,Quality Control,Quality Control,2025-07-19,0,0,5-10 yrs
+CAN-00777,Gampaha,Western,20-24,Bachelor's,12.1,Self-employed,3 months,230000,Remote,Day,AutoCAD,Project Coordination,2025-09-13,1,0,10-15 yrs
+CAN-00778,Jaffna,Northern,30-34,Professional Qualification,13.0,Student,3 months,35000,On-site,Day,SQL,Data Entry,2026-08-24,0,1,10-15 yrs
+CAN-00779,Kandy,Central,40+,O/L,14.0,Student,Immediate,190000,Any,Any,AutoCAD,Networking,2025-07-26,0,1,10-15 yrs
+CAN-00780,Kurunegala,North Western,30-34,Higher Diploma,4.4,Unemployed,2 weeks,120000,On-site,Day,AutoCAD,Power BI,2026-05-16,0,0,2-5 yrs
+CAN-00781,Kurunegala,North Western,35-39,Professional Qualification,5.6,Unemployed,1 month,85000,Remote,Night,CRM,Customer Service,2026-05-31,0,0,5-10 yrs
+CAN-00782,Kurunegala,North Western,35-39,Professional Qualification,13.5,Self-employed,1 month,205000,Remote,Weekend,Payroll,Quality Control,2026-01-11,0,0,10-15 yrs
+CAN-00783,Jaffna,Northern,25-29,Professional Qualification,7.9,Unemployed,1 month,170000,Hybrid,Weekend,Accounts,Power BI,2026-11-11,0,0,5-10 yrs
+CAN-00784,Negombo,Western,20-24,Master's,11.4,Unemployed,1 month,100000,Remote,Night,Inventory Control,Figma,2025-11-20,1,0,10-15 yrs
+CAN-00785,Kandy,Central,30-34,Diploma,17.1,Employed,1 month,110000,On-site,Day,CRM,Power BI,2026-08-09,0,0,15+ yrs
+CAN-00786,Negombo,Western,30-34,A/L,10.5,Student,Immediate,230000,Remote,Any,Accounts,Power BI,2026-11-09,0,1,10-15 yrs
+CAN-00787,Kurunegala,North Western,25-29,O/L,2.5,Self-employed,1 month,245000,Remote,Night,Negotiation,Payroll,2025-04-13,0,0,2-5 yrs
+CAN-00788,Jaffna,Northern,30-34,O/L,7.8,Student,1 week,80000,Hybrid,Weekend,Communication,Accounts,2026-05-28,0,1,5-10 yrs
+CAN-00789,Gampaha,Western,40+,O/L,5.1,Employed,1 week,215000,Hybrid,Night,Data Entry,Excel,2026-02-22,0,0,5-10 yrs
+CAN-00790,Matara,Southern,25-29,Diploma,0.6,Unemployed,2 weeks,195000,Any,Night,Python,Excel,2025-07-19,0,0,0-2 yrs
+CAN-00791,Kurunegala,North Western,40+,Master's,17.9,Self-employed,2 weeks,135000,Hybrid,Night,Figma,AutoCAD,2025-03-15,0,0,15+ yrs
+CAN-00792,Colombo,Western,35-39,O/L,4.1,Student,3 months,85000,Hybrid,Day,Customer Service,Excel,2026-07-15,0,0,2-5 yrs
+CAN-00793,Kandy,Central,30-34,A/L,7.0,Student,1 month,90000,Any,Day,Python,Accounts,2025-04-04,0,1,5-10 yrs
+CAN-00794,Moratuwa,Western,30-34,Professional Qualification,7.5,Self-employed,Immediate,35000,Remote,Any,Negotiation,Project Coordination,2025-02-24,0,0,5-10 yrs
+CAN-00795,Kandy,Central,20-24,Bachelor's,16.1,Employed,3 months,190000,Remote,Day,Customer Service,Payroll,2025-02-28,1,0,15+ yrs
+CAN-00796,Kurunegala,North Western,25-29,Higher Diploma,2.0,Unemployed,1 week,225000,Hybrid,Day,Customer Service,Flutter,2026-04-11,0,0,0-2 yrs
+CAN-00797,Panadura,Western,25-29,O/L,5.4,Student,1 week,180000,Hybrid,Rotational,Customer Service,Data Entry,2025-12-14,0,1,5-10 yrs
+CAN-00798,Kandy,Central,30-34,Master's,12.6,Unemployed,Immediate,75000,Remote,Night,Negotiation,Payroll,2025-07-07,0,0,10-15 yrs
+CAN-00799,Negombo,Western,25-29,Higher Diploma,11.2,Student,2 months,40000,On-site,Weekend,SQL,Payroll,2025-10-14,0,1,10-15 yrs
+CAN-00800,Galle,Southern,35-39,Professional Qualification,6.4,Student,3 months,35000,Hybrid,Weekend,Excel,Figma,2026-09-02,0,1,5-10 yrs
+CAN-00801,Negombo,Western,25-29,O/L,13.0,Self-employed,2 months,105000,Hybrid,Day,Communication,Negotiation,2025-01-10,0,0,10-15 yrs
+CAN-00802,Panadura,Western,25-29,Bachelor's,4.4,Student,1 month,225000,Remote,Weekend,Payroll,Data Entry,2026-01-01,0,0,2-5 yrs
+CAN-00803,Kalutara,Western,40+,O/L,4.2,Employed,3 months,215000,On-site,Rotational,Accounts,CRM,2026-04-01,0,0,2-5 yrs
+CAN-00804,Kurunegala,North Western,25-29,Master's,5.9,Employed,2 months,230000,Hybrid,Any,Customer Service,Inventory Control,2026-12-14,0,0,5-10 yrs
+CAN-00805,Colombo,Western,20-24,A/L,8.6,Unemployed,1 week,190000,Hybrid,Any,Payroll,Communication,2025-12-17,1,0,5-10 yrs
+CAN-00806,Kalutara,Western,20-24,Diploma,2.8,Self-employed,Immediate,210000,On-site,Night,Data Entry,Communication,2026-09-29,0,0,2-5 yrs
+CAN-00807,Negombo,Western,40+,Diploma,4.9,Student,2 weeks,135000,Any,Weekend,Quality Control,Flutter,2025-05-31,0,0,2-5 yrs
+CAN-00808,Kurunegala,North Western,40+,Master's,17.5,Student,1 week,50000,Remote,Any,Power BI,Customer Service,2026-11-16,0,1,15+ yrs
+CAN-00809,Anuradhapura,North Central,30-34,Higher Diploma,7.5,Unemployed,1 week,205000,On-site,Night,Data Entry,Power BI,2026-09-21,0,0,5-10 yrs
+CAN-00810,Gampaha,Western,20-24,A/L,14.7,Student,2 weeks,70000,Any,Day,SQL,CRM,2025-10-27,1,1,10-15 yrs
+CAN-00811,Kandy,Central,40+,Master's,0.6,Unemployed,1 month,200000,On-site,Day,Excel,SQL,2025-02-20,0,0,0-2 yrs
+CAN-00812,Panadura,Western,40+,Higher Diploma,7.1,Employed,1 week,90000,Remote,Weekend,Communication,Quality Control,2025-03-16,0,0,5-10 yrs
+CAN-00813,Matara,Southern,35-39,A/L,11.8,Employed,1 month,240000,Remote,Night,SQL,Accounts,2026-09-07,0,0,10-15 yrs
+CAN-00814,Matara,Southern,30-34,A/L,0.6,Student,1 month,50000,On-site,Any,Communication,Networking,2026-07-17,0,0,0-2 yrs
+CAN-00815,Kurunegala,North Western,40+,Diploma,6.2,Unemployed,3 months,105000,Any,Any,Python,SQL,2025-03-07,0,0,5-10 yrs
+CAN-00816,Negombo,Western,25-29,Professional Qualification,4.8,Self-employed,2 weeks,85000,On-site,Weekend,Project Coordination,Excel,2026-04-30,0,0,2-5 yrs
+CAN-00817,Kandy,Central,25-29,Master's,1.4,Unemployed,1 month,215000,Any,Night,Networking,CRM,2026-11-29,0,0,0-2 yrs
+CAN-00818,Gampaha,Western,25-29,A/L,3.3,Unemployed,2 weeks,115000,Any,Day,Inventory Control,Inventory Control,2025-03-10,0,0,2-5 yrs
+CAN-00819,Galle,Southern,40+,Master's,10.2,Unemployed,2 weeks,95000,On-site,Any,Power BI,Flutter,2025-01-03,0,0,10-15 yrs
+CAN-00820,Kalutara,Western,35-39,O/L,15.1,Unemployed,2 weeks,205000,Hybrid,Night,Excel,Customer Service,2026-08-07,0,0,15+ yrs
+CAN-00821,Galle,Southern,30-34,Professional Qualification,16.9,Unemployed,2 weeks,240000,Hybrid,Day,Python,Networking,2025-04-22,0,0,15+ yrs
+CAN-00822,Jaffna,Northern,25-29,Higher Diploma,12.5,Self-employed,Immediate,90000,On-site,Rotational,Excel,Payroll,2025-01-04,0,0,10-15 yrs
+CAN-00823,Kandy,Central,20-24,Higher Diploma,8.4,Employed,2 weeks,110000,Remote,Day,SQL,Inventory Control,2026-03-27,1,0,5-10 yrs
+CAN-00824,Galle,Southern,40+,A/L,10.7,Unemployed,2 months,50000,On-site,Rotational,Python,Networking,2025-02-03,0,0,10-15 yrs
+CAN-00825,Kandy,Central,30-34,O/L,1.4,Student,2 weeks,40000,Any,Day,Inventory Control,CRM,2026-08-25,0,0,0-2 yrs
+CAN-00826,Panadura,Western,35-39,O/L,15.7,Unemployed,2 weeks,160000,Any,Day,Data Entry,Python,2026-07-29,0,0,15+ yrs
+CAN-00827,Kalutara,Western,25-29,Diploma,15.9,Self-employed,3 months,110000,Any,Night,Inventory Control,Flutter,2025-11-11,1,0,15+ yrs
+CAN-00828,Negombo,Western,20-24,Master's,6.0,Self-employed,1 week,240000,Hybrid,Any,Excel,Quality Control,2025-07-01,0,0,5-10 yrs
+CAN-00829,Kandy,Central,30-34,Master's,6.5,Student,2 months,245000,Any,Day,Figma,SQL,2026-11-14,0,1,5-10 yrs
+CAN-00830,Kurunegala,North Western,40+,Higher Diploma,1.0,Employed,2 weeks,85000,On-site,Rotational,Communication,Excel,2025-04-13,0,0,0-2 yrs
+CAN-00831,Gampaha,Western,35-39,Professional Qualification,0.1,Student,2 weeks,190000,On-site,Night,Excel,Communication,2025-06-11,0,0,0-2 yrs
+CAN-00832,Kurunegala,North Western,25-29,O/L,12.5,Unemployed,2 months,135000,Hybrid,Day,Payroll,Python,2025-04-01,0,0,10-15 yrs
+CAN-00833,Kalutara,Western,25-29,Higher Diploma,6.6,Student,1 month,220000,On-site,Weekend,Customer Service,Flutter,2026-07-06,0,1,5-10 yrs
+CAN-00834,Panadura,Western,30-34,A/L,2.2,Employed,Immediate,35000,On-site,Rotational,Inventory Control,Accounts,2025-08-09,0,0,2-5 yrs
+CAN-00835,Galle,Southern,35-39,O/L,3.6,Self-employed,3 months,150000,Any,Night,Data Entry,Excel,2025-08-10,0,0,2-5 yrs
+CAN-00836,Kurunegala,North Western,25-29,Higher Diploma,3.9,Self-employed,2 months,110000,On-site,Any,Customer Service,Excel,2026-09-24,0,0,2-5 yrs
+CAN-00837,Negombo,Western,30-34,Diploma,6.4,Employed,2 months,110000,Hybrid,Any,Figma,Payroll,2026-03-27,0,0,5-10 yrs
+CAN-00838,Matara,Southern,30-34,O/L,6.3,Unemployed,2 months,90000,On-site,Night,Figma,Data Entry,2025-08-17,0,0,5-10 yrs
+CAN-00839,Matara,Southern,20-24,Master's,4.6,Student,1 month,235000,Any,Weekend,Excel,Excel,2025-10-24,0,0,2-5 yrs
+CAN-00840,Negombo,Western,40+,Master's,0.1,Employed,Immediate,45000,Any,Rotational,Python,Flutter,2026-09-23,0,0,0-2 yrs
+CAN-00841,Kurunegala,North Western,40+,Master's,10.5,Employed,Immediate,35000,Remote,Night,Project Coordination,Accounts,2025-05-03,0,0,10-15 yrs
+CAN-00842,Panadura,Western,30-34,A/L,15.0,Student,1 week,235000,On-site,Rotational,Python,Communication,2026-04-13,0,1,10-15 yrs
+CAN-00843,Anuradhapura,North Central,40+,O/L,0.2,Employed,1 week,50000,Any,Day,AutoCAD,Negotiation,2026-04-09,0,0,0-2 yrs
+CAN-00844,Panadura,Western,40+,A/L,8.7,Self-employed,2 months,210000,Any,Day,Python,Project Coordination,2025-02-12,0,0,5-10 yrs
+CAN-00845,Kandy,Central,35-39,Diploma,12.6,Self-employed,2 weeks,150000,Hybrid,Any,Project Coordination,SQL,2025-12-30,0,0,10-15 yrs
+CAN-00846,Jaffna,Northern,35-39,Bachelor's,7.8,Unemployed,2 weeks,145000,Any,Day,SQL,Negotiation,2026-01-02,0,0,5-10 yrs
+CAN-00847,Panadura,Western,30-34,Bachelor's,0.4,Student,1 month,120000,On-site,Any,Negotiation,Figma,2026-03-23,0,0,0-2 yrs
+CAN-00848,Kalutara,Western,35-39,Diploma,10.2,Employed,1 month,90000,Remote,Night,Quality Control,Project Coordination,2026-02-15,0,0,10-15 yrs
+CAN-00849,Anuradhapura,North Central,40+,Professional Qualification,16.4,Self-employed,2 months,195000,Hybrid,Day,Python,Flutter,2026-05-06,0,0,15+ yrs
+CAN-00850,Galle,Southern,20-24,Professional Qualification,11.6,Unemployed,1 week,80000,Any,Weekend,Inventory Control,Negotiation,2026-09-29,1,0,10-15 yrs
+CAN-00851,Anuradhapura,North Central,25-29,O/L,15.7,Unemployed,2 weeks,60000,Any,Day,Payroll,Flutter,2025-02-20,1,0,15+ yrs
+CAN-00852,Kandy,Central,35-39,O/L,12.1,Student,2 months,45000,Remote,Rotational,Quality Control,SQL,2025-04-01,0,1,10-15 yrs
+CAN-00853,Galle,Southern,30-34,Bachelor's,5.5,Unemployed,3 months,250000,Any,Day,Python,Excel,2025-03-17,0,0,5-10 yrs
+CAN-00854,Kandy,Central,20-24,Professional Qualification,4.6,Unemployed,Immediate,225000,On-site,Night,Customer Service,Payroll,2025-08-12,0,0,2-5 yrs
+CAN-00855,Kalutara,Western,35-39,Bachelor's,6.7,Unemployed,2 months,75000,Remote,Day,SQL,CRM,2025-06-15,0,0,5-10 yrs
+CAN-00856,Moratuwa,Western,35-39,Master's,6.4,Self-employed,1 month,75000,Any,Any,Customer Service,Quality Control,2026-01-10,0,0,5-10 yrs
+CAN-00857,Kurunegala,North Western,40+,Master's,15.1,Employed,2 weeks,70000,Remote,Rotational,Data Entry,Inventory Control,2026-06-11,0,0,15+ yrs
+CAN-00858,Kandy,Central,25-29,Master's,1.6,Employed,1 week,130000,Remote,Night,AutoCAD,Networking,2026-01-22,0,0,0-2 yrs
+CAN-00859,Matara,Southern,25-29,Master's,6.8,Unemployed,2 weeks,60000,On-site,Weekend,Networking,Flutter,2026-01-20,0,0,5-10 yrs
+CAN-00860,Anuradhapura,North Central,20-24,Master's,2.2,Employed,Immediate,180000,On-site,Day,Flutter,Flutter,2026-07-25,0,0,2-5 yrs
+CAN-00861,Colombo,Western,30-34,O/L,13.6,Student,Immediate,225000,Hybrid,Night,Excel,Negotiation,2025-06-07,0,1,10-15 yrs
+CAN-00862,Jaffna,Northern,25-29,Bachelor's,6.8,Self-employed,2 months,225000,Remote,Any,Networking,Communication,2025-03-03,0,0,5-10 yrs
+CAN-00863,Anuradhapura,North Central,25-29,Diploma,1.4,Employed,1 week,245000,On-site,Day,Inventory Control,Excel,2026-09-13,0,0,0-2 yrs
+CAN-00864,Panadura,Western,25-29,Higher Diploma,16.5,Unemployed,3 months,175000,Remote,Rotational,Power BI,Data Entry,2025-02-25,1,0,15+ yrs
+CAN-00865,Colombo,Western,40+,Bachelor's,3.3,Student,2 weeks,100000,On-site,Any,Flutter,Customer Service,2026-02-06,0,0,2-5 yrs
+CAN-00866,Anuradhapura,North Central,40+,Bachelor's,1.4,Student,1 week,50000,Remote,Any,Flutter,Excel,2025-10-12,0,0,0-2 yrs
+CAN-00867,Panadura,Western,35-39,Higher Diploma,5.5,Student,2 months,105000,Any,Rotational,Communication,Power BI,2025-03-18,0,1,5-10 yrs
+CAN-00868,Matara,Southern,30-34,Higher Diploma,13.3,Self-employed,1 week,220000,Remote,Any,SQL,Accounts,2025-10-23,0,0,10-15 yrs
+CAN-00869,Negombo,Western,20-24,Bachelor's,5.7,Employed,2 weeks,235000,Hybrid,Rotational,AutoCAD,Excel,2025-03-25,0,0,5-10 yrs
+CAN-00870,Gampaha,Western,30-34,Bachelor's,10.6,Student,Immediate,70000,Hybrid,Day,Python,SQL,2025-04-18,0,1,10-15 yrs
+CAN-00871,Moratuwa,Western,25-29,Diploma,14.6,Self-employed,Immediate,230000,Hybrid,Weekend,CRM,Accounts,2026-07-25,1,0,10-15 yrs
+CAN-00872,Kandy,Central,20-24,A/L,14.4,Unemployed,Immediate,40000,On-site,Rotational,Data Entry,Data Entry,2026-12-12,1,0,10-15 yrs
+CAN-00873,Kalutara,Western,30-34,Master's,5.2,Self-employed,Immediate,225000,Any,Rotational,Inventory Control,AutoCAD,2025-02-01,0,0,5-10 yrs
+CAN-00874,Kurunegala,North Western,30-34,A/L,4.8,Employed,2 weeks,110000,Hybrid,Night,Networking,Communication,2025-10-21,0,0,2-5 yrs
+CAN-00875,Kandy,Central,25-29,A/L,7.2,Employed,3 months,180000,On-site,Weekend,SQL,Power BI,2025-06-09,0,0,5-10 yrs
+CAN-00876,Jaffna,Northern,40+,Diploma,16.9,Unemployed,Immediate,250000,On-site,Night,Python,Inventory Control,2026-12-15,0,0,15+ yrs
+CAN-00877,Colombo,Western,35-39,O/L,11.1,Student,2 months,80000,Remote,Weekend,CRM,Communication,2025-02-27,0,1,10-15 yrs
+CAN-00878,Kandy,Central,30-34,Higher Diploma,2.3,Unemployed,2 weeks,240000,Any,Rotational,AutoCAD,Power BI,2025-02-05,0,0,2-5 yrs
+CAN-00879,Jaffna,Northern,20-24,O/L,13.6,Self-employed,1 week,190000,Any,Weekend,Python,Inventory Control,2025-01-21,1,0,10-15 yrs
+CAN-00880,Negombo,Western,30-34,O/L,4.1,Self-employed,1 week,155000,Any,Weekend,Data Entry,CRM,2025-10-17,0,0,2-5 yrs
+CAN-00881,Kurunegala,North Western,20-24,Bachelor's,3.9,Unemployed,2 months,205000,On-site,Weekend,Figma,Data Entry,2025-09-30,0,0,2-5 yrs
+CAN-00882,Matara,Southern,35-39,Diploma,2.5,Unemployed,1 week,190000,Remote,Any,Project Coordination,Accounts,2026-03-16,0,0,2-5 yrs
+CAN-00883,Kurunegala,North Western,20-24,Higher Diploma,3.4,Unemployed,2 months,110000,Hybrid,Rotational,Customer Service,Project Coordination,2026-08-05,0,0,2-5 yrs
+CAN-00884,Matara,Southern,30-34,Bachelor's,7.2,Student,Immediate,250000,Hybrid,Rotational,Payroll,Networking,2026-01-19,0,1,5-10 yrs
+CAN-00885,Galle,Southern,40+,A/L,12.6,Unemployed,1 week,90000,On-site,Night,Accounts,SQL,2026-09-05,0,0,10-15 yrs
+CAN-00886,Galle,Southern,40+,Professional Qualification,11.0,Employed,1 month,40000,Remote,Night,Excel,Data Entry,2025-01-27,0,0,10-15 yrs
+CAN-00887,Gampaha,Western,35-39,Bachelor's,3.9,Student,2 months,185000,Hybrid,Weekend,Python,CRM,2026-10-22,0,0,2-5 yrs
+CAN-00888,Panadura,Western,40+,A/L,10.7,Employed,3 months,50000,On-site,Night,Accounts,Customer Service,2025-04-24,0,0,10-15 yrs
+CAN-00889,Kalutara,Western,30-34,O/L,15.5,Employed,1 month,125000,Remote,Weekend,Quality Control,Project Coordination,2026-05-13,0,0,15+ yrs
+CAN-00890,Moratuwa,Western,40+,Bachelor's,10.2,Employed,3 months,45000,Remote,Day,Quality Control,Customer Service,2026-01-14,0,0,10-15 yrs
+CAN-00891,Kandy,Central,40+,Higher Diploma,7.4,Self-employed,1 month,100000,Remote,Day,Figma,Figma,2025-10-10,0,0,5-10 yrs
+CAN-00892,Galle,Southern,20-24,Master's,4.4,Self-employed,1 month,175000,On-site,Day,Flutter,Flutter,2026-10-05,0,0,2-5 yrs
+CAN-00893,Kandy,Central,40+,O/L,6.7,Self-employed,2 months,180000,On-site,Any,SQL,Python,2026-09-19,0,0,5-10 yrs
+CAN-00894,Galle,Southern,20-24,Professional Qualification,15.7,Self-employed,2 weeks,185000,Hybrid,Weekend,Figma,Inventory Control,2026-02-20,1,0,15+ yrs
+CAN-00895,Negombo,Western,25-29,O/L,10.7,Employed,3 months,80000,Remote,Weekend,Python,Communication,2026-09-21,0,0,10-15 yrs
+CAN-00896,Moratuwa,Western,25-29,Professional Qualification,3.7,Employed,1 month,45000,Remote,Rotational,Power BI,Inventory Control,2026-01-30,0,0,2-5 yrs
+CAN-00897,Moratuwa,Western,20-24,Higher Diploma,3.5,Student,2 weeks,190000,Remote,Any,Networking,Quality Control,2025-04-02,0,0,2-5 yrs
+CAN-00898,Anuradhapura,North Central,35-39,Higher Diploma,4.1,Employed,2 weeks,100000,Remote,Night,Communication,Negotiation,2025-09-04,0,0,2-5 yrs
+CAN-00899,Moratuwa,Western,25-29,A/L,9.2,Student,1 month,190000,Any,Weekend,Networking,Python,2025-02-04,0,1,5-10 yrs
+CAN-00900,Kandy,Central,40+,Bachelor's,0.1,Self-employed,2 weeks,240000,On-site,Weekend,Excel,Accounts,2026-07-12,0,0,0-2 yrs

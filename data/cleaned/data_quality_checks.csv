@@ -1,0 +1,42 @@
+Table,Check,Issue_Rows,Total_Rows,Issue_Pct,Action
+Candidates,Exact duplicate rows,0,900,0.0,None found
+Candidates,Duplicate Candidate_ID,0,900,0.0,None found
+Vacancies,Exact duplicate rows,0,70,0.0,None found
+Vacancies,Duplicate Vacancy_ID,0,70,0.0,None found
+Vacancies,Missing values: Vacancy_Close_Date,36,70,51.4,"Structural, not imputed"
+Applications,Exact duplicate rows,0,1600,0.0,None found
+Applications,Duplicate Application_ID,0,1600,0.0,None found
+Applications,Missing values: Rejection_or_Withdrawal_Reason,1015,1600,63.4,"Structural, not imputed"
+Stage_History,Exact duplicate rows,0,8173,0.0,None found
+Stage_History,Duplicate Event_ID,0,8173,0.0,None found
+Interviews,Exact duplicate rows,0,747,0.0,None found
+Interviews,Duplicate Interview_ID,0,747,0.0,None found
+Interviews,Missing values: Interview_Score,123,747,16.5,"Structural, not imputed"
+Interviews,Missing values: Client_Feedback,123,747,16.5,"Structural, not imputed"
+Placements,Exact duplicate rows,0,135,0.0,None found
+Placements,Duplicate Placement_ID,0,135,0.0,None found
+Applications,Candidate_ID not in Candidates,0,1600,0.0,None found
+Applications,Vacancy_ID not in Vacancies,0,1600,0.0,None found
+Stage_History,Application_ID not in Applications,0,8173,0.0,None found
+Interviews,Application_ID not in Applications,0,747,0.0,None found
+Placements,Application_ID not in Applications,0,135,0.0,None found
+Applications,Applications with no stage history,0,1600,0.0,None found
+Candidates,Years_Experience impossible for Age_Band,140,900,15.6,Flagged; do not use experience for age-based insights
+Candidates,Student with more than 5 years experience,160,900,17.8,Flagged
+Stage_History,Same stage recorded twice for an application,0,8173,0.0,None found
+Stage_History,First stage is not 'Applied',0,1600,0.0,None found
+Stage_History,Stage date earlier than previous stage,0,8173,0.0,None found
+Placements,Placement without 'Joined' stage (and vice versa),0,135,0.0,None found
+Placements,Candidate/Vacancy differs from application,0,135,0.0,None found
+Vacancies,Close date missing for Filled/Cancelled,0,70,0.0,None found
+Vacancies,Salary_Min greater than Salary_Max,0,70,0.0,None found
+Vacancies,More placements than positions requested,11,70,15.7,Flagged
+Vacancies,Status Filled but no placement record,6,70,8.6,Flagged
+Applications,Current_Stage differs from last Stage_History stage,0,1600,0.0,None found
+Applications,Same candidate applied to same vacancy more than once,30,1600,1.9,Kept as re-applications; flagged
+Applications,Application date outside vacancy open-close window,826,1600,51.6,Flagged; not removed (would remove ~half the data)
+Applications,Rejection reason contradicts stage,178,1600,11.1,Flagged; use reasons with caution
+Applications,CV score or skills match outside 0-100,0,1600,0.0,None found
+Interviews,Score missing for attended interview,0,747,0.0,None found
+Interviews,Interview date after application's last update,134,747,17.9,Flagged
+Interviews,Attended interview date differs from 'Interview Attended' stage date,435,624,69.7,Flagged; use Stage_History dates for timing
