@@ -1,0 +1,71 @@
+Vacancy_ID,Client_ID,Client_Name,Job_Title,Industry,Work_Location,District,Work_Mode,Employment_Type,Shift_Pattern,Salary_Min_LKR,Salary_Max_LKR,Vacancies_Requested,Vacancy_Open_Date,Target_Fill_Days,Vacancy_Status,Vacancy_Close_Date,Assigned_Recruiter,Is_Closed,Time_To_Fill_Days,Met_Target_Fill,Vacancy_Age_Days,Placements_Count,Fill_Rate_Pct,Flag_Overfilled,Flag_Filled_No_Placement
+VAC-0001,CLI-006,Confidential Client 3,Branch Supervisor,Retail,Gampaha,Western,On-site,Permanent,Day,115000,165000,5,2026-05-12,25,Open,,Recruiter 05,0,,,217,1,20.0,0,0
+VAC-0002,CLI-006,Confidential Client 5,Payroll Assistant,Finance & Banking,Colombo,Western,Hybrid,Fixed-term,Night,50000,95000,6,2025-09-12,38,Filled,2026-10-19,Recruiter 01,1,402,0,,1,16.7,0,0
+VAC-0003,CLI-004,Confidential Client 4,Call Centre Agent,BPO & Customer Service,Anuradhapura,North Central,Hybrid,Contract,Day,145000,185000,4,2026-08-11,54,Open,,Recruiter 02,0,,,126,1,25.0,0,0
+VAC-0004,CLI-004,Confidential Client 1,Rest House Manager,Hospitality,Kalutara,Western,Hybrid,Fixed-term,Day,110000,130000,6,2025-11-17,37,Open,,Recruiter 06,0,,,393,1,16.7,0,0
+VAC-0005,CLI-001,Confidential Client 4,Call Centre Agent,BPO & Customer Service,Kurunegala,North Western,On-site,Contract,Monday-Friday,105000,165000,6,2025-03-30,37,Filled,2026-02-08,Recruiter 02,1,315,0,,8,133.3,1,0
+VAC-0006,CLI-005,Confidential Client 4,Logistics Coordinator,Logistics,Kurunegala,North Western,Hybrid,Permanent,Monday-Friday,45000,90000,7,2026-01-02,43,Open,,Recruiter 06,0,,,347,1,14.3,0,0
+VAC-0007,CLI-001,Confidential Client 6,IT Support Assistant,Information Technology,Kalutara,Western,On-site,Fixed-term,Night,135000,180000,3,2026-02-10,44,Filled,2026-09-30,Recruiter 03,1,232,0,,1,33.3,0,0
+VAC-0008,CLI-005,Confidential Client 3,Logistics Coordinator,Logistics,Anuradhapura,North Central,Hybrid,Contract,Night,55000,110000,7,2025-04-12,55,Filled,2026-05-20,Recruiter 04,1,403,0,,1,14.3,0,0
+VAC-0009,CLI-001,Confidential Client 1,Supply Chain Executive,Logistics,Panadura,Western,On-site,Fixed-term,Day,105000,115000,1,2025-12-21,37,Open,,Recruiter 04,0,,,359,1,100.0,0,0
+VAC-0010,CLI-006,Confidential Client 3,Warehouse Assistant,Logistics,Kalutara,Western,On-site,Contract,Night,120000,170000,6,2026-02-06,24,Open,,Recruiter 05,0,,,312,0,0.0,0,0
+VAC-0011,CLI-003,Confidential Client 5,Software Engineer,Information Technology,Moratuwa,Western,Remote,Contract,Rotational,50000,90000,5,2026-10-08,41,Open,,Recruiter 04,0,,,68,1,20.0,0,0
+VAC-0012,CLI-001,Confidential Client 5,QA Engineer,Information Technology,Negombo,Western,On-site,Permanent,Monday-Friday,65000,75000,3,2025-07-14,30,Filled,2026-08-11,Recruiter 01,1,393,0,,3,100.0,0,0
+VAC-0013,CLI-006,Confidential Client 6,Flutter Developer,Information Technology,Kalutara,Western,Remote,Contract,Weekend,70000,105000,2,2025-12-10,53,Filled,2026-06-05,Recruiter 01,1,177,0,,3,150.0,1,0
+VAC-0014,CLI-001,Confidential Client 6,Quality Assurance Officer,Manufacturing,Galle,Southern,Hybrid,Fixed-term,Night,85000,95000,7,2026-05-29,57,Filled,2026-08-03,Recruiter 03,1,66,0,,0,0.0,0,1
+VAC-0015,CLI-006,Confidential Client 6,Civil Engineer,Engineering,Panadura,Western,On-site,Fixed-term,Weekend,140000,155000,3,2026-01-26,38,Open,,Recruiter 03,0,,,323,2,66.7,0,0
+VAC-0016,CLI-004,Confidential Client 3,Electrical Engineer,Engineering,Kandy,Central,On-site,Permanent,Rotational,100000,155000,2,2025-08-16,54,Open,,Recruiter 04,0,,,486,4,200.0,1,0
+VAC-0017,CLI-005,Confidential Client 1,Inventory Controller,Manufacturing,Jaffna,Northern,Hybrid,Permanent,Night,125000,150000,4,2025-06-11,27,Open,,Recruiter 04,0,,,552,3,75.0,0,0
+VAC-0018,CLI-005,Confidential Client 2,Logistics Coordinator,Logistics,Gampaha,Western,Hybrid,Permanent,Day,55000,90000,2,2025-03-13,34,Filled,2025-12-24,Recruiter 02,1,286,0,,0,0.0,0,1
+VAC-0019,CLI-005,Confidential Client 4,Front Office Executive,Hospitality,Kandy,Central,On-site,Contract,Day,85000,110000,5,2026-04-17,48,Filled,2026-06-16,Recruiter 03,1,60,0,,1,20.0,0,0
+VAC-0020,CLI-003,Confidential Client 1,Sales Executive,Retail,Moratuwa,Western,On-site,Fixed-term,Rotational,155000,210000,1,2025-11-07,40,Filled,2026-05-26,Recruiter 01,1,200,0,,5,500.0,1,0
+VAC-0021,CLI-006,Confidential Client 1,Inventory Controller,Manufacturing,Panadura,Western,On-site,Permanent,Weekend,40000,60000,8,2025-04-17,44,On Hold,,Recruiter 01,0,,,607,1,12.5,0,0
+VAC-0022,CLI-005,Confidential Client 2,Payroll Assistant,Finance & Banking,Kalutara,Western,Hybrid,Contract,Night,150000,170000,7,2025-10-07,51,On Hold,,Recruiter 06,0,,,434,3,42.9,0,0
+VAC-0023,CLI-005,Confidential Client 1,Rest House Manager,Hospitality,Anuradhapura,North Central,Hybrid,Permanent,Weekend,40000,55000,5,2026-06-03,47,Cancelled,2026-11-13,Recruiter 01,1,,,,1,20.0,0,0
+VAC-0024,CLI-001,Confidential Client 3,Supply Chain Executive,Logistics,Panadura,Western,Hybrid,Permanent,Night,40000,65000,7,2026-04-18,36,Open,,Recruiter 03,0,,,241,1,14.3,0,0
+VAC-0025,CLI-001,Confidential Client 1,UI/UX Designer,Information Technology,Colombo,Western,On-site,Contract,Rotational,135000,175000,7,2026-11-29,33,On Hold,,Recruiter 06,0,,,16,1,14.3,0,0
+VAC-0026,CLI-005,Confidential Client 1,Front Office Executive,Hospitality,Anuradhapura,North Central,On-site,Contract,Day,110000,120000,6,2025-05-31,21,On Hold,,Recruiter 05,0,,,563,2,33.3,0,0
+VAC-0027,CLI-005,Confidential Client 6,Supply Chain Executive,Logistics,Kalutara,Western,Hybrid,Contract,Monday-Friday,45000,55000,8,2026-02-11,35,Cancelled,2026-02-22,Recruiter 06,1,,,,1,12.5,0,0
+VAC-0028,CLI-002,Confidential Client 6,Civil Engineer,Engineering,Colombo,Western,Hybrid,Contract,Weekend,75000,95000,5,2026-10-01,39,Open,,Recruiter 02,0,,,75,1,20.0,0,0
+VAC-0029,CLI-006,Confidential Client 4,Customer Care Team Leader,BPO & Customer Service,Matara,Southern,Hybrid,Contract,Night,85000,95000,1,2026-05-01,28,Filled,2026-12-03,Recruiter 06,1,216,0,,0,0.0,0,1
+VAC-0030,CLI-004,Confidential Client 6,Sales Executive,Retail,Kurunegala,North Western,Hybrid,Contract,Day,35000,50000,3,2026-03-01,59,Open,,Recruiter 01,0,,,289,3,100.0,0,0
+VAC-0031,CLI-001,Confidential Client 6,Production Supervisor,Manufacturing,Matara,Southern,On-site,Fixed-term,Monday-Friday,60000,75000,2,2026-07-08,54,Filled,2026-12-03,Recruiter 03,1,148,0,,3,150.0,1,0
+VAC-0032,CLI-006,Confidential Client 6,Collections Executive,BPO & Customer Service,Panadura,Western,Hybrid,Contract,Rotational,60000,120000,7,2025-09-03,26,Open,,Recruiter 06,0,,,468,1,14.3,0,0
+VAC-0033,CLI-005,Confidential Client 1,Flutter Developer,Information Technology,Kandy,Central,On-site,Contract,Rotational,100000,145000,2,2025-08-29,43,Filled,2026-03-16,Recruiter 05,1,199,0,,3,150.0,1,0
+VAC-0034,CLI-006,Confidential Client 4,Store Assistant,Retail,Jaffna,Northern,On-site,Permanent,Rotational,80000,115000,3,2025-06-22,36,Filled,2025-07-11,Recruiter 06,1,19,1,,0,0.0,0,1
+VAC-0035,CLI-004,Confidential Client 1,Front Office Executive,Hospitality,Anuradhapura,North Central,Hybrid,Contract,Night,85000,125000,8,2025-02-10,45,On Hold,,Recruiter 03,0,,,673,3,37.5,0,0
+VAC-0036,CLI-003,Confidential Client 5,Quality Assurance Officer,Manufacturing,Kalutara,Western,On-site,Permanent,Monday-Friday,65000,85000,6,2025-12-21,49,On Hold,,Recruiter 02,0,,,359,3,50.0,0,0
+VAC-0037,CLI-002,Confidential Client 4,Flutter Developer,Information Technology,Galle,Southern,Hybrid,Permanent,Night,65000,85000,3,2026-07-22,46,Open,,Recruiter 04,0,,,146,2,66.7,0,0
+VAC-0038,CLI-002,Confidential Client 5,QA Engineer,Information Technology,Galle,Southern,Hybrid,Contract,Day,150000,170000,5,2025-05-06,37,Open,,Recruiter 03,0,,,588,1,20.0,0,0
+VAC-0039,CLI-005,Confidential Client 4,Electrical Engineer,Engineering,Matara,Southern,On-site,Contract,Monday-Friday,90000,130000,5,2025-03-18,52,Cancelled,2026-04-22,Recruiter 05,1,,,,2,40.0,0,0
+VAC-0040,CLI-005,Confidential Client 2,Customer Care Team Leader,BPO & Customer Service,Moratuwa,Western,Hybrid,Permanent,Night,125000,155000,6,2025-07-29,49,Open,,Recruiter 04,0,,,504,3,50.0,0,0
+VAC-0041,CLI-005,Confidential Client 3,Rest House Manager,Hospitality,Moratuwa,Western,Hybrid,Permanent,Rotational,90000,100000,1,2026-10-01,55,Open,,Recruiter 02,0,,,75,2,200.0,1,0
+VAC-0042,CLI-004,Confidential Client 5,QA Engineer,Information Technology,Matara,Southern,Hybrid,Permanent,Weekend,125000,150000,6,2026-08-11,54,On Hold,,Recruiter 06,0,,,126,1,16.7,0,0
+VAC-0043,CLI-004,Confidential Client 1,Store Assistant,Retail,Moratuwa,Western,On-site,Fixed-term,Weekend,45000,75000,6,2025-05-14,25,Cancelled,2026-09-12,Recruiter 01,1,,,,1,16.7,0,0
+VAC-0044,CLI-006,Confidential Client 1,QA Engineer,Information Technology,Kalutara,Western,Hybrid,Permanent,Rotational,45000,105000,5,2026-05-12,50,Filled,2026-08-27,Recruiter 02,1,107,0,,5,100.0,0,0
+VAC-0045,CLI-001,Confidential Client 4,Logistics Coordinator,Logistics,Galle,Southern,On-site,Contract,Rotational,125000,155000,2,2026-02-24,28,Open,,Recruiter 01,0,,,294,2,100.0,0,0
+VAC-0046,CLI-005,Confidential Client 4,IT Support Assistant,Information Technology,Anuradhapura,North Central,On-site,Contract,Weekend,90000,115000,3,2025-06-15,56,Filled,2025-12-28,Recruiter 03,1,196,0,,4,133.3,1,0
+VAC-0047,CLI-002,Confidential Client 4,Warehouse Assistant,Logistics,Kandy,Central,On-site,Fixed-term,Weekend,55000,100000,1,2026-11-12,45,Open,,Recruiter 01,0,,,33,2,200.0,1,0
+VAC-0048,CLI-006,Confidential Client 3,Inventory Controller,Manufacturing,Jaffna,Northern,On-site,Contract,Day,65000,125000,7,2026-10-12,25,Open,,Recruiter 03,0,,,64,1,14.3,0,0
+VAC-0049,CLI-004,Confidential Client 5,Civil Engineer,Engineering,Kandy,Central,On-site,Contract,Monday-Friday,90000,140000,3,2025-11-27,53,Open,,Recruiter 03,0,,,383,5,166.7,1,0
+VAC-0050,CLI-002,Confidential Client 2,Logistics Coordinator,Logistics,Gampaha,Western,On-site,Permanent,Monday-Friday,105000,135000,5,2025-06-20,27,Open,,Recruiter 04,0,,,543,4,80.0,0,0
+VAC-0051,CLI-003,Confidential Client 2,Recovery Officer,Finance & Banking,Gampaha,Western,On-site,Contract,Monday-Friday,80000,120000,1,2025-01-27,38,On Hold,,Recruiter 01,0,,,687,1,100.0,0,0
+VAC-0052,CLI-003,Confidential Client 2,Customer Care Team Leader,BPO & Customer Service,Kurunegala,North Western,On-site,Permanent,Night,115000,130000,7,2025-01-18,35,Filled,2025-02-19,Recruiter 04,1,32,1,,6,85.7,0,0
+VAC-0053,CLI-003,Confidential Client 2,Restaurant Supervisor,Hospitality,Kurunegala,North Western,Hybrid,Permanent,Rotational,150000,195000,1,2026-04-17,51,Filled,2026-07-02,Recruiter 04,1,76,0,,1,100.0,0,0
+VAC-0054,CLI-005,Confidential Client 2,Warehouse Assistant,Logistics,Moratuwa,Western,Hybrid,Permanent,Monday-Friday,125000,185000,8,2025-05-14,22,Filled,2025-08-04,Recruiter 01,1,82,0,,2,25.0,0,0
+VAC-0055,CLI-006,Confidential Client 3,Accounts Assistant,Finance & Banking,Colombo,Western,Hybrid,Contract,Day,110000,145000,5,2025-05-08,40,Filled,2025-06-20,Recruiter 03,1,43,0,,3,60.0,0,0
+VAC-0056,CLI-002,Confidential Client 5,Call Centre Agent,BPO & Customer Service,Jaffna,Northern,On-site,Fixed-term,Rotational,70000,130000,5,2026-09-24,27,Open,,Recruiter 03,0,,,82,2,40.0,0,0
+VAC-0057,CLI-001,Confidential Client 4,Store Assistant,Retail,Gampaha,Western,On-site,Contract,Rotational,70000,130000,4,2026-11-04,40,Filled,2026-12-02,Recruiter 03,1,28,1,,0,0.0,0,1
+VAC-0058,CLI-006,Confidential Client 1,Branch Supervisor,Retail,Moratuwa,Western,Hybrid,Contract,Day,140000,175000,1,2026-10-14,43,Cancelled,2026-11-11,Recruiter 05,1,,,,0,0.0,0,0
+VAC-0059,CLI-006,Confidential Client 4,Finance Executive,Finance & Banking,Jaffna,Northern,On-site,Fixed-term,Weekend,45000,105000,6,2025-08-24,23,Open,,Recruiter 05,0,,,478,1,16.7,0,0
+VAC-0060,CLI-004,Confidential Client 5,Warehouse Assistant,Logistics,Matara,Southern,On-site,Contract,Monday-Friday,60000,95000,3,2026-11-12,41,Filled,2026-12-02,Recruiter 02,1,20,1,,3,100.0,0,0
+VAC-0061,CLI-006,Confidential Client 6,Quality Assurance Officer,Manufacturing,Gampaha,Western,Hybrid,Contract,Night,35000,55000,1,2025-10-18,46,Open,,Recruiter 02,0,,,423,1,100.0,0,0
+VAC-0062,CLI-004,Confidential Client 6,Customer Care Team Leader,BPO & Customer Service,Jaffna,Northern,Hybrid,Fixed-term,Rotational,55000,75000,3,2025-11-18,33,Open,,Recruiter 04,0,,,392,2,66.7,0,0
+VAC-0063,CLI-001,Confidential Client 3,Quality Assurance Officer,Manufacturing,Kandy,Central,Hybrid,Permanent,Monday-Friday,85000,115000,8,2026-11-09,50,Filled,2026-12-02,Recruiter 05,1,23,1,,1,12.5,0,0
+VAC-0064,CLI-001,Confidential Client 5,Restaurant Supervisor,Hospitality,Moratuwa,Western,Hybrid,Contract,Night,65000,75000,6,2025-02-19,48,Filled,2025-10-06,Recruiter 05,1,229,0,,0,0.0,0,1
+VAC-0065,CLI-002,Confidential Client 4,Electrical Engineer,Engineering,Jaffna,Northern,On-site,Fixed-term,Night,95000,105000,2,2025-04-17,37,Filled,2025-12-06,Recruiter 06,1,233,0,,3,150.0,1,0
+VAC-0066,CLI-001,Confidential Client 2,QA Engineer,Information Technology,Jaffna,Northern,On-site,Fixed-term,Day,80000,90000,7,2026-03-22,41,Filled,2026-06-05,Recruiter 03,1,75,0,,1,14.3,0,0
+VAC-0067,CLI-005,Confidential Client 2,Front Office Executive,Hospitality,Jaffna,Northern,On-site,Permanent,Monday-Friday,140000,195000,4,2026-04-02,39,Filled,2026-04-30,Recruiter 04,1,28,1,,2,50.0,0,0
+VAC-0068,CLI-001,Confidential Client 3,Civil Engineer,Engineering,Panadura,Western,On-site,Contract,Rotational,50000,100000,6,2025-06-12,29,Filled,2025-11-12,Recruiter 06,1,153,0,,1,16.7,0,0
+VAC-0069,CLI-004,Confidential Client 6,MEP Site Engineer,Engineering,Moratuwa,Western,On-site,Permanent,Monday-Friday,35000,65000,2,2025-11-19,47,Filled,2026-04-15,Recruiter 03,1,147,0,,1,50.0,0,0
+VAC-0070,CLI-005,Confidential Client 6,Data Analyst,Information Technology,Galle,Southern,Hybrid,Contract,Monday-Friday,55000,75000,8,2025-01-09,54,On Hold,,Recruiter 01,0,,,705,4,50.0,0,0

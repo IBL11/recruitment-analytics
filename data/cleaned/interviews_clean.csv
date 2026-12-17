@@ -1,0 +1,748 @@
+Interview_ID,Application_ID,Interview_Round,Scheduled_Date,Interview_Mode,Attendance_Status,Interview_Score,Client_Feedback,Is_Attended,Flag_Date_After_Last_Update,Flag_Date_Mismatch_Attended_Stage
+INT-00001,APP-000001,Technical,2026-11-21,Online,Attended,53.0,Suitable,1,0,1
+INT-00002,APP-000002,HR Screening,2026-10-19,Phone,Attended,60.0,Not Suitable,1,0,0
+INT-00003,APP-000003,Technical,2026-09-09,Phone,Attended,94.0,Suitable,1,0,1
+INT-00004,APP-000006,HR Screening,2025-06-08,Phone,Attended,45.0,Strong,1,0,1
+INT-00005,APP-000008,Technical,2026-03-18,Online,Attended,56.0,Average,1,0,0
+INT-00006,APP-000009,Client Final,2026-12-04,Phone,Attended,57.0,Suitable,1,0,1
+INT-00007,APP-000011,Managerial,2026-11-22,Phone,Attended,80.0,Not Suitable,1,0,1
+INT-00008,APP-000015,Client Final,2026-08-30,Online,Attended,88.0,Average,1,1,1
+INT-00009,APP-000016,Technical,2026-06-12,On-site,Attended,65.0,Suitable,1,0,1
+INT-00010,APP-000019,HR Screening,2025-12-30,On-site,Attended,93.0,Not Suitable,1,0,1
+INT-00011,APP-000020,Managerial,2026-09-08,Phone,Attended,93.0,Not Suitable,1,0,1
+INT-00012,APP-000022,Technical,2026-12-15,On-site,Rescheduled,,,0,0,0
+INT-00013,APP-000026,Managerial,2026-05-17,Online,Attended,47.0,Average,1,0,0
+INT-00014,APP-000028,Client Final,2026-07-30,Online,Attended,95.0,Suitable,1,0,1
+INT-00015,APP-000032,Client Final,2026-12-15,Online,Attended,81.0,Suitable,1,0,0
+INT-00016,APP-000034,HR Screening,2026-07-12,Phone,Attended,62.0,Suitable,1,0,1
+INT-00017,APP-000035,Client Final,2025-05-06,Phone,Attended,83.0,Not Suitable,1,0,1
+INT-00018,APP-000036,Client Final,2026-08-24,Online,Attended,64.0,Suitable,1,1,1
+INT-00019,APP-000037,Technical,2026-10-01,On-site,Rescheduled,,,0,0,0
+INT-00020,APP-000039,HR Screening,2026-05-12,On-site,Attended,73.0,Strong,1,0,1
+INT-00021,APP-000040,Managerial,2025-12-16,On-site,Attended,89.0,Not Suitable,1,0,1
+INT-00022,APP-000041,Client Final,2026-03-03,Phone,Attended,52.0,Strong,1,0,1
+INT-00023,APP-000042,HR Screening,2026-07-16,Phone,Attended,92.0,Strong,1,0,0
+INT-00024,APP-000044,Client Final,2025-09-21,On-site,Attended,70.0,Suitable,1,0,1
+INT-00025,APP-000046,Client Final,2026-11-15,On-site,Rescheduled,,,0,1,0
+INT-00026,APP-000047,HR Screening,2026-03-01,Phone,Cancelled,,,0,1,0
+INT-00027,APP-000050,Technical,2025-04-30,Phone,Attended,72.0,Average,1,1,1
+INT-00028,APP-000052,HR Screening,2026-08-02,Online,Attended,97.0,Not Suitable,1,0,1
+INT-00029,APP-000054,Technical,2026-12-15,Phone,Attended,48.0,Strong,1,0,0
+INT-00030,APP-000055,HR Screening,2026-12-05,Online,Attended,84.0,Strong,1,0,1
+INT-00031,APP-000056,HR Screening,2026-10-12,Online,Attended,85.0,Strong,1,0,1
+INT-00032,APP-000057,Client Final,2026-10-12,On-site,Attended,50.0,Average,1,0,0
+INT-00033,APP-000063,Client Final,2026-10-07,Phone,Attended,82.0,Average,1,0,1
+INT-00034,APP-000068,Client Final,2026-05-30,On-site,Attended,55.0,Strong,1,1,1
+INT-00035,APP-000069,Technical,2026-12-15,On-site,Attended,75.0,Suitable,1,0,0
+INT-00036,APP-000071,HR Screening,2026-09-03,Online,Attended,80.0,Suitable,1,0,0
+INT-00037,APP-000072,Managerial,2025-10-26,On-site,Attended,79.0,Strong,1,0,1
+INT-00038,APP-000073,Client Final,2026-06-01,On-site,Attended,78.0,Suitable,1,0,1
+INT-00039,APP-000074,Technical,2026-08-08,On-site,Attended,71.0,Average,1,0,1
+INT-00040,APP-000075,HR Screening,2026-12-15,On-site,Attended,90.0,Strong,1,0,0
+INT-00041,APP-000077,Technical,2025-11-15,Phone,Cancelled,,,0,0,0
+INT-00042,APP-000081,Client Final,2026-11-04,On-site,Attended,67.0,Average,1,0,1
+INT-00043,APP-000082,HR Screening,2025-12-25,On-site,Attended,55.0,Suitable,1,0,1
+INT-00044,APP-000084,HR Screening,2026-12-13,Phone,Cancelled,,,0,1,0
+INT-00045,APP-000085,Client Final,2026-06-17,Online,Attended,82.0,Not Suitable,1,0,1
+INT-00046,APP-000086,HR Screening,2026-11-30,On-site,Attended,64.0,Not Suitable,1,0,0
+INT-00047,APP-000090,Technical,2026-12-07,Phone,No Show,,,0,0,0
+INT-00048,APP-000092,Technical,2026-10-06,Phone,Attended,75.0,Strong,1,0,0
+INT-00049,APP-000093,HR Screening,2026-04-24,On-site,Attended,51.0,Not Suitable,1,0,1
+INT-00050,APP-000099,Client Final,2026-05-28,On-site,Attended,87.0,Not Suitable,1,0,1
+INT-00051,APP-000100,HR Screening,2026-05-21,Online,Attended,82.0,Average,1,0,1
+INT-00052,APP-000102,Technical,2026-06-03,Phone,No Show,,,0,0,0
+INT-00053,APP-000107,Technical,2025-11-27,Phone,Attended,71.0,Suitable,1,0,1
+INT-00054,APP-000108,Technical,2026-07-18,On-site,Attended,57.0,Suitable,1,0,1
+INT-00055,APP-000110,Technical,2026-04-18,Phone,Attended,87.0,Not Suitable,1,0,0
+INT-00056,APP-000113,Client Final,2026-12-06,Phone,Cancelled,,,0,0,0
+INT-00057,APP-000116,Managerial,2026-12-15,On-site,Attended,64.0,Strong,1,0,0
+INT-00058,APP-000118,Client Final,2026-11-26,On-site,Attended,73.0,Strong,1,0,1
+INT-00059,APP-000119,HR Screening,2026-05-08,Online,Attended,85.0,Suitable,1,0,1
+INT-00060,APP-000121,Client Final,2026-08-13,On-site,Cancelled,,,0,0,0
+INT-00061,APP-000123,HR Screening,2026-05-25,On-site,Attended,80.0,Suitable,1,1,1
+INT-00062,APP-000125,Client Final,2026-08-16,On-site,Attended,79.0,Average,1,0,0
+INT-00063,APP-000126,HR Screening,2026-11-20,Phone,Attended,97.0,Average,1,0,1
+INT-00064,APP-000127,Client Final,2026-07-03,On-site,Cancelled,,,0,0,0
+INT-00065,APP-000128,HR Screening,2026-07-23,Online,Attended,46.0,Suitable,1,0,1
+INT-00066,APP-000133,Managerial,2026-07-02,Phone,Attended,53.0,Suitable,1,0,0
+INT-00067,APP-000135,Technical,2026-12-02,On-site,Attended,96.0,Strong,1,0,0
+INT-00068,APP-000136,Client Final,2026-10-31,Online,Attended,66.0,Average,1,0,1
+INT-00069,APP-000139,HR Screening,2026-01-15,On-site,Attended,81.0,Suitable,1,1,1
+INT-00070,APP-000140,HR Screening,2026-07-20,On-site,Attended,93.0,Strong,1,1,1
+INT-00071,APP-000142,Client Final,2026-12-11,Phone,No Show,,,0,1,0
+INT-00072,APP-000143,Client Final,2026-11-13,On-site,Attended,48.0,Average,1,1,1
+INT-00073,APP-000144,HR Screening,2026-11-25,Phone,Attended,57.0,Average,1,0,0
+INT-00074,APP-000146,Client Final,2026-09-26,Online,Attended,78.0,Average,1,0,0
+INT-00075,APP-000148,Managerial,2026-09-15,On-site,Attended,79.0,Strong,1,0,0
+INT-00076,APP-000151,Managerial,2026-08-11,Phone,Attended,69.0,Not Suitable,1,0,0
+INT-00077,APP-000154,Client Final,2026-04-26,Online,No Show,,,0,1,0
+INT-00078,APP-000155,Technical,2026-01-23,Phone,Attended,58.0,Suitable,1,0,1
+INT-00079,APP-000161,Client Final,2026-06-14,On-site,Cancelled,,,0,1,0
+INT-00080,APP-000163,Technical,2026-03-21,On-site,Attended,64.0,Not Suitable,1,0,1
+INT-00081,APP-000165,Technical,2026-11-05,Online,No Show,,,0,0,0
+INT-00082,APP-000168,Technical,2026-09-26,Online,Attended,61.0,Not Suitable,1,0,1
+INT-00083,APP-000169,HR Screening,2026-10-11,Phone,Attended,55.0,Average,1,0,1
+INT-00084,APP-000170,HR Screening,2026-10-27,Online,Attended,87.0,Average,1,0,1
+INT-00085,APP-000172,Technical,2026-09-21,Online,Attended,75.0,Average,1,0,1
+INT-00086,APP-000177,Managerial,2026-10-01,Phone,Attended,89.0,Not Suitable,1,1,1
+INT-00087,APP-000178,Client Final,2026-04-17,Phone,Rescheduled,,,0,0,0
+INT-00088,APP-000189,Client Final,2026-09-27,Phone,Attended,81.0,Strong,1,0,1
+INT-00089,APP-000190,Technical,2026-12-11,On-site,Attended,89.0,Average,1,1,1
+INT-00090,APP-000191,Client Final,2025-08-13,On-site,Attended,54.0,Suitable,1,0,0
+INT-00091,APP-000193,Managerial,2026-12-15,Online,Attended,85.0,Strong,1,0,0
+INT-00092,APP-000194,Client Final,2026-07-16,Phone,Attended,94.0,Strong,1,1,1
+INT-00093,APP-000198,HR Screening,2026-12-14,On-site,Attended,71.0,Not Suitable,1,0,1
+INT-00094,APP-000200,HR Screening,2025-09-03,On-site,Attended,56.0,Suitable,1,0,1
+INT-00095,APP-000203,HR Screening,2026-12-15,On-site,Attended,91.0,Average,1,0,0
+INT-00096,APP-000206,HR Screening,2026-11-15,Phone,Attended,90.0,Not Suitable,1,0,1
+INT-00097,APP-000207,HR Screening,2026-10-04,Online,Attended,66.0,Strong,1,1,1
+INT-00098,APP-000208,Client Final,2026-11-11,Phone,Attended,52.0,Strong,1,0,1
+INT-00099,APP-000210,HR Screening,2026-11-18,Phone,Attended,49.0,Average,1,1,1
+INT-00100,APP-000211,Technical,2026-05-14,On-site,Attended,95.0,Not Suitable,1,0,1
+INT-00101,APP-000212,Managerial,2026-08-12,On-site,Attended,88.0,Average,1,0,1
+INT-00102,APP-000215,HR Screening,2026-12-08,Phone,Attended,56.0,Average,1,1,1
+INT-00103,APP-000216,HR Screening,2025-11-02,On-site,Attended,96.0,Suitable,1,0,0
+INT-00104,APP-000222,HR Screening,2026-10-31,Phone,Attended,80.0,Suitable,1,0,1
+INT-00105,APP-000224,Technical,2026-01-16,On-site,Attended,52.0,Not Suitable,1,0,1
+INT-00106,APP-000225,Managerial,2026-06-26,On-site,Attended,49.0,Strong,1,1,1
+INT-00107,APP-000226,Technical,2026-11-18,On-site,Attended,46.0,Average,1,0,1
+INT-00108,APP-000227,Technical,2026-01-05,Phone,Attended,87.0,Suitable,1,1,1
+INT-00109,APP-000228,Technical,2025-12-18,On-site,Attended,82.0,Not Suitable,1,1,1
+INT-00110,APP-000229,Client Final,2026-09-09,Phone,Attended,94.0,Strong,1,0,1
+INT-00111,APP-000231,Managerial,2026-12-15,On-site,Attended,97.0,Strong,1,0,0
+INT-00112,APP-000237,Managerial,2026-11-02,On-site,Attended,68.0,Suitable,1,0,1
+INT-00113,APP-000238,HR Screening,2025-12-08,On-site,Attended,84.0,Average,1,0,1
+INT-00114,APP-000239,Managerial,2026-12-15,Online,Attended,45.0,Average,1,0,0
+INT-00115,APP-000241,HR Screening,2026-05-27,Phone,Attended,83.0,Strong,1,0,0
+INT-00116,APP-000243,HR Screening,2026-06-27,Phone,Attended,88.0,Suitable,1,0,1
+INT-00117,APP-000244,Managerial,2025-11-06,Phone,Attended,97.0,Strong,1,0,1
+INT-00118,APP-000245,Managerial,2025-04-26,Online,Attended,64.0,Average,1,1,1
+INT-00119,APP-000246,HR Screening,2026-06-25,On-site,Attended,48.0,Average,1,1,1
+INT-00120,APP-000250,Client Final,2026-10-02,On-site,Attended,71.0,Suitable,1,0,0
+INT-00121,APP-000251,Technical,2026-05-03,Online,Attended,89.0,Not Suitable,1,0,1
+INT-00122,APP-000252,Managerial,2026-12-15,Phone,Attended,87.0,Strong,1,0,0
+INT-00123,APP-000254,Technical,2026-12-15,On-site,Attended,70.0,Strong,1,0,0
+INT-00124,APP-000260,HR Screening,2026-10-04,Phone,Attended,74.0,Not Suitable,1,0,1
+INT-00125,APP-000263,Managerial,2026-12-15,On-site,Attended,62.0,Strong,1,0,0
+INT-00126,APP-000267,Technical,2026-07-25,Phone,Cancelled,,,0,0,0
+INT-00127,APP-000268,Managerial,2026-11-22,Phone,Attended,51.0,Average,1,0,1
+INT-00128,APP-000269,Client Final,2025-12-31,Phone,Attended,93.0,Suitable,1,0,1
+INT-00129,APP-000270,Managerial,2026-06-29,On-site,Attended,85.0,Suitable,1,1,1
+INT-00130,APP-000272,Managerial,2026-11-25,Online,Attended,81.0,Not Suitable,1,0,0
+INT-00131,APP-000273,HR Screening,2026-08-31,On-site,Attended,59.0,Strong,1,0,0
+INT-00132,APP-000276,HR Screening,2025-10-20,Online,Attended,50.0,Strong,1,0,1
+INT-00133,APP-000278,HR Screening,2025-08-27,Online,Attended,53.0,Not Suitable,1,0,1
+INT-00134,APP-000282,Technical,2026-12-15,Online,Attended,85.0,Strong,1,0,0
+INT-00135,APP-000284,Client Final,2026-08-31,Online,Attended,51.0,Suitable,1,0,1
+INT-00136,APP-000285,Managerial,2026-09-21,On-site,Attended,70.0,Strong,1,0,1
+INT-00137,APP-000287,Technical,2026-10-18,Online,Attended,85.0,Average,1,1,1
+INT-00138,APP-000290,HR Screening,2026-02-19,Phone,Attended,71.0,Not Suitable,1,0,1
+INT-00139,APP-000291,Technical,2026-08-06,On-site,Attended,97.0,Suitable,1,0,1
+INT-00140,APP-000292,HR Screening,2026-02-17,Online,Attended,82.0,Not Suitable,1,0,0
+INT-00141,APP-000295,HR Screening,2026-06-29,Online,Rescheduled,,,0,0,0
+INT-00142,APP-000296,Technical,2025-11-14,On-site,Attended,65.0,Suitable,1,0,1
+INT-00143,APP-000298,HR Screening,2026-11-18,On-site,Rescheduled,,,0,1,0
+INT-00144,APP-000299,Managerial,2026-11-01,Online,Attended,50.0,Suitable,1,0,1
+INT-00145,APP-000300,HR Screening,2026-12-15,On-site,Attended,79.0,Average,1,0,0
+INT-00146,APP-000301,Client Final,2026-12-01,Online,Attended,50.0,Not Suitable,1,0,1
+INT-00147,APP-000308,Managerial,2026-10-24,On-site,Cancelled,,,0,0,0
+INT-00148,APP-000310,Client Final,2026-10-16,Phone,Attended,97.0,Strong,1,0,1
+INT-00149,APP-000312,Managerial,2026-09-30,On-site,Attended,84.0,Not Suitable,1,0,1
+INT-00150,APP-000313,HR Screening,2026-07-24,On-site,Attended,58.0,Not Suitable,1,0,0
+INT-00151,APP-000314,Technical,2025-11-02,On-site,Attended,74.0,Strong,1,1,1
+INT-00152,APP-000315,Managerial,2026-05-18,Online,Attended,84.0,Average,1,0,0
+INT-00153,APP-000316,Technical,2025-08-05,Online,Attended,73.0,Not Suitable,1,0,1
+INT-00154,APP-000317,HR Screening,2026-08-12,Online,Attended,82.0,Average,1,0,1
+INT-00155,APP-000320,Managerial,2026-10-28,Phone,Attended,67.0,Average,1,0,1
+INT-00156,APP-000321,Technical,2026-12-15,Online,Attended,70.0,Strong,1,0,0
+INT-00157,APP-000322,Managerial,2026-07-14,Online,Attended,51.0,Suitable,1,1,1
+INT-00158,APP-000323,HR Screening,2025-10-26,Phone,Attended,86.0,Strong,1,0,1
+INT-00159,APP-000325,HR Screening,2026-12-02,On-site,Attended,95.0,Strong,1,1,1
+INT-00160,APP-000326,Technical,2026-06-24,Phone,Attended,61.0,Suitable,1,0,1
+INT-00161,APP-000327,Managerial,2026-11-21,Phone,Cancelled,,,0,0,0
+INT-00162,APP-000328,Client Final,2026-09-22,On-site,Attended,66.0,Strong,1,1,1
+INT-00163,APP-000329,Technical,2026-11-08,Phone,Attended,79.0,Not Suitable,1,0,1
+INT-00164,APP-000331,Technical,2026-09-04,Online,Attended,68.0,Not Suitable,1,0,1
+INT-00165,APP-000333,Client Final,2025-12-05,Online,Attended,69.0,Not Suitable,1,1,1
+INT-00166,APP-000340,Managerial,2026-12-14,Online,Cancelled,,,0,0,0
+INT-00167,APP-000341,HR Screening,2025-12-24,Phone,Attended,70.0,Strong,1,0,0
+INT-00168,APP-000342,Technical,2026-09-10,Online,Attended,86.0,Average,1,0,0
+INT-00169,APP-000343,Technical,2026-07-02,Online,No Show,,,0,0,0
+INT-00170,APP-000347,HR Screening,2026-12-15,Online,Rescheduled,,,0,0,0
+INT-00171,APP-000350,Technical,2026-09-09,On-site,Attended,59.0,Suitable,1,0,1
+INT-00172,APP-000351,Managerial,2026-12-15,On-site,Attended,85.0,Not Suitable,1,0,0
+INT-00173,APP-000352,Technical,2026-01-20,On-site,Cancelled,,,0,0,0
+INT-00174,APP-000357,Managerial,2026-09-26,Phone,Attended,67.0,Suitable,1,0,0
+INT-00175,APP-000359,Client Final,2026-08-11,On-site,Attended,50.0,Strong,1,0,0
+INT-00176,APP-000360,HR Screening,2026-12-15,Phone,Attended,62.0,Strong,1,0,0
+INT-00177,APP-000361,Technical,2026-02-05,Phone,Cancelled,,,0,0,0
+INT-00178,APP-000362,Managerial,2026-10-09,Online,Attended,86.0,Average,1,0,1
+INT-00179,APP-000363,Technical,2026-04-11,Phone,Attended,63.0,Suitable,1,0,1
+INT-00180,APP-000366,Client Final,2025-07-31,On-site,Attended,58.0,Strong,1,0,1
+INT-00181,APP-000368,Technical,2026-11-04,On-site,Attended,93.0,Not Suitable,1,0,1
+INT-00182,APP-000375,HR Screening,2026-06-21,Phone,Attended,60.0,Not Suitable,1,0,1
+INT-00183,APP-000377,Managerial,2026-12-15,On-site,Attended,53.0,Strong,1,0,0
+INT-00184,APP-000378,Client Final,2025-08-04,Phone,Attended,58.0,Strong,1,1,1
+INT-00185,APP-000380,HR Screening,2026-01-24,Online,Attended,76.0,Not Suitable,1,0,1
+INT-00186,APP-000383,Technical,2026-03-29,Phone,Attended,54.0,Suitable,1,0,1
+INT-00187,APP-000388,HR Screening,2026-01-30,Online,Attended,50.0,Strong,1,0,1
+INT-00188,APP-000391,HR Screening,2026-06-16,Phone,Attended,47.0,Strong,1,0,1
+INT-00189,APP-000392,Client Final,2026-03-15,On-site,Attended,92.0,Suitable,1,0,1
+INT-00190,APP-000393,HR Screening,2026-07-07,Online,No Show,,,0,0,0
+INT-00191,APP-000394,Client Final,2026-12-15,On-site,Attended,62.0,Strong,1,0,0
+INT-00192,APP-000395,Technical,2025-07-04,Phone,Attended,98.0,Strong,1,0,1
+INT-00193,APP-000396,Client Final,2026-11-06,Online,Attended,50.0,Strong,1,0,1
+INT-00194,APP-000398,Client Final,2026-08-29,Online,Attended,89.0,Suitable,1,0,1
+INT-00195,APP-000399,Client Final,2026-08-12,On-site,Attended,69.0,Strong,1,1,1
+INT-00196,APP-000402,HR Screening,2026-09-28,On-site,Rescheduled,,,0,1,0
+INT-00197,APP-000405,Managerial,2026-03-11,Phone,Attended,53.0,Strong,1,0,1
+INT-00198,APP-000408,HR Screening,2026-03-21,Phone,No Show,,,0,1,0
+INT-00199,APP-000410,Client Final,2026-12-15,Phone,Attended,53.0,Average,1,0,0
+INT-00200,APP-000412,HR Screening,2026-12-15,Phone,Attended,95.0,Strong,1,0,0
+INT-00201,APP-000413,HR Screening,2026-12-15,Phone,Attended,77.0,Strong,1,0,0
+INT-00202,APP-000414,Technical,2026-04-20,On-site,Attended,90.0,Strong,1,1,1
+INT-00203,APP-000417,Technical,2026-04-22,On-site,Attended,82.0,Not Suitable,1,1,1
+INT-00204,APP-000418,HR Screening,2026-12-11,Phone,Attended,85.0,Suitable,1,0,0
+INT-00205,APP-000419,Technical,2026-01-31,On-site,Attended,82.0,Average,1,0,1
+INT-00206,APP-000420,Managerial,2026-12-14,Phone,Attended,63.0,Suitable,1,0,1
+INT-00207,APP-000423,Technical,2026-10-18,Phone,Attended,78.0,Strong,1,0,1
+INT-00208,APP-000424,Technical,2026-03-25,On-site,Attended,89.0,Not Suitable,1,0,1
+INT-00209,APP-000425,HR Screening,2026-06-30,Online,Attended,84.0,Not Suitable,1,0,0
+INT-00210,APP-000430,Technical,2026-04-01,On-site,Attended,88.0,Not Suitable,1,0,0
+INT-00211,APP-000432,HR Screening,2026-12-15,Online,Attended,66.0,Strong,1,0,0
+INT-00212,APP-000435,Technical,2025-09-28,Phone,Attended,58.0,Not Suitable,1,0,1
+INT-00213,APP-000442,HR Screening,2026-11-07,Online,Attended,58.0,Not Suitable,1,1,1
+INT-00214,APP-000443,Client Final,2025-09-21,Online,Attended,51.0,Suitable,1,0,1
+INT-00215,APP-000444,Technical,2026-11-18,Phone,Attended,95.0,Suitable,1,0,1
+INT-00216,APP-000446,Managerial,2026-11-25,Online,Cancelled,,,0,0,0
+INT-00217,APP-000448,Managerial,2026-06-21,Phone,Attended,54.0,Not Suitable,1,0,1
+INT-00218,APP-000449,Technical,2026-08-31,On-site,Attended,81.0,Average,1,0,1
+INT-00219,APP-000453,Managerial,2026-10-07,Online,Attended,55.0,Suitable,1,1,1
+INT-00220,APP-000454,Client Final,2026-10-14,Phone,Attended,82.0,Suitable,1,1,1
+INT-00221,APP-000455,Technical,2026-12-14,Phone,Attended,74.0,Strong,1,1,1
+INT-00222,APP-000457,Client Final,2025-08-29,On-site,Attended,79.0,Suitable,1,0,1
+INT-00223,APP-000461,Managerial,2026-07-25,Online,Attended,80.0,Suitable,1,0,0
+INT-00224,APP-000464,Technical,2026-04-18,On-site,Rescheduled,,,0,1,0
+INT-00225,APP-000465,HR Screening,2026-10-23,On-site,Attended,45.0,Not Suitable,1,0,1
+INT-00226,APP-000466,Client Final,2025-05-06,Online,Cancelled,,,0,0,0
+INT-00227,APP-000468,HR Screening,2026-07-09,On-site,Rescheduled,,,0,1,0
+INT-00228,APP-000470,Client Final,2026-12-13,Online,No Show,,,0,1,0
+INT-00229,APP-000472,Managerial,2026-09-23,On-site,Attended,90.0,Strong,1,0,1
+INT-00230,APP-000473,Managerial,2026-12-15,Online,Rescheduled,,,0,0,0
+INT-00231,APP-000474,Managerial,2026-06-23,Online,No Show,,,0,0,0
+INT-00232,APP-000476,Client Final,2026-12-15,Online,No Show,,,0,0,0
+INT-00233,APP-000477,Technical,2026-05-04,Online,No Show,,,0,0,0
+INT-00234,APP-000479,Managerial,2026-09-08,On-site,Attended,67.0,Suitable,1,0,1
+INT-00235,APP-000480,Client Final,2026-12-15,Online,Attended,65.0,Average,1,0,0
+INT-00236,APP-000486,Managerial,2026-12-07,Phone,Attended,80.0,Average,1,0,1
+INT-00237,APP-000487,Technical,2026-09-21,On-site,Attended,94.0,Average,1,0,0
+INT-00238,APP-000489,Client Final,2026-07-30,Phone,Cancelled,,,0,1,0
+INT-00239,APP-000490,HR Screening,2026-12-15,On-site,Attended,78.0,Suitable,1,0,0
+INT-00240,APP-000499,Client Final,2026-09-22,Online,Attended,46.0,Not Suitable,1,0,1
+INT-00241,APP-000500,Client Final,2026-12-07,Phone,Attended,52.0,Suitable,1,1,1
+INT-00242,APP-000501,HR Screening,2026-03-18,Phone,Attended,93.0,Average,1,0,1
+INT-00243,APP-000502,Technical,2025-12-13,Online,No Show,,,0,0,0
+INT-00244,APP-000505,Client Final,2025-06-30,Online,Attended,50.0,Strong,1,0,1
+INT-00245,APP-000506,Technical,2026-03-23,On-site,No Show,,,0,0,0
+INT-00246,APP-000507,HR Screening,2026-12-12,On-site,Attended,46.0,Suitable,1,1,1
+INT-00247,APP-000508,HR Screening,2026-06-26,Phone,Attended,84.0,Suitable,1,0,1
+INT-00248,APP-000511,Technical,2026-04-24,Phone,Attended,94.0,Strong,1,0,1
+INT-00249,APP-000512,Technical,2026-02-06,On-site,Attended,90.0,Suitable,1,0,1
+INT-00250,APP-000514,Technical,2025-12-26,Online,Cancelled,,,0,0,0
+INT-00251,APP-000515,Managerial,2026-12-09,On-site,Attended,89.0,Not Suitable,1,0,1
+INT-00252,APP-000517,Technical,2025-11-15,On-site,Cancelled,,,0,0,0
+INT-00253,APP-000518,Client Final,2026-03-20,On-site,Attended,70.0,Suitable,1,0,1
+INT-00254,APP-000519,Technical,2026-12-15,Online,Attended,53.0,Suitable,1,0,0
+INT-00255,APP-000522,HR Screening,2025-05-23,Online,Attended,84.0,Suitable,1,1,1
+INT-00256,APP-000524,Managerial,2026-11-29,Phone,Attended,45.0,Strong,1,0,1
+INT-00257,APP-000530,Client Final,2025-07-27,On-site,No Show,,,0,0,0
+INT-00258,APP-000531,Technical,2026-09-02,Online,No Show,,,0,0,0
+INT-00259,APP-000534,Managerial,2026-11-06,Online,Attended,71.0,Suitable,1,1,1
+INT-00260,APP-000535,Managerial,2026-11-05,Phone,No Show,,,0,0,0
+INT-00261,APP-000536,Managerial,2025-10-01,Phone,Attended,75.0,Average,1,0,1
+INT-00262,APP-000539,Technical,2026-07-07,Online,No Show,,,0,1,0
+INT-00263,APP-000540,Technical,2026-10-06,On-site,Attended,77.0,Average,1,0,1
+INT-00264,APP-000541,Technical,2026-10-29,On-site,Attended,81.0,Average,1,0,0
+INT-00265,APP-000550,HR Screening,2026-10-09,On-site,Attended,49.0,Not Suitable,1,0,1
+INT-00266,APP-000551,HR Screening,2026-12-01,Online,Attended,94.0,Average,1,0,1
+INT-00267,APP-000556,HR Screening,2025-11-26,On-site,Attended,98.0,Suitable,1,0,0
+INT-00268,APP-000562,HR Screening,2026-09-10,Phone,Attended,73.0,Strong,1,0,1
+INT-00269,APP-000567,Managerial,2026-09-22,On-site,Attended,49.0,Strong,1,0,1
+INT-00270,APP-000569,HR Screening,2026-11-05,Phone,Attended,59.0,Not Suitable,1,0,1
+INT-00271,APP-000570,Technical,2026-04-08,Online,Attended,98.0,Strong,1,0,0
+INT-00272,APP-000571,Technical,2026-10-25,Online,No Show,,,0,1,0
+INT-00273,APP-000572,Managerial,2025-10-22,Online,Attended,60.0,Suitable,1,0,1
+INT-00274,APP-000581,Client Final,2025-09-18,Online,Attended,65.0,Not Suitable,1,0,1
+INT-00275,APP-000587,Client Final,2025-06-24,Phone,Attended,63.0,Suitable,1,0,1
+INT-00276,APP-000588,HR Screening,2026-10-18,On-site,Attended,67.0,Suitable,1,1,1
+INT-00277,APP-000589,Client Final,2026-09-24,Phone,Attended,62.0,Suitable,1,0,1
+INT-00278,APP-000591,Client Final,2026-11-11,Online,Attended,67.0,Strong,1,0,1
+INT-00279,APP-000594,Managerial,2026-12-15,Phone,Attended,67.0,Not Suitable,1,0,0
+INT-00280,APP-000596,Technical,2026-10-04,On-site,Attended,96.0,Not Suitable,1,0,1
+INT-00281,APP-000599,Client Final,2026-07-04,On-site,Attended,70.0,Suitable,1,0,1
+INT-00282,APP-000600,Client Final,2026-11-24,On-site,Attended,45.0,Not Suitable,1,0,1
+INT-00283,APP-000602,Client Final,2026-11-06,On-site,Attended,84.0,Average,1,0,1
+INT-00284,APP-000603,HR Screening,2026-10-14,Online,Cancelled,,,0,0,0
+INT-00285,APP-000604,HR Screening,2026-07-30,Online,Attended,84.0,Suitable,1,0,1
+INT-00286,APP-000605,Client Final,2026-10-21,Online,Attended,49.0,Not Suitable,1,1,1
+INT-00287,APP-000606,HR Screening,2026-11-25,Phone,Attended,88.0,Suitable,1,0,1
+INT-00288,APP-000608,Client Final,2026-10-05,Phone,Attended,92.0,Average,1,0,1
+INT-00289,APP-000613,Technical,2026-08-08,Online,Attended,77.0,Not Suitable,1,1,1
+INT-00290,APP-000614,Client Final,2025-08-25,Online,Attended,97.0,Suitable,1,0,1
+INT-00291,APP-000616,Technical,2026-12-15,Online,Attended,91.0,Average,1,0,0
+INT-00292,APP-000617,HR Screening,2026-03-10,On-site,Attended,91.0,Suitable,1,0,0
+INT-00293,APP-000619,Technical,2026-12-03,Phone,Attended,54.0,Average,1,0,1
+INT-00294,APP-000621,Client Final,2026-05-29,Online,Attended,95.0,Strong,1,0,0
+INT-00295,APP-000629,HR Screening,2026-05-24,Phone,Attended,81.0,Average,1,0,0
+INT-00296,APP-000630,HR Screening,2026-07-22,Phone,Attended,49.0,Strong,1,1,1
+INT-00297,APP-000632,Client Final,2026-02-16,Online,Attended,49.0,Not Suitable,1,0,0
+INT-00298,APP-000634,Managerial,2026-11-05,On-site,No Show,,,0,0,0
+INT-00299,APP-000636,Client Final,2026-06-14,Phone,Attended,63.0,Not Suitable,1,1,1
+INT-00300,APP-000638,Technical,2026-05-18,Online,Attended,84.0,Strong,1,0,1
+INT-00301,APP-000641,Client Final,2026-08-06,Online,Attended,86.0,Not Suitable,1,0,1
+INT-00302,APP-000642,HR Screening,2025-12-08,Phone,Attended,74.0,Suitable,1,0,0
+INT-00303,APP-000644,Managerial,2026-04-06,Online,No Show,,,0,1,0
+INT-00304,APP-000645,Managerial,2026-07-18,On-site,Attended,84.0,Average,1,0,0
+INT-00305,APP-000647,Client Final,2025-12-13,Phone,Attended,62.0,Average,1,0,1
+INT-00306,APP-000650,Client Final,2026-07-24,Phone,Attended,98.0,Average,1,0,1
+INT-00307,APP-000652,Managerial,2026-04-24,On-site,Attended,53.0,Not Suitable,1,0,1
+INT-00308,APP-000660,Managerial,2026-01-02,Phone,Attended,55.0,Not Suitable,1,0,1
+INT-00309,APP-000662,HR Screening,2026-08-27,Phone,Attended,89.0,Suitable,1,1,1
+INT-00310,APP-000663,Managerial,2026-04-17,Phone,Attended,59.0,Average,1,0,0
+INT-00311,APP-000666,Technical,2026-12-15,On-site,Attended,71.0,Not Suitable,1,0,0
+INT-00312,APP-000668,Managerial,2026-11-17,Phone,Cancelled,,,0,0,0
+INT-00313,APP-000669,Client Final,2026-12-15,Phone,Attended,70.0,Average,1,0,0
+INT-00314,APP-000673,HR Screening,2026-01-11,Online,Attended,88.0,Average,1,0,1
+INT-00315,APP-000674,HR Screening,2026-06-15,Online,Attended,86.0,Suitable,1,0,1
+INT-00316,APP-000675,Managerial,2025-08-06,Phone,Attended,85.0,Not Suitable,1,1,1
+INT-00317,APP-000676,HR Screening,2026-11-06,Phone,Attended,77.0,Suitable,1,0,1
+INT-00318,APP-000681,Client Final,2026-01-29,Phone,Attended,48.0,Suitable,1,0,0
+INT-00319,APP-000682,HR Screening,2026-05-23,Phone,Attended,50.0,Average,1,0,0
+INT-00320,APP-000683,HR Screening,2026-10-02,Online,Attended,57.0,Average,1,0,1
+INT-00321,APP-000684,Technical,2026-09-22,On-site,Attended,74.0,Average,1,0,1
+INT-00322,APP-000685,HR Screening,2026-11-29,Online,Attended,54.0,Not Suitable,1,0,0
+INT-00323,APP-000686,Technical,2026-05-09,Online,Rescheduled,,,0,0,0
+INT-00324,APP-000687,Technical,2025-11-29,Phone,No Show,,,0,1,0
+INT-00325,APP-000688,Technical,2026-02-04,Phone,Attended,72.0,Suitable,1,0,1
+INT-00326,APP-000690,HR Screening,2026-12-15,Phone,Attended,60.0,Average,1,0,0
+INT-00327,APP-000691,Managerial,2026-11-18,On-site,Attended,84.0,Average,1,1,1
+INT-00328,APP-000693,Managerial,2026-09-30,On-site,Attended,64.0,Strong,1,0,1
+INT-00329,APP-000694,Managerial,2026-06-13,On-site,Attended,53.0,Suitable,1,0,1
+INT-00330,APP-000696,Client Final,2026-08-29,Phone,Attended,62.0,Average,1,0,1
+INT-00331,APP-000698,HR Screening,2026-06-22,Online,No Show,,,0,1,0
+INT-00332,APP-000700,Client Final,2026-08-01,Phone,Attended,95.0,Suitable,1,0,1
+INT-00333,APP-000702,HR Screening,2026-09-12,Phone,Rescheduled,,,0,1,0
+INT-00334,APP-000703,HR Screening,2025-12-30,Phone,No Show,,,0,1,0
+INT-00335,APP-000705,Client Final,2026-11-15,On-site,Attended,51.0,Strong,1,0,1
+INT-00336,APP-000707,Technical,2026-12-15,Online,No Show,,,0,0,0
+INT-00337,APP-000713,Technical,2026-12-15,Online,Attended,49.0,Strong,1,0,0
+INT-00338,APP-000717,Managerial,2026-07-01,Online,Attended,47.0,Strong,1,0,1
+INT-00339,APP-000719,Client Final,2026-02-23,Phone,Attended,92.0,Suitable,1,0,1
+INT-00340,APP-000720,Technical,2025-08-17,Phone,Attended,85.0,Not Suitable,1,1,1
+INT-00341,APP-000722,Managerial,2026-09-11,On-site,Attended,66.0,Strong,1,0,1
+INT-00342,APP-000723,HR Screening,2025-11-06,Online,Attended,90.0,Suitable,1,0,1
+INT-00343,APP-000724,HR Screening,2025-08-30,Online,Attended,79.0,Average,1,0,1
+INT-00344,APP-000725,Technical,2026-05-18,On-site,Attended,91.0,Strong,1,1,1
+INT-00345,APP-000729,Managerial,2026-07-12,Phone,Attended,92.0,Not Suitable,1,0,1
+INT-00346,APP-000732,HR Screening,2026-01-14,On-site,Attended,79.0,Not Suitable,1,0,1
+INT-00347,APP-000734,Technical,2026-09-11,On-site,Attended,69.0,Average,1,0,1
+INT-00348,APP-000736,Technical,2026-08-31,Online,Attended,66.0,Average,1,0,1
+INT-00349,APP-000737,Managerial,2026-09-17,Online,Cancelled,,,0,0,0
+INT-00350,APP-000740,Technical,2026-08-02,Online,Attended,72.0,Not Suitable,1,0,1
+INT-00351,APP-000741,Client Final,2025-11-06,Phone,Attended,47.0,Average,1,0,1
+INT-00352,APP-000742,Client Final,2026-11-10,Online,Attended,85.0,Strong,1,0,1
+INT-00353,APP-000745,Client Final,2026-05-12,Phone,Attended,51.0,Suitable,1,0,0
+INT-00354,APP-000749,Technical,2026-10-02,Online,Attended,65.0,Suitable,1,0,1
+INT-00355,APP-000753,Managerial,2026-03-10,Online,Attended,50.0,Strong,1,0,0
+INT-00356,APP-000761,Technical,2026-12-15,Online,Attended,77.0,Average,1,0,0
+INT-00357,APP-000762,Client Final,2026-12-15,Online,Attended,78.0,Not Suitable,1,0,0
+INT-00358,APP-000765,Technical,2026-08-24,Phone,Attended,98.0,Suitable,1,0,1
+INT-00359,APP-000766,Technical,2026-10-02,On-site,Attended,85.0,Not Suitable,1,0,1
+INT-00360,APP-000767,Managerial,2026-04-14,Online,Attended,58.0,Average,1,0,1
+INT-00361,APP-000768,Client Final,2026-10-31,Online,Cancelled,,,0,1,0
+INT-00362,APP-000771,Managerial,2025-12-29,On-site,Attended,53.0,Suitable,1,0,1
+INT-00363,APP-000772,Client Final,2026-11-27,Online,Cancelled,,,0,0,0
+INT-00364,APP-000773,HR Screening,2026-02-07,Online,Attended,53.0,Not Suitable,1,0,1
+INT-00365,APP-000774,Managerial,2026-12-02,On-site,Attended,71.0,Strong,1,1,1
+INT-00366,APP-000775,Technical,2025-07-14,On-site,Attended,68.0,Suitable,1,0,1
+INT-00367,APP-000776,HR Screening,2026-01-21,Online,Attended,62.0,Strong,1,0,1
+INT-00368,APP-000778,Managerial,2026-12-15,Online,Attended,87.0,Average,1,0,0
+INT-00369,APP-000780,Technical,2025-08-12,Online,Attended,91.0,Average,1,0,0
+INT-00370,APP-000782,Client Final,2026-05-30,On-site,Attended,59.0,Strong,1,0,1
+INT-00371,APP-000783,HR Screening,2026-10-13,Phone,Attended,63.0,Average,1,0,1
+INT-00372,APP-000786,HR Screening,2026-12-15,Online,Attended,68.0,Strong,1,0,0
+INT-00373,APP-000787,Client Final,2026-12-04,Online,No Show,,,0,0,0
+INT-00374,APP-000789,HR Screening,2026-11-25,Online,Attended,98.0,Average,1,0,0
+INT-00375,APP-000790,Managerial,2026-10-02,Online,Attended,60.0,Strong,1,1,1
+INT-00376,APP-000793,Client Final,2026-10-09,On-site,Attended,91.0,Strong,1,0,1
+INT-00377,APP-000794,HR Screening,2026-11-13,Phone,Attended,67.0,Not Suitable,1,1,1
+INT-00378,APP-000801,Technical,2026-03-19,Online,Attended,52.0,Strong,1,0,1
+INT-00379,APP-000803,Technical,2026-11-13,Phone,Rescheduled,,,0,1,0
+INT-00380,APP-000807,Managerial,2026-12-15,On-site,Attended,82.0,Strong,1,0,0
+INT-00381,APP-000809,Managerial,2026-02-11,On-site,Attended,87.0,Average,1,0,1
+INT-00382,APP-000814,Client Final,2026-05-28,Online,Rescheduled,,,0,1,0
+INT-00383,APP-000817,Client Final,2026-12-10,Online,Attended,67.0,Strong,1,0,1
+INT-00384,APP-000819,Managerial,2026-07-27,Online,Attended,87.0,Suitable,1,0,1
+INT-00385,APP-000821,HR Screening,2025-07-26,Phone,Attended,88.0,Average,1,0,0
+INT-00386,APP-000827,Technical,2026-01-01,Online,Attended,76.0,Suitable,1,0,0
+INT-00387,APP-000828,Managerial,2026-10-14,Online,Attended,45.0,Strong,1,0,1
+INT-00388,APP-000829,Managerial,2026-06-26,Online,Attended,73.0,Average,1,0,1
+INT-00389,APP-000830,Technical,2025-11-10,On-site,Attended,86.0,Average,1,0,1
+INT-00390,APP-000833,Technical,2025-10-05,Phone,Cancelled,,,0,1,0
+INT-00391,APP-000837,HR Screening,2026-08-07,Online,No Show,,,0,0,0
+INT-00392,APP-000839,Client Final,2026-11-19,Phone,Attended,82.0,Not Suitable,1,0,1
+INT-00393,APP-000840,Managerial,2025-07-18,On-site,Attended,74.0,Not Suitable,1,0,1
+INT-00394,APP-000841,Client Final,2026-09-01,Online,Attended,82.0,Strong,1,0,0
+INT-00395,APP-000843,Client Final,2025-12-15,On-site,Attended,93.0,Average,1,0,1
+INT-00396,APP-000844,Client Final,2026-01-07,On-site,No Show,,,0,0,0
+INT-00397,APP-000845,HR Screening,2026-10-17,On-site,Attended,84.0,Not Suitable,1,0,0
+INT-00398,APP-000847,Managerial,2026-09-24,Phone,Attended,79.0,Suitable,1,0,0
+INT-00399,APP-000855,Technical,2026-10-07,Phone,Attended,79.0,Not Suitable,1,0,1
+INT-00400,APP-000856,HR Screening,2026-10-26,On-site,Attended,60.0,Not Suitable,1,0,1
+INT-00401,APP-000862,Managerial,2026-10-26,Phone,Attended,47.0,Strong,1,0,1
+INT-00402,APP-000864,Managerial,2026-05-15,Phone,Attended,89.0,Suitable,1,0,1
+INT-00403,APP-000868,Technical,2026-07-17,On-site,Attended,65.0,Strong,1,0,1
+INT-00404,APP-000869,Managerial,2026-10-11,On-site,Attended,97.0,Strong,1,0,1
+INT-00405,APP-000870,Client Final,2026-05-21,Online,Attended,56.0,Suitable,1,0,1
+INT-00406,APP-000871,Technical,2026-09-22,On-site,Attended,82.0,Average,1,0,1
+INT-00407,APP-000872,HR Screening,2026-12-15,Online,Attended,50.0,Not Suitable,1,0,0
+INT-00408,APP-000874,Managerial,2026-12-15,On-site,Attended,79.0,Not Suitable,1,0,0
+INT-00409,APP-000876,Client Final,2026-05-29,Phone,Attended,62.0,Strong,1,0,1
+INT-00410,APP-000877,HR Screening,2026-11-24,Phone,Attended,86.0,Average,1,0,0
+INT-00411,APP-000879,HR Screening,2026-10-16,On-site,Attended,66.0,Strong,1,1,1
+INT-00412,APP-000881,Managerial,2026-12-15,Phone,Attended,85.0,Average,1,0,0
+INT-00413,APP-000882,HR Screening,2026-12-11,Phone,Attended,86.0,Suitable,1,0,1
+INT-00414,APP-000884,Technical,2026-03-31,On-site,No Show,,,0,0,0
+INT-00415,APP-000885,Managerial,2026-11-22,Phone,Attended,73.0,Suitable,1,0,0
+INT-00416,APP-000886,Technical,2026-10-27,Phone,No Show,,,0,1,0
+INT-00417,APP-000890,HR Screening,2026-12-15,Online,Attended,49.0,Average,1,0,0
+INT-00418,APP-000891,HR Screening,2026-09-05,On-site,Attended,46.0,Strong,1,0,1
+INT-00419,APP-000893,HR Screening,2026-10-18,On-site,Attended,84.0,Average,1,0,1
+INT-00420,APP-000894,Technical,2026-02-11,Online,No Show,,,0,1,0
+INT-00421,APP-000901,Client Final,2026-12-11,Phone,Attended,67.0,Not Suitable,1,0,0
+INT-00422,APP-000902,Client Final,2026-10-07,Online,Attended,54.0,Average,1,0,0
+INT-00423,APP-000903,Managerial,2026-12-11,Phone,Attended,86.0,Average,1,0,1
+INT-00424,APP-000905,HR Screening,2026-11-28,Phone,Attended,81.0,Average,1,0,1
+INT-00425,APP-000907,Technical,2026-11-27,Online,Attended,77.0,Average,1,1,1
+INT-00426,APP-000910,Managerial,2026-05-28,On-site,Attended,47.0,Average,1,0,0
+INT-00427,APP-000916,Client Final,2026-05-31,Online,Attended,57.0,Strong,1,0,1
+INT-00428,APP-000920,HR Screening,2026-06-06,Phone,Attended,81.0,Not Suitable,1,0,1
+INT-00429,APP-000921,HR Screening,2026-07-27,Phone,Attended,57.0,Strong,1,0,0
+INT-00430,APP-000924,Client Final,2025-08-02,Online,Rescheduled,,,0,0,0
+INT-00431,APP-000925,Client Final,2026-10-08,On-site,Attended,52.0,Suitable,1,0,0
+INT-00432,APP-000927,Technical,2026-07-08,Phone,Attended,57.0,Suitable,1,0,1
+INT-00433,APP-000932,HR Screening,2026-09-11,Online,Attended,82.0,Strong,1,0,0
+INT-00434,APP-000934,Client Final,2026-10-16,Phone,Attended,65.0,Suitable,1,1,1
+INT-00435,APP-000936,HR Screening,2026-04-13,On-site,Attended,50.0,Suitable,1,0,1
+INT-00436,APP-000938,Managerial,2026-08-13,Phone,Attended,59.0,Suitable,1,0,0
+INT-00437,APP-000940,Client Final,2026-04-21,Online,Attended,94.0,Not Suitable,1,0,1
+INT-00438,APP-000941,Managerial,2026-08-15,Phone,Attended,76.0,Strong,1,0,0
+INT-00439,APP-000942,Technical,2026-08-04,Phone,Attended,69.0,Strong,1,0,1
+INT-00440,APP-000945,Technical,2026-01-03,On-site,Attended,78.0,Average,1,0,1
+INT-00441,APP-000947,Managerial,2026-07-16,Online,Attended,52.0,Strong,1,0,0
+INT-00442,APP-000948,HR Screening,2026-12-15,On-site,Attended,81.0,Suitable,1,0,0
+INT-00443,APP-000950,Managerial,2026-12-15,Online,Attended,62.0,Strong,1,0,0
+INT-00444,APP-000951,Managerial,2026-11-07,Online,Attended,97.0,Average,1,1,1
+INT-00445,APP-000952,Managerial,2026-11-17,Phone,Attended,78.0,Average,1,0,1
+INT-00446,APP-000955,Technical,2026-02-11,On-site,Rescheduled,,,0,0,0
+INT-00447,APP-000957,Client Final,2026-10-20,Online,Attended,80.0,Average,1,0,0
+INT-00448,APP-000958,Managerial,2026-11-29,Phone,Cancelled,,,0,1,0
+INT-00449,APP-000961,Managerial,2025-09-18,Online,Rescheduled,,,0,0,0
+INT-00450,APP-000963,Client Final,2026-05-04,On-site,Attended,97.0,Strong,1,0,1
+INT-00451,APP-000965,Client Final,2026-02-18,Online,Attended,55.0,Strong,1,0,0
+INT-00452,APP-000967,Client Final,2026-12-15,On-site,Attended,53.0,Suitable,1,0,0
+INT-00453,APP-000968,Technical,2026-08-04,On-site,Attended,49.0,Not Suitable,1,0,1
+INT-00454,APP-000971,HR Screening,2026-04-15,Phone,No Show,,,0,1,0
+INT-00455,APP-000972,Client Final,2026-11-05,On-site,Attended,73.0,Average,1,0,1
+INT-00456,APP-000973,Client Final,2026-12-10,Online,Attended,49.0,Average,1,0,1
+INT-00457,APP-000975,Technical,2026-06-28,On-site,Attended,90.0,Suitable,1,0,0
+INT-00458,APP-000976,HR Screening,2026-06-13,On-site,Attended,90.0,Not Suitable,1,0,1
+INT-00459,APP-000977,Technical,2026-08-13,On-site,Attended,94.0,Average,1,0,1
+INT-00460,APP-000980,Managerial,2026-12-15,On-site,Attended,84.0,Strong,1,0,0
+INT-00461,APP-000981,Managerial,2026-10-03,Online,Attended,46.0,Strong,1,0,1
+INT-00462,APP-000982,Technical,2026-08-25,Online,Rescheduled,,,0,1,0
+INT-00463,APP-000986,Technical,2026-12-07,Phone,Attended,48.0,Strong,1,0,1
+INT-00464,APP-000987,Client Final,2026-12-14,Phone,Rescheduled,,,0,1,0
+INT-00465,APP-000988,HR Screening,2025-07-03,Online,No Show,,,0,0,0
+INT-00466,APP-000989,Client Final,2026-11-10,On-site,Rescheduled,,,0,0,0
+INT-00467,APP-000990,Managerial,2026-08-09,On-site,Attended,80.0,Average,1,0,0
+INT-00468,APP-000991,HR Screening,2026-08-09,Phone,Cancelled,,,0,0,0
+INT-00469,APP-000994,Managerial,2026-09-30,Online,Attended,72.0,Average,1,0,1
+INT-00470,APP-000996,Managerial,2026-05-18,Phone,Attended,85.0,Suitable,1,0,1
+INT-00471,APP-001000,HR Screening,2026-05-16,On-site,Rescheduled,,,0,0,0
+INT-00472,APP-001001,Technical,2026-03-22,On-site,Attended,72.0,Not Suitable,1,1,1
+INT-00473,APP-001003,HR Screening,2026-05-26,On-site,Attended,65.0,Suitable,1,1,1
+INT-00474,APP-001004,HR Screening,2026-03-18,On-site,Attended,56.0,Not Suitable,1,0,1
+INT-00475,APP-001007,Technical,2026-10-17,Online,Attended,73.0,Not Suitable,1,0,1
+INT-00476,APP-001008,HR Screening,2026-12-15,Phone,Attended,84.0,Not Suitable,1,0,0
+INT-00477,APP-001009,Client Final,2025-03-15,Online,Attended,72.0,Average,1,0,1
+INT-00478,APP-001011,HR Screening,2025-10-18,Phone,Attended,48.0,Suitable,1,1,1
+INT-00479,APP-001014,Managerial,2026-12-15,On-site,Attended,54.0,Strong,1,0,0
+INT-00480,APP-001015,Technical,2026-12-15,Online,Attended,83.0,Strong,1,0,0
+INT-00481,APP-001016,Technical,2026-12-15,Phone,Attended,85.0,Not Suitable,1,0,0
+INT-00482,APP-001017,Client Final,2026-09-09,Online,Attended,63.0,Suitable,1,0,1
+INT-00483,APP-001018,HR Screening,2026-04-22,On-site,Rescheduled,,,0,1,0
+INT-00484,APP-001020,Technical,2026-07-01,Phone,Attended,67.0,Average,1,1,1
+INT-00485,APP-001023,HR Screening,2026-11-15,Phone,Attended,96.0,Suitable,1,0,1
+INT-00486,APP-001025,Technical,2026-01-11,Online,Attended,55.0,Suitable,1,1,1
+INT-00487,APP-001026,Managerial,2026-05-20,Phone,Attended,60.0,Suitable,1,0,0
+INT-00488,APP-001028,Client Final,2025-06-14,Phone,Attended,83.0,Average,1,0,0
+INT-00489,APP-001030,HR Screening,2026-08-07,On-site,Attended,60.0,Strong,1,0,1
+INT-00490,APP-001031,Client Final,2026-03-03,On-site,Attended,79.0,Strong,1,0,1
+INT-00491,APP-001032,Managerial,2026-01-07,Phone,Attended,91.0,Not Suitable,1,0,0
+INT-00492,APP-001034,HR Screening,2025-08-12,Phone,No Show,,,0,1,0
+INT-00493,APP-001035,HR Screening,2026-08-05,Online,Attended,76.0,Strong,1,0,0
+INT-00494,APP-001036,HR Screening,2026-03-09,On-site,Attended,54.0,Not Suitable,1,1,1
+INT-00495,APP-001041,HR Screening,2026-09-24,Phone,Attended,70.0,Suitable,1,0,0
+INT-00496,APP-001042,Client Final,2026-12-15,Online,Attended,49.0,Not Suitable,1,0,0
+INT-00497,APP-001046,Technical,2026-10-01,Online,Attended,64.0,Strong,1,0,0
+INT-00498,APP-001047,Technical,2026-12-15,Online,Attended,59.0,Suitable,1,0,0
+INT-00499,APP-001049,Managerial,2026-08-19,Online,Attended,49.0,Average,1,0,1
+INT-00500,APP-001051,Managerial,2026-03-29,On-site,Attended,53.0,Suitable,1,0,0
+INT-00501,APP-001052,Managerial,2026-09-13,Online,Attended,82.0,Average,1,0,1
+INT-00502,APP-001053,Managerial,2026-09-03,Phone,Attended,71.0,Not Suitable,1,0,1
+INT-00503,APP-001054,Technical,2026-05-23,Online,Attended,45.0,Not Suitable,1,0,0
+INT-00504,APP-001056,HR Screening,2025-08-15,On-site,Attended,60.0,Suitable,1,0,1
+INT-00505,APP-001058,Technical,2026-10-12,Phone,Attended,61.0,Strong,1,0,0
+INT-00506,APP-001059,Client Final,2025-11-06,On-site,Attended,87.0,Average,1,0,1
+INT-00507,APP-001060,Managerial,2026-09-06,Phone,Attended,46.0,Suitable,1,0,0
+INT-00508,APP-001067,Technical,2026-03-09,Phone,Attended,79.0,Suitable,1,0,1
+INT-00509,APP-001069,Technical,2026-11-19,Phone,Attended,76.0,Strong,1,0,1
+INT-00510,APP-001071,HR Screening,2026-07-06,On-site,Attended,72.0,Average,1,0,1
+INT-00511,APP-001072,HR Screening,2026-11-26,On-site,Rescheduled,,,0,1,0
+INT-00512,APP-001073,Client Final,2026-11-06,Online,Attended,86.0,Not Suitable,1,0,1
+INT-00513,APP-001074,Managerial,2026-11-29,On-site,Attended,70.0,Strong,1,1,1
+INT-00514,APP-001079,HR Screening,2026-12-15,Phone,Attended,58.0,Strong,1,0,0
+INT-00515,APP-001080,Client Final,2026-08-15,Online,Cancelled,,,0,0,0
+INT-00516,APP-001081,HR Screening,2026-07-10,Online,Attended,81.0,Strong,1,0,1
+INT-00517,APP-001082,Technical,2026-05-28,Phone,Attended,64.0,Average,1,1,1
+INT-00518,APP-001086,HR Screening,2026-09-20,On-site,Attended,52.0,Not Suitable,1,0,1
+INT-00519,APP-001087,Managerial,2026-06-20,On-site,Attended,48.0,Suitable,1,0,1
+INT-00520,APP-001088,Client Final,2026-03-09,On-site,Attended,95.0,Not Suitable,1,0,0
+INT-00521,APP-001089,Technical,2026-01-24,Online,Attended,56.0,Strong,1,0,1
+INT-00522,APP-001090,Client Final,2026-08-03,On-site,Attended,78.0,Not Suitable,1,0,1
+INT-00523,APP-001095,Client Final,2025-10-13,Online,No Show,,,0,0,0
+INT-00524,APP-001096,Managerial,2026-09-26,On-site,Attended,48.0,Strong,1,1,1
+INT-00525,APP-001099,Technical,2025-12-20,Phone,Attended,84.0,Average,1,0,1
+INT-00526,APP-001104,HR Screening,2026-12-07,Phone,Attended,70.0,Not Suitable,1,0,1
+INT-00527,APP-001105,Technical,2026-11-25,Online,Attended,81.0,Strong,1,0,0
+INT-00528,APP-001109,Managerial,2026-12-15,Online,Attended,54.0,Average,1,0,0
+INT-00529,APP-001111,HR Screening,2026-10-22,On-site,Attended,87.0,Suitable,1,0,1
+INT-00530,APP-001112,Technical,2026-11-29,On-site,No Show,,,0,0,0
+INT-00531,APP-001116,Technical,2025-12-19,Online,Attended,94.0,Strong,1,0,1
+INT-00532,APP-001120,HR Screening,2026-12-15,Phone,Attended,82.0,Not Suitable,1,0,0
+INT-00533,APP-001122,Managerial,2026-10-06,On-site,Attended,73.0,Average,1,1,1
+INT-00534,APP-001123,Client Final,2025-11-18,On-site,Attended,98.0,Strong,1,0,0
+INT-00535,APP-001125,Client Final,2026-09-09,Phone,Attended,94.0,Not Suitable,1,0,1
+INT-00536,APP-001127,Managerial,2026-11-26,Online,Attended,61.0,Average,1,0,1
+INT-00537,APP-001129,Client Final,2026-10-23,On-site,Attended,76.0,Not Suitable,1,0,1
+INT-00538,APP-001131,HR Screening,2026-12-15,Phone,Attended,47.0,Suitable,1,0,0
+INT-00539,APP-001135,Managerial,2026-03-30,Online,Attended,75.0,Suitable,1,0,0
+INT-00540,APP-001137,Technical,2026-12-05,Phone,No Show,,,0,0,0
+INT-00541,APP-001138,Managerial,2026-10-19,Online,Attended,89.0,Average,1,0,1
+INT-00542,APP-001144,Managerial,2026-07-01,Online,Attended,59.0,Suitable,1,0,1
+INT-00543,APP-001145,HR Screening,2026-09-24,On-site,Attended,76.0,Not Suitable,1,0,1
+INT-00544,APP-001147,HR Screening,2026-02-10,On-site,Attended,77.0,Strong,1,0,1
+INT-00545,APP-001156,HR Screening,2026-09-23,On-site,Rescheduled,,,0,0,0
+INT-00546,APP-001157,Managerial,2026-06-09,On-site,Attended,49.0,Suitable,1,0,1
+INT-00547,APP-001158,HR Screening,2026-03-14,Phone,Cancelled,,,0,0,0
+INT-00548,APP-001159,Client Final,2025-12-18,Online,Attended,65.0,Suitable,1,0,1
+INT-00549,APP-001163,Client Final,2026-12-12,On-site,Attended,62.0,Suitable,1,1,1
+INT-00550,APP-001164,Client Final,2026-12-09,Online,Attended,71.0,Not Suitable,1,0,0
+INT-00551,APP-001165,Client Final,2026-11-28,Phone,Attended,51.0,Not Suitable,1,0,1
+INT-00552,APP-001166,Technical,2026-02-01,On-site,Attended,57.0,Average,1,0,1
+INT-00553,APP-001167,HR Screening,2025-08-10,Phone,Cancelled,,,0,0,0
+INT-00554,APP-001168,Technical,2025-05-21,On-site,Attended,97.0,Strong,1,0,1
+INT-00555,APP-001169,Client Final,2026-10-24,Phone,Attended,57.0,Not Suitable,1,0,1
+INT-00556,APP-001170,Technical,2025-11-17,On-site,Attended,84.0,Not Suitable,1,0,1
+INT-00557,APP-001171,Technical,2026-09-02,Phone,Rescheduled,,,0,0,0
+INT-00558,APP-001175,Managerial,2026-04-12,Phone,Attended,51.0,Strong,1,0,0
+INT-00559,APP-001176,HR Screening,2026-11-20,Phone,No Show,,,0,0,0
+INT-00560,APP-001177,Technical,2026-10-01,On-site,Attended,53.0,Strong,1,0,1
+INT-00561,APP-001179,HR Screening,2026-10-17,Phone,Attended,79.0,Average,1,0,1
+INT-00562,APP-001182,Technical,2026-11-10,Phone,Attended,64.0,Average,1,1,1
+INT-00563,APP-001183,HR Screening,2026-05-01,Phone,Cancelled,,,0,0,0
+INT-00564,APP-001185,Technical,2026-09-03,On-site,Attended,90.0,Average,1,0,1
+INT-00565,APP-001186,HR Screening,2026-02-04,Online,Cancelled,,,0,1,0
+INT-00566,APP-001187,Client Final,2026-01-13,Phone,Attended,45.0,Average,1,0,1
+INT-00567,APP-001192,Technical,2026-03-25,Online,Attended,89.0,Not Suitable,1,0,1
+INT-00568,APP-001193,Technical,2026-05-20,Phone,Attended,49.0,Average,1,0,1
+INT-00569,APP-001194,Managerial,2026-10-28,On-site,Attended,85.0,Strong,1,0,0
+INT-00570,APP-001196,HR Screening,2026-09-06,Online,Attended,50.0,Strong,1,0,1
+INT-00571,APP-001197,Technical,2026-03-19,On-site,Attended,77.0,Average,1,0,1
+INT-00572,APP-001198,Client Final,2026-03-17,Online,Attended,56.0,Not Suitable,1,0,1
+INT-00573,APP-001199,Managerial,2026-07-28,Online,Attended,75.0,Strong,1,0,1
+INT-00574,APP-001200,Technical,2025-08-09,On-site,Attended,57.0,Suitable,1,1,1
+INT-00575,APP-001202,Client Final,2026-07-28,Phone,Attended,78.0,Average,1,0,1
+INT-00576,APP-001203,Managerial,2026-11-26,Online,Attended,74.0,Strong,1,1,1
+INT-00577,APP-001204,HR Screening,2026-11-16,Phone,Rescheduled,,,0,0,0
+INT-00578,APP-001209,HR Screening,2026-07-17,Phone,Attended,77.0,Average,1,1,1
+INT-00579,APP-001211,HR Screening,2026-11-08,Phone,Cancelled,,,0,0,0
+INT-00580,APP-001213,HR Screening,2026-10-25,Phone,Cancelled,,,0,0,0
+INT-00581,APP-001217,Client Final,2026-10-20,Phone,Attended,61.0,Strong,1,1,1
+INT-00582,APP-001220,Client Final,2026-07-21,Online,Attended,53.0,Strong,1,0,1
+INT-00583,APP-001223,Managerial,2026-10-17,Online,Rescheduled,,,0,0,0
+INT-00584,APP-001224,Technical,2026-03-22,On-site,Attended,95.0,Average,1,0,0
+INT-00585,APP-001229,Technical,2026-08-19,Online,Attended,45.0,Average,1,0,0
+INT-00586,APP-001230,HR Screening,2026-02-05,On-site,Attended,68.0,Strong,1,0,0
+INT-00587,APP-001232,Managerial,2026-09-15,On-site,Attended,84.0,Average,1,0,1
+INT-00588,APP-001237,Technical,2025-07-02,On-site,Attended,49.0,Average,1,0,1
+INT-00589,APP-001238,HR Screening,2026-03-14,Online,Attended,50.0,Not Suitable,1,0,1
+INT-00590,APP-001243,HR Screening,2026-11-10,Online,Cancelled,,,0,1,0
+INT-00591,APP-001245,Technical,2026-02-24,On-site,Attended,54.0,Suitable,1,0,1
+INT-00592,APP-001246,Managerial,2025-10-04,On-site,Attended,97.0,Not Suitable,1,0,1
+INT-00593,APP-001249,Technical,2025-04-13,On-site,Attended,54.0,Not Suitable,1,0,0
+INT-00594,APP-001251,Technical,2026-05-31,Online,Attended,78.0,Average,1,0,0
+INT-00595,APP-001253,Client Final,2026-07-27,On-site,Attended,80.0,Suitable,1,0,1
+INT-00596,APP-001254,Managerial,2026-12-02,Online,Attended,87.0,Average,1,0,0
+INT-00597,APP-001259,Technical,2026-04-25,Online,Attended,82.0,Suitable,1,0,1
+INT-00598,APP-001264,Client Final,2026-12-15,Phone,Rescheduled,,,0,0,0
+INT-00599,APP-001266,Client Final,2026-04-06,On-site,Attended,48.0,Suitable,1,1,1
+INT-00600,APP-001270,Technical,2026-12-12,Phone,Attended,60.0,Average,1,0,1
+INT-00601,APP-001274,HR Screening,2026-07-19,Online,Attended,89.0,Not Suitable,1,0,1
+INT-00602,APP-001282,Technical,2026-11-27,Online,Attended,58.0,Strong,1,0,1
+INT-00603,APP-001283,Managerial,2026-11-22,Phone,Attended,96.0,Not Suitable,1,0,1
+INT-00604,APP-001287,HR Screening,2026-12-15,On-site,Attended,51.0,Strong,1,0,0
+INT-00605,APP-001288,HR Screening,2025-12-12,Online,Attended,54.0,Strong,1,0,0
+INT-00606,APP-001290,Client Final,2026-12-15,On-site,Attended,74.0,Suitable,1,0,0
+INT-00607,APP-001291,Client Final,2026-10-11,Phone,Attended,54.0,Strong,1,0,1
+INT-00608,APP-001292,HR Screening,2025-12-21,On-site,Attended,53.0,Suitable,1,0,0
+INT-00609,APP-001293,Client Final,2026-01-14,Online,Attended,92.0,Average,1,0,1
+INT-00610,APP-001295,Managerial,2026-06-27,Online,Attended,56.0,Not Suitable,1,0,1
+INT-00611,APP-001297,Managerial,2025-04-18,Phone,Attended,98.0,Suitable,1,0,1
+INT-00612,APP-001300,Technical,2026-05-26,On-site,Attended,48.0,Strong,1,0,1
+INT-00613,APP-001303,HR Screening,2026-04-16,Online,Attended,67.0,Suitable,1,0,1
+INT-00614,APP-001304,Managerial,2026-11-14,On-site,Attended,66.0,Average,1,0,0
+INT-00615,APP-001305,Client Final,2026-04-26,Online,Attended,87.0,Not Suitable,1,1,1
+INT-00616,APP-001306,Managerial,2026-06-18,Online,Attended,91.0,Average,1,0,1
+INT-00617,APP-001307,Technical,2026-12-08,Online,No Show,,,0,1,0
+INT-00618,APP-001308,Client Final,2026-07-18,Phone,Rescheduled,,,0,0,0
+INT-00619,APP-001309,HR Screening,2026-12-15,Online,Attended,98.0,Not Suitable,1,0,0
+INT-00620,APP-001310,Client Final,2026-11-04,Online,Attended,62.0,Average,1,0,0
+INT-00621,APP-001315,HR Screening,2026-07-18,Online,Attended,70.0,Not Suitable,1,0,1
+INT-00622,APP-001316,Client Final,2026-02-09,Phone,Attended,76.0,Suitable,1,0,1
+INT-00623,APP-001317,Technical,2026-11-15,Phone,No Show,,,0,0,0
+INT-00624,APP-001319,Managerial,2025-06-09,On-site,Cancelled,,,0,1,0
+INT-00625,APP-001321,HR Screening,2026-08-16,Online,Attended,87.0,Suitable,1,0,1
+INT-00626,APP-001322,Managerial,2025-12-19,Phone,Attended,74.0,Average,1,0,1
+INT-00627,APP-001324,Client Final,2026-01-08,On-site,Attended,45.0,Average,1,0,0
+INT-00628,APP-001334,Client Final,2026-10-25,Phone,Attended,67.0,Average,1,0,0
+INT-00629,APP-001335,Client Final,2026-12-13,Phone,Attended,55.0,Suitable,1,0,1
+INT-00630,APP-001338,HR Screening,2025-12-15,On-site,Attended,64.0,Not Suitable,1,0,0
+INT-00631,APP-001342,Technical,2026-08-21,Phone,Rescheduled,,,0,0,0
+INT-00632,APP-001343,HR Screening,2025-09-03,Phone,Cancelled,,,0,1,0
+INT-00633,APP-001344,Managerial,2026-10-10,Online,Attended,94.0,Strong,1,0,1
+INT-00634,APP-001348,HR Screening,2026-06-19,On-site,Attended,91.0,Not Suitable,1,1,1
+INT-00635,APP-001350,HR Screening,2026-06-12,On-site,Attended,98.0,Suitable,1,0,1
+INT-00636,APP-001351,Managerial,2026-06-12,Online,Attended,70.0,Strong,1,0,1
+INT-00637,APP-001355,Client Final,2026-11-01,On-site,Attended,64.0,Strong,1,0,1
+INT-00638,APP-001357,HR Screening,2025-04-27,Phone,Attended,46.0,Average,1,0,1
+INT-00639,APP-001358,HR Screening,2026-08-19,Online,Cancelled,,,0,1,0
+INT-00640,APP-001359,Client Final,2026-03-02,On-site,Attended,91.0,Suitable,1,0,0
+INT-00641,APP-001360,HR Screening,2026-06-20,Phone,Attended,73.0,Average,1,0,0
+INT-00642,APP-001362,HR Screening,2026-10-08,On-site,Attended,92.0,Strong,1,0,0
+INT-00643,APP-001372,HR Screening,2026-09-07,On-site,Attended,87.0,Not Suitable,1,0,1
+INT-00644,APP-001373,Client Final,2026-12-15,Online,Attended,67.0,Suitable,1,0,0
+INT-00645,APP-001375,Client Final,2026-12-15,On-site,Attended,45.0,Suitable,1,0,0
+INT-00646,APP-001376,Technical,2026-10-03,On-site,Attended,81.0,Suitable,1,1,1
+INT-00647,APP-001377,Client Final,2025-11-03,On-site,Attended,48.0,Suitable,1,0,1
+INT-00648,APP-001378,HR Screening,2026-11-24,Online,Attended,97.0,Suitable,1,0,1
+INT-00649,APP-001383,Managerial,2026-10-20,On-site,Attended,98.0,Not Suitable,1,0,1
+INT-00650,APP-001384,Managerial,2025-10-14,Online,Attended,47.0,Not Suitable,1,0,0
+INT-00651,APP-001391,Client Final,2026-09-24,Online,Attended,92.0,Strong,1,0,1
+INT-00652,APP-001393,Technical,2026-10-05,On-site,Attended,82.0,Average,1,1,1
+INT-00653,APP-001394,Managerial,2026-10-30,On-site,Attended,58.0,Not Suitable,1,0,0
+INT-00654,APP-001395,HR Screening,2026-12-15,Online,Attended,45.0,Strong,1,0,0
+INT-00655,APP-001399,Managerial,2026-07-31,Phone,Attended,56.0,Not Suitable,1,0,1
+INT-00656,APP-001400,Technical,2026-07-27,Phone,Attended,59.0,Strong,1,0,1
+INT-00657,APP-001401,Managerial,2025-12-11,Phone,Rescheduled,,,0,0,0
+INT-00658,APP-001402,Technical,2026-10-18,Phone,Attended,55.0,Average,1,0,1
+INT-00659,APP-001406,Technical,2026-06-06,On-site,Attended,96.0,Not Suitable,1,0,1
+INT-00660,APP-001407,HR Screening,2026-05-17,On-site,Attended,69.0,Average,1,1,1
+INT-00661,APP-001412,Client Final,2026-05-01,Online,Attended,77.0,Not Suitable,1,0,1
+INT-00662,APP-001413,Client Final,2026-09-20,Online,Attended,79.0,Suitable,1,1,1
+INT-00663,APP-001414,HR Screening,2026-09-05,Phone,Attended,51.0,Suitable,1,0,1
+INT-00664,APP-001415,Client Final,2026-07-21,On-site,Attended,79.0,Suitable,1,0,1
+INT-00665,APP-001419,Client Final,2026-11-24,Online,Attended,83.0,Not Suitable,1,0,1
+INT-00666,APP-001422,Technical,2026-10-18,Phone,Attended,68.0,Strong,1,0,0
+INT-00667,APP-001424,Managerial,2026-06-29,Phone,Rescheduled,,,0,0,0
+INT-00668,APP-001428,Client Final,2026-09-29,Online,Attended,88.0,Strong,1,0,1
+INT-00669,APP-001429,Managerial,2026-10-21,Online,No Show,,,0,1,0
+INT-00670,APP-001432,Client Final,2026-10-21,Phone,Attended,98.0,Average,1,0,0
+INT-00671,APP-001433,Client Final,2026-11-27,On-site,No Show,,,0,0,0
+INT-00672,APP-001438,Managerial,2025-10-24,On-site,Attended,78.0,Strong,1,0,1
+INT-00673,APP-001439,Managerial,2026-11-10,Online,Attended,88.0,Strong,1,0,1
+INT-00674,APP-001440,HR Screening,2026-01-29,Online,Attended,61.0,Average,1,0,0
+INT-00675,APP-001441,Client Final,2026-07-30,Phone,Attended,45.0,Not Suitable,1,0,1
+INT-00676,APP-001444,Technical,2026-07-05,Phone,Attended,55.0,Suitable,1,0,1
+INT-00677,APP-001446,HR Screening,2026-10-14,Online,Attended,87.0,Suitable,1,0,1
+INT-00678,APP-001448,HR Screening,2026-02-10,Online,Rescheduled,,,0,1,0
+INT-00679,APP-001456,Managerial,2025-05-26,On-site,Attended,60.0,Suitable,1,0,1
+INT-00680,APP-001457,Managerial,2026-09-15,On-site,Attended,77.0,Strong,1,0,1
+INT-00681,APP-001458,Managerial,2026-01-22,Phone,Attended,67.0,Not Suitable,1,1,1
+INT-00682,APP-001461,Managerial,2026-10-19,On-site,Attended,61.0,Suitable,1,0,1
+INT-00683,APP-001463,HR Screening,2026-02-08,On-site,Attended,68.0,Suitable,1,0,0
+INT-00684,APP-001464,HR Screening,2026-12-15,On-site,Attended,55.0,Strong,1,0,0
+INT-00685,APP-001468,Managerial,2026-04-19,Online,No Show,,,0,0,0
+INT-00686,APP-001470,Technical,2026-11-07,Phone,Attended,65.0,Suitable,1,0,0
+INT-00687,APP-001472,Managerial,2026-12-15,Online,Attended,73.0,Strong,1,0,0
+INT-00688,APP-001475,Managerial,2026-08-29,Online,Attended,46.0,Suitable,1,0,1
+INT-00689,APP-001476,Client Final,2026-05-30,On-site,Attended,68.0,Average,1,1,1
+INT-00690,APP-001477,Client Final,2025-03-18,On-site,Attended,64.0,Not Suitable,1,0,0
+INT-00691,APP-001478,Technical,2026-06-14,On-site,Attended,84.0,Not Suitable,1,0,1
+INT-00692,APP-001482,Client Final,2025-08-09,Online,Attended,65.0,Suitable,1,0,1
+INT-00693,APP-001483,Managerial,2026-11-13,On-site,Attended,93.0,Suitable,1,0,1
+INT-00694,APP-001485,Managerial,2026-03-23,On-site,Attended,98.0,Strong,1,1,1
+INT-00695,APP-001486,Client Final,2026-12-15,Phone,Attended,81.0,Average,1,0,0
+INT-00696,APP-001487,Managerial,2026-07-07,Phone,Attended,47.0,Average,1,0,0
+INT-00697,APP-001488,HR Screening,2026-07-25,On-site,No Show,,,0,0,0
+INT-00698,APP-001490,Technical,2026-06-27,Phone,Attended,68.0,Strong,1,0,0
+INT-00699,APP-001493,HR Screening,2026-07-09,On-site,Rescheduled,,,0,1,0
+INT-00700,APP-001494,Client Final,2026-11-14,Phone,Attended,69.0,Average,1,0,1
+INT-00701,APP-001496,HR Screening,2026-12-12,On-site,Rescheduled,,,0,0,0
+INT-00702,APP-001497,Managerial,2026-05-17,Online,Attended,63.0,Not Suitable,1,0,0
+INT-00703,APP-001499,Technical,2026-11-04,Phone,Rescheduled,,,0,0,0
+INT-00704,APP-001500,Technical,2026-08-23,Online,Attended,54.0,Not Suitable,1,0,1
+INT-00705,APP-001501,HR Screening,2026-11-08,Online,Attended,57.0,Average,1,0,1
+INT-00706,APP-001504,Managerial,2026-01-15,Online,Attended,46.0,Suitable,1,0,0
+INT-00707,APP-001505,Client Final,2026-09-01,Online,Attended,53.0,Suitable,1,1,1
+INT-00708,APP-001509,Technical,2026-07-23,On-site,Attended,53.0,Strong,1,0,1
+INT-00709,APP-001510,HR Screening,2026-12-15,Phone,Attended,85.0,Strong,1,0,0
+INT-00710,APP-001511,Managerial,2026-02-22,Online,Attended,83.0,Not Suitable,1,0,0
+INT-00711,APP-001514,HR Screening,2026-11-15,Phone,Cancelled,,,0,0,0
+INT-00712,APP-001516,Client Final,2026-12-15,Online,Attended,75.0,Strong,1,0,0
+INT-00713,APP-001518,HR Screening,2025-12-24,Phone,Attended,56.0,Average,1,0,1
+INT-00714,APP-001519,Client Final,2026-12-14,Phone,Attended,77.0,Not Suitable,1,0,1
+INT-00715,APP-001521,Managerial,2026-11-25,Online,Attended,53.0,Average,1,0,1
+INT-00716,APP-001522,HR Screening,2026-11-18,Phone,Attended,75.0,Average,1,0,1
+INT-00717,APP-001525,Managerial,2026-07-07,Online,Attended,69.0,Not Suitable,1,0,1
+INT-00718,APP-001527,Client Final,2026-12-15,On-site,Attended,63.0,Not Suitable,1,0,0
+INT-00719,APP-001532,HR Screening,2026-08-18,Phone,Attended,89.0,Strong,1,0,1
+INT-00720,APP-001533,Client Final,2026-09-08,On-site,Attended,46.0,Average,1,0,1
+INT-00721,APP-001535,Managerial,2026-10-11,Phone,Attended,66.0,Strong,1,0,0
+INT-00722,APP-001537,Managerial,2026-12-15,Online,Attended,49.0,Suitable,1,0,0
+INT-00723,APP-001538,Technical,2026-10-23,Online,Attended,98.0,Strong,1,0,1
+INT-00724,APP-001540,Technical,2026-04-01,On-site,Attended,85.0,Suitable,1,1,1
+INT-00725,APP-001541,Client Final,2026-11-17,On-site,Attended,62.0,Not Suitable,1,0,1
+INT-00726,APP-001545,Client Final,2025-10-12,Online,Attended,56.0,Not Suitable,1,1,1
+INT-00727,APP-001551,Managerial,2026-10-22,Online,Attended,53.0,Suitable,1,1,1
+INT-00728,APP-001552,Client Final,2026-03-28,On-site,Attended,85.0,Strong,1,0,1
+INT-00729,APP-001554,HR Screening,2025-10-25,Phone,Attended,52.0,Average,1,0,1
+INT-00730,APP-001557,Client Final,2026-04-30,Online,Attended,62.0,Suitable,1,1,1
+INT-00731,APP-001558,Managerial,2025-05-11,On-site,Attended,77.0,Average,1,0,1
+INT-00732,APP-001560,HR Screening,2026-11-11,Online,No Show,,,0,1,0
+INT-00733,APP-001563,Technical,2026-08-06,On-site,Attended,97.0,Strong,1,0,1
+INT-00734,APP-001564,Technical,2026-09-17,Online,Cancelled,,,0,0,0
+INT-00735,APP-001565,HR Screening,2026-11-12,Online,No Show,,,0,0,0
+INT-00736,APP-001566,HR Screening,2026-12-15,Online,Attended,95.0,Not Suitable,1,0,0
+INT-00737,APP-001569,Technical,2026-08-26,On-site,Attended,93.0,Strong,1,1,1
+INT-00738,APP-001571,Client Final,2026-08-08,On-site,Attended,54.0,Suitable,1,1,1
+INT-00739,APP-001575,HR Screening,2026-04-11,Phone,No Show,,,0,1,0
+INT-00740,APP-001579,Managerial,2026-08-04,Online,Attended,78.0,Suitable,1,0,1
+INT-00741,APP-001582,Managerial,2026-11-05,On-site,Attended,83.0,Not Suitable,1,1,1
+INT-00742,APP-001588,HR Screening,2026-03-08,On-site,Attended,81.0,Suitable,1,0,0
+INT-00743,APP-001590,HR Screening,2026-04-01,On-site,Attended,51.0,Average,1,0,1
+INT-00744,APP-001593,HR Screening,2026-11-16,Phone,Attended,51.0,Suitable,1,0,1
+INT-00745,APP-001594,Client Final,2026-10-22,Online,Attended,64.0,Average,1,1,1
+INT-00746,APP-001595,Client Final,2026-11-13,Online,Attended,54.0,Not Suitable,1,0,1
+INT-00747,APP-001600,Technical,2026-12-15,Online,Attended,76.0,Not Suitable,1,0,0
