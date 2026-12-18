@@ -1,0 +1,9 @@
+﻿Stage_Order,Stopped_At_Stage,Stopped_Here,Exited,Still_Waiting
+1,Applied,125,0,125
+2,Screened,117,117,0
+3,Contacted,262,103,159
+4,Shortlisted,349,122,227
+5,Interview Scheduled,123,123,0
+6,Interview Attended,297,120,177
+7,Selected,101,0,101
+8,Offer Accepted,91,0,91

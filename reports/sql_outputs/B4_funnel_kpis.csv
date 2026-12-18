@@ -1,0 +1,8 @@
+﻿KPI,Numerator,Denominator,Rate_Pct
+Screening rate,1475,1600,92.2
+Shortlist conversion,1096,1475,74.3
+Interview scheduling rate,747,1096,68.2
+Interview to selection,327,624,52.4
+Offer acceptance (incl. pending),226,327,69.1
+Joining rate (incl. pending),135,226,59.7
+Placement conversion,135,1600,8.4

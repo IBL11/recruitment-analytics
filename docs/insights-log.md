@@ -19,6 +19,10 @@ Findings marked *(early)* come from data profiling and must be confirmed in the 
 |2026-12-18|Kaveesha|Salary misalignment varies by source. Walk-in has the most candidates above range (68.1%) and Top Jobs the most within range (22.6%)|Target salary screening at walk-in and referral channels first|
 |2026-12-18|Kaveesha|Recruiter 03 handles 24.7% of all applications with a 7.3% join rate. Recruiter 02 handles 12.4% with the best rate (12.1%)|Rebalance vacancy allocation across recruiters|
 |2026-12-18|Kaveesha|Recruiters 05 and 06 have the lowest join rates (5.3% and 5.8%) and interview to selection rates (about 48%)|Pair them with top recruiters for coaching on candidate matching|
-
-
-
+|2026-12-18|Bhagya|Funnel confirmed: 135 of 1,600 applications joined (8.4%). Biggest losses: Shortlisted → Interview Scheduled (349) and Interview Attended → Selected (297, 52.4% conversion)|Focus improvement on these two steps|
+|2026-12-18|Bhagya|Most losses are stalled, not rejected: 227 of 349 (Shortlisted) and 177 of 297 (Interview Attended) are still waiting|Shortlist-to-interview SLA and client interview decision deadline|
+|2026-12-18|Bhagya|880 applications are still active; 705 (80%) have had no update for 30+ days and 524 (60%) for 90+ days|Follow up or auto-close any application idle 30 days|
+|2026-12-18|Bhagya|Every stage move takes a median of 3 days and time to hire is a median of 24 days, but time to fill is a median of 148 days (target \~42)|The problem is pipeline yield, not process speed: source more candidates per vacancy|
+|2026-12-18|Bhagya|No exits are recorded after Selected; 192 applications sit at Selected/Offer Accepted|Record offer declines and no-joins with a reason|
+|2026-12-18|Bhagya|Placement conversion: BPO 12.0% vs Retail 6.1%; Retail and Logistics have the weakest interview-to-selection rates (46–48%)|Better pre-interview screening for Retail and Logistics roles|
+|2026-12-18|Bhagya|26 of 36 open/on-hold vacancies have been open for 180+ days|Review with clients: re-scope, re-price or close|

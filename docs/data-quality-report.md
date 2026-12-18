@@ -66,6 +66,7 @@ The data is synthetic training data. It covers 2025-01-01 to 2026-12-15, and all
 | 8 | Interview date is after the application's last update | 134 of 747 (18%) | `Interviews.Flag_Date_After_Last_Update` | Use Stage_History dates for all timing KPIs |
 | 9 | Attended interview date differs from the "Interview Attended" stage date | 435 of 624 (70%) | `Interviews.Flag_Date_Mismatch_Attended_Stage` | As above |
 | 10 | Interview score does not match client feedback (e.g. score 45 marked "Strong") | – | – | Score and feedback seem to be recorded independently. Analyse them separately. |
+| 11 | `Client_ID` and `Client_Name` do not match: every Client_ID appears with 3–6 different names, and every name with several IDs | All 70 vacancies | – | Use **Client_ID** for any client analysis and do not show Client_Name. Found by Kaveesha (KPI note D); added after Day 2. |
 
 ## 6. Columns added during cleaning
 
