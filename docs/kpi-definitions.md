@@ -112,8 +112,8 @@ Baseline = value calculated from the **raw** dataset. Use it to sanity check res
 | Note | Detail | Impact |
 |---|---|---|
 | A  No offer decline data | All 101 applications that reached Selected but not Offer Accepted are still at Selected with no reason. All 91 that reached Offer Accepted but not Joined are still at Offer Accepted. None are recorded as declined | Offer acceptance and joining rates include candidates who are still pending. Business question 5 (why candidates reject offers) cannot be answered directly. Use rejection and withdrawal reasons across all stages instead and state this limitation |
-| B  Applications before vacancy opened | 350 applications (22%) are dated before their vacancy open date | Cleaning decision needed. Affects time to hire and time to fill |
-| C  Experience vs age band | Some candidates aged 20 to 24 show up to 17.9 years of experience | Cleaning decision needed |
+| B  Applications before vacancy opened | 350 applications (22%) are dated before their vacancy open date (826 or 52% including those after it closed) | **Decided:** kept and flagged with `Flag_Outside_Vacancy_Window`. Time to hire uses Stage_History dates and time to fill uses vacancy dates, so neither KPI is affected |
+| C  Experience vs age band | Some candidates aged 20 to 24 show up to 17.9 years of experience | **Decided:** kept and flagged with `Flag_Exp_Exceeds_Age` (140) and `Flag_Student_High_Exp` (160). Do not combine age and experience in insights |
 | D  Client ID and name mismatch | The same Client_ID appears with different Client_Name values | Use Client_ID for any client analysis |
 | E  Interviews without a score | 123 interviews have no score. These are exactly the No Show  Cancelled and Rescheduled interviews | Not an error. Exclude from score analysis |
 | F  Blank rejection reasons | Reasons are blank for applications still active or successful | Not an error |
@@ -122,19 +122,20 @@ Baseline = value calculated from the **raw** dataset. Use it to sanity check res
 
 ## 5. Cleaned file and table conventions
 
-Cleaned data is saved as one CSV per table in `data/cleaned/`, keeping the **original column names** so SQL tables and Power BI work without renaming.
+Cleaned data is saved as one CSV per table in `data/cleaned/`, keeping the **original column names** so SQL tables and Power BI work without renaming. Helper columns (`Reached_`, `Flag_`, durations) are added on the right; see `docs/data-quality-report.md` section 6.
 
 | File | Primary key | Foreign keys |
 |---|---|---|
-| candidates.csv | Candidate_ID | — |
-| vacancies.csv | Vacancy_ID | — |
-| applications.csv | Application_ID | Candidate_ID  Vacancy_ID |
-| stage_history.csv | Event_ID | Application_ID |
-| interviews.csv | Interview_ID | Application_ID |
-| placements.csv | Placement_ID | Application_ID  Candidate_ID  Vacancy_ID |
+| candidates_clean.csv | Candidate_ID | — |
+| vacancies_clean.csv | Vacancy_ID | — |
+| applications_clean.csv | Application_ID | Candidate_ID  Vacancy_ID |
+| stage_history_clean.csv | Event_ID | Application_ID |
+| interviews_clean.csv | Interview_ID | Application_ID |
+| placements_clean.csv | Placement_ID | Application_ID  Candidate_ID  Vacancy_ID |
 
 Dates are written as YYYY-MM-DD. Blank values are left empty, never written as N/A.
 
 ---
 
 *Agreed by Indumini and Kaveesha on Day 1. Any change must be agreed by both and updated here.*
+
