@@ -1,7 +1,8 @@
 # Funnel & Drop-off Analysis (Day 3)
 
 **Prepared by:** N. L. Indumini Bhagya
-**Queries:** `sql/04_funnel_analysis.sql` (query numbers B1–B12 are shown in brackets)
+**Queries:** `sql/05_funnel_analysis.sql` (query numbers B1–B12 are shown in brackets)
+**Result files:** `reports/sql_outputs/B1_…csv` to `B12b_…csv`
 **Definitions:** `docs/kpi-definitions.md` · **As-of date:** 2026-12-15
 
 ---

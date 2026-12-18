@@ -1,5 +1,5 @@
 -- =====================================================
--- 04_funnel_analysis.sql
+-- 05_funnel_analysis.sql
 -- Day 3: Funnel conversion, stage drop-off and timing
 -- Author: N. L. Indumini Bhagya
 --

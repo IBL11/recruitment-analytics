@@ -1,0 +1,9 @@
+﻿Transition,Lost_From_Previous,Drop_Off_Pct
+Shortlisted -> Interview Scheduled,349,31.8
+Interview Attended -> Selected,297,47.6
+Contacted -> Shortlisted,262,19.3
+Applied -> Screened,125,7.8
+Interview Scheduled -> Interview Attended,123,16.5
+Screened -> Contacted,117,7.9
+Selected -> Offer Accepted,101,30.9
+Offer Accepted -> Joined,91,40.3
