@@ -5,7 +5,7 @@ Findings marked *(early)* come from data profiling and must be confirmed in the 
 
 |Date|Member|Finding (with number)|Possible recommendation|
 |-|-|-|-|
-|2026-12-17|Bhagya|*(early)* 60% of applications (965 of 1,600) expect a salary **above** the vacancy's maximum; only 17% are within range|Share market salary data with clients; screen salary expectations earlier|
+|2026-12-17|Bhagya|*(early)* 60% of applications (965 of 1,600) expect a salary **above** the vacancy's maximum; only 17% are within range|**Not confirmed on Day 4:** salary expectation does not affect hiring (p = 0.35), so do not screen on it|
 |2026-12-17|Bhagya|*(early)* Only 6 of 29 filled vacancies (21%) were filled within their target days. Median time to fill is 148 days vs an average target of \~42 days.|Find the slowest stage and set stage-level SLAs|
 |2026-12-17|Bhagya|*(early)* 36 vacancies are still Open/On Hold, with a median age of 359 days|Review old vacancies with clients: re-scope, re-price or close|
 |2026-12-17|Bhagya|*(early)* Biggest funnel drop: Shortlisted → Interview Scheduled (1,096 → 747, −32%) and Interview Attended → Selected (624 → 327, −48%)|Day 3: break down by source, recruiter and job role|
@@ -26,3 +26,11 @@ Findings marked *(early)* come from data profiling and must be confirmed in the 
 |2026-12-18|Bhagya|No exits are recorded after Selected; 192 applications sit at Selected/Offer Accepted|Record offer declines and no-joins with a reason|
 |2026-12-18|Bhagya|Placement conversion: BPO 12.0% vs Retail 6.1%; Retail and Logistics have the weakest interview-to-selection rates (46–48%)|Better pre-interview screening for Retail and Logistics roles|
 |2026-12-18|Bhagya|26 of 36 open/on-hold vacancies have been open for 180+ days|Review with clients: re-scope, re-price or close|
+|2026-12-21|Bhagya|107 applications (16 hires) have stage dates squeezed onto 15 Dec 2026: 481 events that day (13× normal), and all 0-day moves fall on it|Fix the data extract; exclude these from duration KPIs|
+|2026-12-21|Bhagya|Time to hire is a median of 24 days (19–28 for most hires) and is the same for every industry, employment type, work mode, source and recruiter (all p > 0.05)|Speed is not the lever; focus on conversion|
+|2026-12-21|Bhagya|Applied → Shortlisted is the longest part of the hiring journey: 9 of 24 days (38%)|Same-week screening or a CV-score cut-off|
+|2026-12-21|Bhagya|Time to fill (median 148 days) is not linked to applications received (ρ −0.06) or positions requested (ρ −0.20); permanent roles fill faster (79 vs ~190 days, small groups)|Check with recruiters why contract and fixed-term roles stay open|
+|2026-12-21|Bhagya|Applications grew 12× (12.5 → 153 a month) but the quarterly hire rate stayed at 4–14%|Growth in volume has not improved conversion|
+|2026-12-21|Bhagya|51–60% of every quarter's applications are still "active", including 2025 quarters|Auto-close rule and mandatory close reasons|
+|2026-12-21|Bhagya|Salary expectation does not affect hiring: hire rate 6.8–10.8% across all salary bands (p = 0.35), even for candidates asking 50%+ above range; offer acceptance is also the same (p = 0.61)|Do not filter on salary expectation; use it in offer conversations|
+
