@@ -67,6 +67,7 @@ The data is synthetic training data. It covers 2025-01-01 to 2026-12-15, and all
 | 9 | Attended interview date differs from the "Interview Attended" stage date | 435 of 624 (70%) | `Interviews.Flag_Date_Mismatch_Attended_Stage` | As above |
 | 10 | Interview score does not match client feedback (e.g. score 45 marked "Strong") | – | – | Score and feedback seem to be recorded independently. Analyse them separately. |
 | 11 | `Client_ID` and `Client_Name` do not match: every Client_ID appears with 3–6 different names, and every name with several IDs | All 70 vacancies | – | Use **Client_ID** for any client analysis and do not show Client_Name. Found by Kaveesha (KPI note D); added after Day 2. |
+| 12 | Stage dates squeezed onto the as-of date (15 Dec 2026): 481 events on that day (about 13× normal), and all 347 zero-day stage moves fall on it | 107 applications (16 hires) | – | Likely cut off at the extract date. Exclude these applications from duration measures (time to hire, time in stage); counts and conversion rates are not affected. Found on Day 4 (`python/02_eda_time_and_trends.ipynb`). |
 
 ## 6. Columns added during cleaning
 

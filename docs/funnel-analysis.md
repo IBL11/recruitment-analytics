@@ -55,7 +55,7 @@ All rates match the baselines in `kpi-definitions.md`. The KPI "Shortlist conver
 | Measure | Result |
 |---|---|
 | Time to move into each stage | Median **3 days** for every stage (average 2.6–3.2) |
-| Time to hire (application → joined) | Median **24 days**, average 22.2, range 0–32 (135 hires) |
+| Time to hire (application → joined) | Median **24 days**, average 22.2, range 0–32 (135 hires). Excluding the 107 applications with squeezed dates (data quality issue #12): average 24.1, range 13–32 |
 | Time to fill (Filled vacancies) | Median **148 days**, average 158.2. Average target is 42.2 days, and **only 6 of 29 met it.** |
 | Vacancy ageing (Open / On Hold) | Median **359 days**. **26 of 36** have been open for more than 180 days. |
 
@@ -104,3 +104,4 @@ BPO converts **twice as well** as Retail. Logistics and Retail also have the wea
 - The data is synthetic training data, and "still waiting" may partly reflect missing status updates rather than real delays.
 - Offer acceptance and joining rates include pending applications (KPI note A).
 - These queries were tested against the cleaned CSVs in a local SQL engine. The results match the Python reference and the KPI baselines.
+
