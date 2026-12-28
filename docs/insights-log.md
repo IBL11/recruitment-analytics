@@ -12,11 +12,11 @@ Findings marked *(early)* come from data profiling and must be confirmed in the 
 |2026-12-17|Bhagya|*(data)* 11% of rejection reasons contradict the stage|Recommend mandatory, validated reason codes in the ATS|
 |2026-12-17|Bhagya|*(data)* 15 of 28 job titles have fewer than 5 hires|Compare conversion by industry, not job title; show sample size|
 |2026-12-17|Bhagya|*(data)* Monthly volume is uneven (4 to 206 applications per month)|Show counts for trends; use % trends with caution|
-|2026-12-18|Kaveesha|Other Job Board has the highest join rate (11.5%, 19 of 165) and the highest fee per application (LKR 2,879)|Increase investment in Other Job Board postings|
+|2026-12-18|Kaveesha|Other Job Board has the highest join rate (11.5%, 19 of 165) and the highest fee per application (LKR 2,879)|Trial more Other Job Board postings and track join rate for 3 months before moving budget|
 |2026-12-18|Kaveesha|Facebook has the lowest join rate (5.4%, 9 of 167) despite the second highest CV score (69.7). Interview to selection is only 40%|Review how Facebook candidates are screened before interview|
 |2026-12-18|Kaveesha|JobPal brings the most applications (183) but ranks 8th of 10 for conversion (7.1%)|Judge sources on join rate, not application volume|
-|2026-12-18|Kaveesha|Employee Referral is the second best source (10.2% join rate, 17 of 166)|Start a referral bonus scheme|
-|2026-12-18|Kaveesha|Salary misalignment varies by source. Walk-in has the most candidates above range (68.1%) and Top Jobs the most within range (22.6%)|Target salary screening at walk-in and referral channels first|
+|2026-12-18|Kaveesha|Employee Referral is the second best source (10.2% join rate, 17 of 166)|Pilot a small referral bonus and measure join rate before scaling|
+|2026-12-18|Kaveesha|Salary misalignment varies by source. Walk-in has the most candidates above range (68.1%) and Top Jobs the most within range (22.6%)|**Not confirmed on Day 4:** salary does not affect hiring (p 0.35). Show salary ranges in adverts and use expectations in offer talks, not for screening|
 |2026-12-18|Kaveesha|Recruiter 03 handles 24.7% of all applications with a 7.3% join rate. Recruiter 02 handles 12.4% with the best rate (12.1%)|Rebalance vacancy allocation across recruiters|
 |2026-12-18|Kaveesha|Recruiters 05 and 06 have the lowest join rates (5.3% and 5.8%) and interview to selection rates (about 48%)|Pair them with top recruiters for coaching on candidate matching|
 |2026-12-18|Bhagya|Funnel confirmed: 135 of 1,600 applications joined (8.4%). Biggest losses: Shortlisted → Interview Scheduled (349) and Interview Attended → Selected (297, 52.4% conversion)|Focus improvement on these two steps|
@@ -39,6 +39,7 @@ Findings marked *(early)* come from data profiling and must be confirmed in the 
 |2026-12-21|Kaveesha|Shift, location and salary issues cause 36 percent of exits (208 of 585). Shift unavailable peaks after interviews are scheduled or attended|Ask shift, location and salary questions at application stage|
 |2026-12-21|Kaveesha|30 percent of exit reasons (178 of 585) contradict the stage where they were recorded|Use standard reason codes linked to each stage|
 |2026-12-21|Kaveesha|Source differences in join rate are not statistically significant (p 0.72) but recruiter differences are (p 0.04)|Monitor source performance before moving budget. Act on recruiter workload and coaching|
+|2026-12-28|Kaveesha|Day 6 review: 3 Day 3 recommendations were revised after Day 4 tests showed source (p 0.72) and salary (p 0.35) differences are not significant|Recommendations in the report and slides use the revised versions|
 
 
 
